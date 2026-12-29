@@ -1,0 +1,22 @@
+# Versions tested together (WSL Ubuntu, Python 3.13). Same scikit-learn / CatBoost as the notebook run.
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.18.1
+scikit-learn==1.6.1
+catboost==1.2.10
+joblib==1.6.0
+# API + interface
+fastapi==0.165.2
+uvicorn==0.58.0
+pydantic==2.14.4
+httpx==0.29.0
+streamlit==1.69.0
+requests==2.34.2
+# orchestration + tracking
+prefect==3.9.9
+mlflow==3.19.0
+# code quality (the 7 guardians of the pipeline)
+pytest==9.2.0
+black==26.12.0
+flake8==7.5.0
+bandit==1.9.4

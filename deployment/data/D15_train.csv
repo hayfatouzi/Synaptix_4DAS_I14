@@ -1,0 +1,8013 @@
+age,sex,localization,target
+80.0,male,scalp,2
+80.0,male,scalp,2
+80.0,male,scalp,2
+80.0,male,scalp,2
+75.0,male,ear,2
+75.0,male,ear,2
+60.0,male,face,2
+60.0,male,face,2
+70.0,female,back,2
+70.0,female,back,2
+85.0,female,chest,2
+85.0,female,chest,2
+70.0,male,trunk,2
+70.0,male,trunk,2
+65.0,male,back,2
+75.0,male,upper extremity,2
+75.0,male,upper extremity,2
+70.0,male,chest,2
+70.0,male,chest,2
+70.0,female,face,2
+75.0,male,upper extremity,2
+75.0,male,upper extremity,2
+40.0,male,upper extremity,2
+40.0,male,upper extremity,2
+40.0,male,back,2
+40.0,male,back,2
+60.0,female,face,2
+60.0,female,face,2
+80.0,male,scalp,2
+80.0,male,chest,2
+85.0,male,back,2
+85.0,male,back,2
+85.0,male,upper extremity,2
+85.0,male,upper extremity,2
+85.0,male,upper extremity,2
+85.0,male,upper extremity,2
+60.0,male,chest,2
+60.0,male,chest,2
+75.0,female,face,2
+75.0,female,face,2
+40.0,male,trunk,2
+40.0,male,trunk,2
+80.0,female,unknown,2
+75.0,male,back,2
+75.0,male,back,2
+70.0,male,back,2
+75.0,male,unknown,2
+75.0,male,unknown,2
+70.0,male,face,5
+40.0,male,upper extremity,2
+40.0,male,upper extremity,2
+60.0,male,abdomen,2
+60.0,male,abdomen,2
+70.0,female,abdomen,2
+70.0,female,abdomen,2
+70.0,female,scalp,2
+70.0,female,scalp,2
+75.0,male,ear,2
+75.0,male,ear,2
+60.0,female,trunk,2
+60.0,female,trunk,2
+60.0,male,back,2
+40.0,female,face,2
+40.0,female,face,2
+40.0,male,face,2
+40.0,male,face,2
+35.0,female,lower extremity,2
+35.0,female,lower extremity,2
+80.0,male,upper extremity,2
+80.0,male,upper extremity,2
+60.0,female,face,2
+60.0,female,face,2
+60.0,female,face,2
+60.0,male,face,2
+40.0,female,abdomen,2
+40.0,female,abdomen,2
+70.0,male,back,2
+70.0,male,back,2
+85.0,male,face,2
+75.0,male,lower extremity,2
+75.0,male,lower extremity,2
+55.0,male,face,2
+65.0,female,genital,2
+65.0,female,genital,2
+50.0,male,lower extremity,2
+50.0,male,lower extremity,2
+55.0,male,face,2
+55.0,male,face,2
+65.0,male,face,2
+65.0,male,face,2
+85.0,female,chest,2
+85.0,female,chest,2
+0.0,female,back,2
+0.0,female,back,2
+75.0,male,upper extremity,2
+60.0,female,face,2
+55.0,male,trunk,2
+55.0,male,trunk,2
+55.0,male,trunk,2
+55.0,male,trunk,2
+55.0,male,trunk,2
+75.0,female,face,2
+75.0,female,face,2
+85.0,female,face,2
+85.0,female,face,2
+85.0,female,face,2
+50.0,female,lower extremity,2
+50.0,female,lower extremity,2
+50.0,female,lower extremity,2
+55.0,female,lower extremity,2
+55.0,female,lower extremity,2
+55.0,female,lower extremity,2
+60.0,male,face,2
+55.0,female,face,2
+55.0,female,face,2
+65.0,male,unknown,2
+85.0,female,lower extremity,2
+85.0,female,lower extremity,2
+75.0,male,face,2
+50.0,male,upper extremity,2
+50.0,male,upper extremity,2
+50.0,male,upper extremity,2
+60.0,male,lower extremity,2
+60.0,male,lower extremity,2
+60.0,male,lower extremity,2
+45.0,male,face,2
+45.0,male,face,2
+45.0,male,face,2
+80.0,male,face,2
+80.0,male,face,2
+80.0,male,face,2
+80.0,male,upper extremity,2
+70.0,male,chest,2
+45.0,male,back,2
+45.0,male,back,2
+45.0,male,back,2
+50.0,female,neck,2
+50.0,female,neck,2
+50.0,female,neck,2
+40.0,female,trunk,2
+40.0,female,trunk,2
+80.0,male,trunk,2
+80.0,male,trunk,2
+60.0,female,lower extremity,2
+60.0,female,lower extremity,2
+60.0,female,lower extremity,2
+60.0,female,lower extremity,2
+60.0,female,lower extremity,2
+60.0,female,lower extremity,2
+75.0,male,lower extremity,2
+75.0,male,lower extremity,2
+60.0,female,face,2
+60.0,female,face,2
+60.0,female,face,2
+60.0,female,face,2
+85.0,male,chest,2
+85.0,male,chest,2
+85.0,male,chest,2
+65.0,female,face,2
+65.0,female,face,2
+85.0,male,back,2
+85.0,male,back,2
+60.0,female,neck,2
+60.0,female,neck,2
+60.0,female,neck,2
+65.0,male,lower extremity,2
+80.0,male,face,2
+80.0,male,face,2
+45.0,female,face,2
+45.0,female,face,2
+45.0,female,face,2
+55.0,male,trunk,2
+55.0,male,trunk,2
+85.0,male,scalp,2
+85.0,male,scalp,2
+45.0,male,upper extremity,2
+45.0,male,upper extremity,2
+40.0,female,chest,2
+40.0,female,chest,2
+40.0,female,abdomen,2
+40.0,female,abdomen,2
+35.0,female,chest,2
+35.0,female,chest,2
+80.0,male,back,2
+80.0,male,back,2
+80.0,male,back,2
+70.0,male,face,2
+70.0,male,face,2
+60.0,female,lower extremity,2
+60.0,female,lower extremity,2
+60.0,female,lower extremity,2
+75.0,male,face,2
+75.0,male,face,2
+75.0,male,back,2
+75.0,male,back,2
+75.0,male,back,2
+75.0,male,back,2
+75.0,male,back,2
+75.0,male,back,2
+80.0,male,scalp,2
+80.0,male,scalp,2
+85.0,male,upper extremity,2
+85.0,male,upper extremity,2
+65.0,male,face,2
+70.0,male,back,2
+70.0,male,back,2
+70.0,male,back,2
+75.0,male,lower extremity,2
+75.0,male,lower extremity,2
+75.0,male,lower extremity,2
+75.0,male,lower extremity,2
+75.0,male,lower extremity,2
+75.0,male,trunk,2
+75.0,male,trunk,2
+60.0,female,lower extremity,2
+60.0,female,lower extremity,2
+60.0,female,lower extremity,2
+80.0,male,trunk,2
+80.0,male,trunk,2
+80.0,male,back,2
+80.0,male,back,2
+70.0,female,face,2
+85.0,male,back,2
+40.0,male,scalp,2
+45.0,male,face,2
+85.0,female,abdomen,2
+65.0,female,face,2
+55.0,male,upper extremity,2
+70.0,female,chest,2
+50.0,male,face,2
+70.0,female,chest,2
+75.0,female,hand,2
+75.0,female,hand,2
+55.0,female,abdomen,2
+70.0,male,neck,2
+50.0,female,lower extremity,2
+50.0,female,back,2
+50.0,female,trunk,2
+50.0,female,lower extremity,2
+80.0,female,hand,2
+70.0,male,scalp,2
+55.0,female,lower extremity,2
+80.0,male,face,2
+70.0,female,face,2
+60.0,female,face,2
+65.0,male,back,2
+50.0,male,face,2
+55.0,female,lower extremity,2
+80.0,male,lower extremity,2
+50.0,male,lower extremity,2
+75.0,male,back,2
+65.0,male,back,2
+60.0,female,back,2
+80.0,male,back,2
+85.0,male,lower extremity,2
+55.0,male,back,2
+40.0,male,lower extremity,2
+75.0,male,abdomen,2
+75.0,male,abdomen,2
+60.0,female,lower extremity,2
+60.0,female,lower extremity,2
+65.0,male,lower extremity,2
+80.0,male,back,2
+70.0,female,back,2
+60.0,female,upper extremity,2
+70.0,male,lower extremity,2
+65.0,female,hand,2
+85.0,male,back,2
+65.0,female,upper extremity,2
+60.0,female,upper extremity,2
+50.0,female,chest,2
+50.0,female,chest,2
+80.0,male,back,2
+50.0,male,face,2
+85.0,male,face,2
+70.0,female,lower extremity,2
+70.0,female,lower extremity,2
+70.0,female,lower extremity,2
+40.0,male,chest,2
+85.0,female,upper extremity,2
+50.0,male,chest,2
+55.0,male,face,2
+45.0,male,upper extremity,2
+65.0,female,face,2
+50.0,male,neck,2
+65.0,male,scalp,2
+80.0,male,upper extremity,2
+65.0,male,upper extremity,2
+85.0,male,upper extremity,2
+85.0,male,upper extremity,2
+60.0,female,neck,2
+75.0,female,back,2
+85.0,male,back,2
+75.0,male,lower extremity,2
+65.0,male,neck,2
+65.0,male,neck,2
+65.0,male,lower extremity,2
+65.0,male,lower extremity,2
+65.0,male,back,2
+60.0,male,upper extremity,2
+60.0,male,upper extremity,2
+70.0,female,back,2
+45.0,male,chest,2
+80.0,male,upper extremity,2
+65.0,male,upper extremity,2
+75.0,female,back,2
+65.0,male,upper extremity,2
+75.0,male,lower extremity,2
+75.0,female,chest,2
+35.0,female,lower extremity,2
+75.0,male,back,2
+70.0,male,lower extremity,2
+60.0,male,hand,2
+65.0,male,upper extremity,2
+60.0,female,face,2
+60.0,female,back,2
+85.0,female,lower extremity,2
+60.0,female,back,2
+70.0,male,lower extremity,2
+45.0,male,face,2
+45.0,male,face,2
+70.0,female,lower extremity,2
+40.0,female,lower extremity,2
+45.0,male,abdomen,2
+70.0,female,lower extremity,2
+70.0,female,lower extremity,2
+65.0,male,upper extremity,2
+75.0,male,lower extremity,2
+55.0,male,lower extremity,2
+85.0,male,back,2
+85.0,male,back,2
+85.0,male,back,2
+50.0,male,back,2
+65.0,male,upper extremity,2
+70.0,male,back,2
+80.0,female,lower extremity,2
+80.0,male,back,2
+70.0,female,lower extremity,2
+70.0,female,lower extremity,2
+40.0,female,face,2
+60.0,male,back,2
+60.0,female,neck,2
+65.0,male,lower extremity,2
+70.0,male,back,2
+80.0,male,back,2
+65.0,male,face,2
+40.0,female,face,2
+70.0,female,chest,2
+50.0,male,scalp,2
+50.0,male,scalp,2
+35.0,male,face,2
+70.0,female,chest,2
+40.0,female,foot,2
+60.0,female,face,2
+70.0,female,back,2
+70.0,female,back,2
+70.0,female,back,2
+75.0,male,upper extremity,2
+75.0,male,upper extremity,2
+75.0,male,upper extremity,2
+70.0,male,lower extremity,2
+60.0,male,upper extremity,2
+85.0,female,hand,2
+85.0,female,back,2
+85.0,male,face,2
+85.0,male,face,2
+55.0,female,lower extremity,2
+65.0,female,chest,2
+80.0,male,face,2
+75.0,female,face,2
+55.0,male,back,2
+55.0,male,back,2
+50.0,male,unknown,2
+50.0,female,face,2
+40.0,male,chest,2
+40.0,male,chest,2
+75.0,male,lower extremity,2
+70.0,female,chest,2
+35.0,male,back,2
+70.0,male,face,2
+70.0,male,face,2
+70.0,male,face,2
+50.0,male,face,2
+75.0,female,back,2
+75.0,female,back,2
+70.0,male,back,2
+30.0,female,face,2
+55.0,male,back,2
+75.0,male,back,2
+75.0,male,back,2
+65.0,male,back,2
+70.0,male,lower extremity,2
+60.0,female,lower extremity,2
+75.0,male,upper extremity,2
+55.0,male,back,2
+60.0,female,lower extremity,2
+55.0,male,back,2
+50.0,female,face,2
+50.0,female,face,2
+70.0,female,upper extremity,2
+80.0,female,back,2
+60.0,male,chest,2
+60.0,male,chest,2
+75.0,male,upper extremity,2
+65.0,male,back,2
+75.0,female,chest,2
+75.0,female,chest,2
+70.0,female,face,2
+70.0,female,back,2
+50.0,male,upper extremity,2
+80.0,female,unknown,2
+85.0,male,chest,2
+75.0,male,chest,2
+75.0,male,chest,2
+75.0,male,upper extremity,2
+60.0,female,face,2
+55.0,male,face,2
+70.0,male,lower extremity,2
+80.0,female,lower extremity,2
+80.0,female,lower extremity,2
+80.0,male,scalp,2
+75.0,female,chest,2
+75.0,female,chest,2
+60.0,female,lower extremity,2
+70.0,male,back,2
+50.0,female,chest,2
+65.0,female,ear,2
+70.0,male,face,2
+70.0,male,lower extremity,2
+60.0,female,back,2
+65.0,female,face,2
+60.0,male,unknown,2
+60.0,male,back,2
+80.0,female,lower extremity,2
+75.0,female,lower extremity,2
+55.0,male,face,2
+85.0,male,face,2
+55.0,male,back,2
+55.0,male,back,2
+55.0,male,back,2
+40.0,male,upper extremity,2
+40.0,male,upper extremity,2
+40.0,male,upper extremity,2
+35.0,female,lower extremity,2
+55.0,female,face,2
+70.0,male,neck,2
+70.0,female,face,2
+50.0,male,back,2
+65.0,male,upper extremity,2
+70.0,male,back,2
+65.0,male,lower extremity,2
+50.0,male,face,2
+45.0,male,face,2
+65.0,female,neck,2
+80.0,male,face,2
+55.0,female,face,2
+55.0,female,ear,2
+60.0,male,back,2
+60.0,male,back,2
+60.0,male,back,2
+85.0,male,back,2
+70.0,male,face,2
+45.0,male,face,2
+85.0,female,face,2
+85.0,female,face,2
+55.0,male,scalp,2
+75.0,male,back,2
+85.0,male,lower extremity,2
+60.0,male,back,2
+65.0,male,face,2
+65.0,female,lower extremity,2
+50.0,male,neck,2
+55.0,male,face,2
+85.0,female,upper extremity,2
+75.0,female,chest,2
+65.0,female,lower extremity,2
+65.0,female,lower extremity,2
+70.0,male,neck,2
+70.0,male,neck,2
+70.0,male,lower extremity,2
+50.0,male,scalp,2
+50.0,male,scalp,2
+65.0,male,face,2
+70.0,male,lower extremity,2
+65.0,male,back,2
+75.0,male,upper extremity,2
+60.0,female,neck,2
+55.0,male,face,2
+70.0,female,face,2
+35.0,female,face,2
+50.0,male,upper extremity,2
+70.0,female,upper extremity,2
+70.0,female,upper extremity,2
+65.0,female,upper extremity,2
+70.0,female,upper extremity,2
+75.0,female,scalp,2
+60.0,female,face,2
+75.0,female,abdomen,2
+55.0,male,back,2
+45.0,male,face,2
+45.0,male,face,2
+75.0,male,back,2
+45.0,male,lower extremity,2
+70.0,female,lower extremity,2
+85.0,female,face,2
+85.0,female,face,2
+45.0,female,lower extremity,2
+45.0,female,back,2
+45.0,female,hand,2
+65.0,male,neck,2
+45.0,female,hand,2
+70.0,male,upper extremity,2
+55.0,female,face,2
+80.0,male,lower extremity,2
+65.0,female,upper extremity,2
+65.0,female,upper extremity,2
+65.0,female,upper extremity,2
+60.0,female,neck,2
+65.0,male,face,2
+60.0,female,face,2
+55.0,female,face,2
+65.0,male,upper extremity,2
+65.0,male,upper extremity,2
+55.0,male,face,2
+55.0,male,face,2
+50.0,male,lower extremity,2
+85.0,male,back,2
+85.0,male,back,2
+60.0,female,lower extremity,2
+60.0,female,back,2
+55.0,female,upper extremity,2
+80.0,male,chest,2
+80.0,male,face,2
+85.0,male,face,2
+75.0,male,back,2
+55.0,female,face,2
+35.0,female,lower extremity,2
+45.0,male,lower extremity,2
+45.0,female,face,2
+35.0,female,lower extremity,2
+65.0,female,neck,2
+65.0,female,neck,2
+45.0,male,back,2
+65.0,female,lower extremity,2
+45.0,male,upper extremity,2
+75.0,female,lower extremity,2
+60.0,female,lower extremity,2
+80.0,male,lower extremity,2
+80.0,male,lower extremity,2
+80.0,male,lower extremity,2
+70.0,female,face,2
+80.0,male,face,2
+60.0,female,lower extremity,2
+55.0,male,back,2
+75.0,male,neck,2
+55.0,male,face,2
+85.0,male,face,2
+70.0,male,face,2
+60.0,male,back,2
+65.0,male,face,2
+65.0,male,face,2
+85.0,male,face,2
+85.0,male,face,2
+80.0,male,scalp,2
+70.0,male,lower extremity,2
+70.0,male,lower extremity,2
+70.0,male,lower extremity,2
+70.0,male,lower extremity,2
+60.0,male,upper extremity,2
+70.0,male,lower extremity,2
+65.0,male,face,2
+65.0,male,face,2
+80.0,female,lower extremity,2
+60.0,female,face,2
+70.0,male,lower extremity,2
+70.0,male,scalp,2
+70.0,female,face,2
+85.0,male,chest,2
+85.0,male,back,2
+60.0,male,upper extremity,2
+70.0,female,upper extremity,2
+30.0,male,face,2
+75.0,male,face,2
+65.0,female,chest,2
+65.0,male,upper extremity,2
+65.0,male,upper extremity,2
+85.0,male,lower extremity,2
+65.0,male,upper extremity,2
+70.0,female,upper extremity,2
+60.0,female,face,2
+60.0,female,lower extremity,2
+70.0,female,upper extremity,2
+70.0,male,lower extremity,2
+75.0,male,back,2
+75.0,male,back,2
+70.0,male,face,2
+75.0,male,face,2
+55.0,female,chest,2
+80.0,female,lower extremity,2
+60.0,female,face,2
+70.0,male,lower extremity,2
+85.0,male,back,2
+85.0,male,upper extremity,2
+70.0,male,lower extremity,2
+60.0,female,hand,2
+85.0,male,upper extremity,2
+65.0,female,upper extremity,2
+75.0,female,lower extremity,2
+75.0,female,lower extremity,2
+65.0,female,face,2
+65.0,female,face,2
+80.0,male,face,2
+80.0,male,face,2
+75.0,female,face,2
+75.0,female,face,2
+85.0,female,face,2
+70.0,female,face,2
+70.0,female,face,2
+75.0,male,face,2
+85.0,female,face,2
+60.0,female,face,2
+60.0,female,face,2
+75.0,female,face,2
+75.0,female,face,2
+75.0,female,face,2
+75.0,female,face,2
+50.0,male,face,2
+50.0,male,face,2
+85.0,female,face,2
+85.0,female,face,2
+75.0,male,face,2
+75.0,male,face,2
+35.0,female,face,2
+35.0,female,face,2
+80.0,male,face,2
+80.0,male,face,2
+55.0,female,face,2
+55.0,female,face,2
+55.0,female,face,2
+55.0,female,face,2
+50.0,female,face,2
+50.0,female,face,2
+75.0,male,face,2
+65.0,female,face,2
+65.0,female,face,2
+70.0,male,face,2
+65.0,female,face,2
+65.0,female,face,2
+55.0,female,face,2
+55.0,female,face,2
+55.0,female,face,2
+55.0,female,face,2
+40.0,male,unknown,2
+40.0,male,unknown,2
+70.0,male,face,2
+70.0,male,face,2
+70.0,male,face,2
+65.0,male,scalp,2
+65.0,male,neck,2
+65.0,male,neck,2
+75.0,female,face,2
+75.0,female,face,2
+75.0,male,back,2
+75.0,male,back,2
+30.0,female,back,2
+30.0,female,back,2
+30.0,female,back,2
+30.0,female,back,2
+70.0,female,face,2
+70.0,female,face,2
+70.0,male,face,2
+70.0,male,face,2
+70.0,male,face,2
+65.0,female,chest,2
+65.0,female,chest,2
+60.0,male,lower extremity,2
+65.0,female,chest,2
+65.0,female,chest,2
+75.0,male,face,2
+75.0,male,face,2
+60.0,male,face,2
+60.0,male,face,2
+55.0,male,face,2
+55.0,male,face,2
+55.0,female,face,2
+55.0,female,face,2
+55.0,female,chest,2
+80.0,male,face,2
+55.0,male,face,2
+55.0,male,face,2
+0.0,male,lower extremity,2
+0.0,male,lower extremity,2
+55.0,female,face,2
+55.0,female,face,2
+55.0,female,face,2
+55.0,female,face,2
+55.0,female,face,2
+70.0,female,face,2
+70.0,female,face,2
+85.0,female,face,2
+85.0,female,face,2
+85.0,female,face,2
+85.0,female,face,2
+50.0,male,face,2
+75.0,female,upper extremity,2
+75.0,female,face,2
+75.0,female,face,2
+75.0,female,face,2
+50.0,male,face,2
+50.0,male,face,2
+50.0,male,face,2
+65.0,female,face,2
+65.0,female,face,2
+70.0,male,face,2
+35.0,female,face,2
+35.0,female,face,2
+0.0,female,back,2
+70.0,male,face,2
+70.0,male,face,2
+80.0,female,face,2
+80.0,male,upper extremity,2
+85.0,male,face,2
+50.0,female,chest,2
+50.0,male,back,2
+50.0,male,back,2
+60.0,female,face,2
+60.0,female,face,2
+70.0,male,chest,2
+75.0,male,back,2
+65.0,male,upper extremity,2
+45.0,male,back,2
+45.0,male,back,2
+70.0,male,scalp,2
+70.0,male,scalp,2
+70.0,male,scalp,2
+70.0,male,scalp,2
+70.0,male,scalp,2
+80.0,male,trunk,2
+80.0,male,trunk,2
+80.0,male,trunk,2
+85.0,female,lower extremity,2
+85.0,female,lower extremity,2
+85.0,male,trunk,2
+85.0,male,trunk,2
+55.0,female,lower extremity,2
+55.0,female,lower extremity,2
+85.0,male,chest,2
+85.0,male,chest,2
+85.0,male,back,2
+85.0,male,back,2
+85.0,male,back,2
+85.0,male,back,2
+85.0,male,back,2
+70.0,male,lower extremity,2
+70.0,male,lower extremity,2
+70.0,male,back,2
+70.0,male,back,2
+70.0,male,back,2
+70.0,male,back,2
+70.0,male,back,2
+70.0,male,back,2
+70.0,male,back,2
+70.0,male,back,2
+80.0,female,back,2
+80.0,female,back,2
+80.0,female,back,2
+80.0,female,back,2
+60.0,female,back,2
+60.0,female,back,2
+60.0,female,back,2
+60.0,female,back,2
+60.0,female,back,2
+60.0,male,unknown,2
+50.0,male,unknown,2
+50.0,male,unknown,2
+50.0,male,unknown,2
+50.0,male,unknown,2
+50.0,male,unknown,2
+50.0,male,unknown,2
+50.0,male,unknown,2
+50.0,male,unknown,2
+60.0,male,neck,2
+50.0,male,unknown,2
+50.0,male,unknown,2
+55.0,male,back,2
+55.0,male,abdomen,2
+55.0,male,abdomen,2
+45.0,female,face,2
+65.0,female,trunk,2
+45.0,male,abdomen,2
+50.0,male,chest,2
+55.0,male,trunk,2
+55.0,male,abdomen,2
+55.0,male,back,2
+60.0,male,hand,2
+35.0,male,abdomen,2
+35.0,male,abdomen,2
+35.0,male,back,2
+65.0,male,face,2
+45.0,male,abdomen,2
+45.0,male,lower extremity,2
+50.0,female,lower extremity,2
+70.0,female,trunk,2
+70.0,female,trunk,2
+70.0,female,trunk,2
+70.0,female,trunk,2
+70.0,female,trunk,2
+70.0,female,trunk,2
+70.0,female,trunk,2
+70.0,female,abdomen,2
+70.0,female,trunk,2
+80.0,male,abdomen,2
+80.0,male,abdomen,2
+80.0,male,back,2
+80.0,male,trunk,2
+80.0,male,face,2
+80.0,male,face,2
+80.0,male,upper extremity,2
+55.0,male,back,2
+55.0,male,trunk,2
+70.0,male,trunk,2
+70.0,male,trunk,2
+70.0,male,trunk,2
+70.0,male,face,2
+75.0,male,upper extremity,2
+75.0,male,hand,2
+75.0,male,trunk,2
+75.0,male,back,2
+75.0,male,face,2
+5.0,male,abdomen,2
+55.0,female,face,2
+45.0,female,abdomen,2
+55.0,male,trunk,2
+80.0,male,lower extremity,2
+80.0,male,back,2
+75.0,male,face,2
+75.0,male,face,2
+50.0,female,upper extremity,2
+50.0,female,upper extremity,2
+50.0,female,lower extremity,2
+45.0,female,upper extremity,2
+50.0,male,lower extremity,2
+50.0,male,abdomen,2
+50.0,male,trunk,2
+50.0,male,abdomen,2
+50.0,male,trunk,2
+75.0,female,trunk,2
+75.0,female,abdomen,2
+75.0,female,trunk,2
+75.0,female,back,2
+75.0,female,back,2
+75.0,female,back,2
+60.0,female,abdomen,2
+60.0,female,trunk,2
+70.0,male,hand,2
+45.0,female,abdomen,2
+75.0,male,back,2
+75.0,female,back,2
+75.0,female,lower extremity,2
+60.0,female,lower extremity,2
+45.0,female,trunk,2
+45.0,female,abdomen,2
+45.0,female,abdomen,2
+70.0,female,lower extremity,2
+70.0,female,back,2
+70.0,female,trunk,2
+70.0,female,back,2
+70.0,female,back,2
+70.0,female,trunk,2
+70.0,female,trunk,2
+70.0,female,lower extremity,2
+35.0,female,trunk,2
+35.0,female,trunk,2
+75.0,male,trunk,2
+75.0,male,abdomen,2
+75.0,male,trunk,2
+50.0,female,upper extremity,3
+50.0,female,upper extremity,3
+75.0,female,lower extremity,3
+75.0,female,lower extremity,3
+70.0,male,lower extremity,3
+70.0,male,lower extremity,3
+50.0,male,lower extremity,3
+50.0,male,lower extremity,3
+65.0,male,upper extremity,3
+65.0,male,upper extremity,3
+30.0,male,lower extremity,3
+55.0,female,upper extremity,3
+50.0,male,upper extremity,3
+50.0,male,upper extremity,3
+50.0,male,lower extremity,3
+50.0,male,lower extremity,3
+50.0,male,lower extremity,3
+55.0,male,lower extremity,3
+55.0,male,lower extremity,3
+75.0,male,lower extremity,3
+75.0,male,lower extremity,3
+30.0,male,upper extremity,3
+50.0,female,lower extremity,3
+50.0,female,lower extremity,3
+55.0,male,upper extremity,3
+55.0,male,upper extremity,3
+55.0,male,upper extremity,3
+65.0,female,lower extremity,3
+65.0,female,lower extremity,3
+35.0,female,lower extremity,3
+65.0,male,upper extremity,3
+40.0,male,lower extremity,3
+40.0,male,lower extremity,3
+60.0,male,lower extremity,3
+45.0,female,upper extremity,3
+45.0,female,upper extremity,3
+45.0,female,upper extremity,3
+75.0,male,lower extremity,3
+75.0,male,lower extremity,3
+65.0,male,lower extremity,3
+65.0,male,lower extremity,3
+65.0,male,lower extremity,3
+65.0,female,lower extremity,3
+65.0,female,lower extremity,3
+55.0,male,upper extremity,3
+65.0,male,foot,3
+65.0,male,foot,3
+50.0,male,lower extremity,3
+50.0,male,lower extremity,3
+60.0,male,upper extremity,3
+60.0,male,upper extremity,3
+65.0,male,upper extremity,3
+65.0,female,lower extremity,3
+65.0,female,lower extremity,3
+40.0,male,lower extremity,3
+40.0,male,lower extremity,3
+40.0,male,lower extremity,3
+40.0,male,lower extremity,3
+25.0,female,lower extremity,3
+25.0,female,lower extremity,3
+35.0,female,lower extremity,3
+35.0,female,lower extremity,3
+35.0,female,lower extremity,3
+45.0,female,lower extremity,3
+45.0,female,lower extremity,3
+45.0,male,abdomen,3
+45.0,male,abdomen,3
+45.0,male,abdomen,3
+40.0,female,lower extremity,3
+50.0,female,upper extremity,3
+65.0,female,lower extremity,3
+65.0,female,lower extremity,3
+45.0,male,lower extremity,3
+60.0,male,lower extremity,3
+75.0,female,lower extremity,3
+55.0,female,lower extremity,3
+45.0,female,lower extremity,3
+60.0,male,abdomen,3
+55.0,female,lower extremity,3
+55.0,female,lower extremity,3
+45.0,female,lower extremity,3
+55.0,female,upper extremity,3
+40.0,female,lower extremity,3
+65.0,female,lower extremity,3
+60.0,female,lower extremity,3
+70.0,male,lower extremity,3
+70.0,male,lower extremity,3
+35.0,female,lower extremity,3
+35.0,female,lower extremity,3
+35.0,female,lower extremity,3
+40.0,female,lower extremity,3
+60.0,female,lower extremity,3
+45.0,female,upper extremity,5
+40.0,female,chest,4
+40.0,female,chest,4
+80.0,male,upper extremity,4
+60.0,male,chest,4
+60.0,male,chest,4
+40.0,female,back,4
+45.0,female,lower extremity,4
+55.0,male,back,4
+55.0,male,back,4
+55.0,male,abdomen,4
+55.0,male,abdomen,4
+85.0,female,lower extremity,4
+85.0,female,lower extremity,4
+60.0,female,lower extremity,4
+60.0,female,lower extremity,4
+25.0,female,foot,4
+75.0,male,neck,4
+75.0,male,abdomen,4
+75.0,male,abdomen,4
+55.0,female,foot,4
+55.0,female,foot,4
+80.0,male,ear,4
+85.0,female,trunk,4
+85.0,female,trunk,4
+45.0,male,back,4
+45.0,male,back,4
+70.0,male,abdomen,4
+70.0,male,abdomen,4
+75.0,female,lower extremity,4
+75.0,female,lower extremity,4
+55.0,male,back,4
+55.0,male,back,4
+70.0,male,scalp,4
+35.0,female,neck,4
+35.0,female,neck,4
+35.0,female,back,4
+35.0,female,back,4
+75.0,male,upper extremity,4
+75.0,male,upper extremity,4
+55.0,male,abdomen,4
+55.0,male,abdomen,4
+70.0,male,chest,4
+70.0,male,chest,4
+40.0,male,lower extremity,4
+40.0,male,lower extremity,4
+50.0,female,back,4
+50.0,female,back,4
+50.0,male,abdomen,4
+50.0,male,abdomen,4
+55.0,female,lower extremity,4
+55.0,female,lower extremity,4
+70.0,male,back,4
+45.0,male,lower extremity,4
+45.0,male,lower extremity,4
+65.0,female,scalp,4
+80.0,male,abdomen,4
+80.0,male,abdomen,4
+60.0,female,abdomen,4
+60.0,female,abdomen,4
+55.0,male,lower extremity,4
+80.0,female,back,4
+80.0,female,back,4
+75.0,male,unknown,4
+75.0,male,unknown,4
+80.0,male,lower extremity,4
+80.0,male,lower extremity,4
+70.0,male,unknown,4
+70.0,male,unknown,4
+30.0,female,lower extremity,4
+30.0,female,lower extremity,4
+50.0,male,abdomen,4
+50.0,male,abdomen,4
+75.0,male,face,4
+30.0,female,abdomen,4
+30.0,female,abdomen,4
+75.0,male,back,4
+80.0,male,upper extremity,4
+85.0,male,back,4
+85.0,male,back,4
+80.0,male,lower extremity,4
+80.0,male,lower extremity,4
+50.0,male,back,4
+50.0,male,back,4
+75.0,female,face,4
+35.0,female,ear,4
+35.0,female,ear,4
+65.0,male,back,4
+65.0,male,back,4
+55.0,female,face,4
+55.0,female,face,4
+35.0,female,abdomen,4
+70.0,male,back,4
+70.0,male,back,4
+75.0,male,trunk,4
+75.0,male,trunk,4
+80.0,male,scalp,4
+80.0,male,scalp,4
+75.0,female,face,4
+85.0,male,face,4
+85.0,male,face,4
+40.0,female,lower extremity,4
+40.0,female,lower extremity,4
+55.0,male,trunk,4
+55.0,male,trunk,4
+60.0,male,back,4
+60.0,male,back,4
+80.0,female,lower extremity,4
+80.0,female,lower extremity,4
+70.0,male,back,4
+70.0,male,back,4
+60.0,male,back,4
+75.0,female,ear,4
+75.0,female,ear,4
+55.0,female,lower extremity,4
+55.0,female,lower extremity,4
+65.0,female,face,4
+65.0,female,face,4
+45.0,male,unknown,4
+45.0,male,unknown,4
+80.0,male,back,4
+80.0,male,back,4
+70.0,female,upper extremity,4
+70.0,female,upper extremity,4
+60.0,male,back,4
+35.0,female,lower extremity,4
+75.0,female,lower extremity,4
+55.0,female,back,4
+55.0,female,back,4
+75.0,male,ear,4
+75.0,male,ear,4
+45.0,female,lower extremity,4
+45.0,female,lower extremity,4
+55.0,female,upper extremity,4
+55.0,female,upper extremity,4
+65.0,female,lower extremity,4
+65.0,female,lower extremity,4
+70.0,female,back,4
+70.0,female,back,4
+70.0,female,back,4
+50.0,female,upper extremity,4
+60.0,male,upper extremity,4
+60.0,male,upper extremity,4
+70.0,male,face,4
+75.0,male,upper extremity,4
+75.0,male,upper extremity,4
+85.0,male,face,4
+75.0,female,back,4
+45.0,male,upper extremity,4
+45.0,male,upper extremity,4
+85.0,female,face,4
+85.0,female,face,4
+85.0,male,back,4
+85.0,male,back,4
+85.0,male,back,4
+85.0,male,back,4
+80.0,male,foot,4
+80.0,male,foot,4
+55.0,male,back,4
+35.0,male,back,4
+75.0,female,unknown,4
+70.0,male,face,4
+70.0,male,face,4
+45.0,female,back,4
+45.0,female,back,4
+70.0,male,back,4
+70.0,male,back,4
+70.0,female,back,4
+75.0,male,face,4
+75.0,male,face,4
+55.0,female,upper extremity,4
+55.0,female,upper extremity,4
+45.0,female,lower extremity,4
+65.0,female,back,4
+65.0,female,back,4
+60.0,female,lower extremity,4
+60.0,female,lower extremity,4
+60.0,male,trunk,4
+60.0,male,trunk,4
+75.0,male,abdomen,4
+75.0,male,abdomen,4
+75.0,male,back,4
+75.0,male,face,4
+60.0,female,face,4
+60.0,male,chest,4
+85.0,male,upper extremity,4
+85.0,male,upper extremity,4
+50.0,female,lower extremity,4
+60.0,female,upper extremity,4
+50.0,female,upper extremity,4
+50.0,female,upper extremity,4
+30.0,male,back,4
+30.0,male,back,4
+70.0,male,upper extremity,4
+70.0,male,upper extremity,4
+65.0,female,face,4
+65.0,female,face,4
+75.0,male,abdomen,4
+75.0,male,abdomen,4
+45.0,male,trunk,4
+70.0,male,upper extremity,4
+70.0,male,upper extremity,4
+70.0,male,upper extremity,4
+65.0,male,face,4
+65.0,male,face,4
+55.0,male,upper extremity,4
+55.0,male,upper extremity,4
+55.0,male,upper extremity,4
+45.0,female,lower extremity,4
+45.0,female,lower extremity,4
+55.0,female,neck,4
+55.0,female,neck,4
+55.0,female,neck,4
+60.0,male,lower extremity,4
+40.0,female,upper extremity,4
+40.0,female,upper extremity,4
+50.0,male,back,4
+50.0,male,back,4
+70.0,female,lower extremity,4
+70.0,female,face,4
+50.0,female,lower extremity,4
+50.0,female,lower extremity,4
+55.0,male,lower extremity,4
+55.0,male,lower extremity,4
+60.0,female,lower extremity,4
+60.0,female,lower extremity,4
+60.0,female,lower extremity,4
+75.0,female,back,4
+75.0,female,back,4
+45.0,male,back,4
+45.0,male,back,4
+45.0,male,back,4
+70.0,male,trunk,4
+70.0,male,back,4
+85.0,male,abdomen,4
+85.0,male,abdomen,4
+85.0,male,abdomen,4
+65.0,female,back,4
+75.0,male,trunk,4
+75.0,female,ear,4
+70.0,male,scalp,4
+25.0,female,lower extremity,4
+25.0,female,lower extremity,4
+25.0,female,lower extremity,4
+25.0,female,lower extremity,4
+70.0,male,face,4
+70.0,male,back,4
+70.0,male,back,4
+70.0,male,back,4
+80.0,female,face,4
+80.0,female,face,4
+80.0,female,face,4
+70.0,male,abdomen,4
+70.0,male,abdomen,4
+70.0,male,abdomen,4
+45.0,male,chest,4
+45.0,male,chest,4
+45.0,male,chest,4
+55.0,male,back,4
+55.0,male,back,4
+55.0,male,back,4
+70.0,male,back,4
+70.0,male,back,4
+70.0,male,back,4
+70.0,male,back,4
+70.0,male,back,4
+70.0,male,back,4
+85.0,female,back,4
+80.0,male,back,4
+70.0,male,face,4
+70.0,male,face,4
+75.0,male,abdomen,4
+75.0,male,abdomen,4
+75.0,male,abdomen,4
+75.0,male,back,4
+75.0,male,back,4
+75.0,male,back,4
+35.0,female,abdomen,4
+35.0,female,abdomen,4
+30.0,female,back,4
+30.0,female,back,4
+30.0,female,back,4
+30.0,male,trunk,4
+30.0,male,trunk,4
+30.0,male,back,4
+30.0,male,back,4
+30.0,male,back,4
+75.0,male,lower extremity,4
+75.0,male,lower extremity,4
+55.0,male,lower extremity,4
+55.0,male,lower extremity,4
+55.0,male,lower extremity,4
+50.0,female,back,4
+50.0,female,back,4
+50.0,female,back,4
+30.0,female,upper extremity,4
+30.0,female,upper extremity,4
+30.0,female,upper extremity,4
+60.0,male,chest,4
+60.0,male,chest,4
+80.0,male,upper extremity,4
+80.0,male,upper extremity,4
+80.0,male,upper extremity,4
+65.0,male,foot,4
+65.0,male,foot,4
+65.0,male,foot,4
+85.0,male,chest,4
+85.0,male,chest,4
+55.0,male,back,4
+60.0,male,lower extremity,4
+60.0,male,lower extremity,4
+60.0,male,lower extremity,4
+85.0,female,back,4
+65.0,male,back,4
+65.0,male,back,4
+45.0,male,face,4
+50.0,male,back,4
+50.0,male,back,4
+50.0,male,upper extremity,4
+60.0,male,back,4
+60.0,female,chest,4
+60.0,female,chest,4
+60.0,female,chest,4
+60.0,male,back,4
+60.0,male,back,4
+60.0,male,back,4
+70.0,male,abdomen,4
+70.0,male,abdomen,4
+70.0,male,abdomen,4
+70.0,male,scalp,4
+70.0,male,scalp,4
+70.0,male,scalp,4
+70.0,male,upper extremity,4
+70.0,male,upper extremity,4
+70.0,male,upper extremity,4
+70.0,male,trunk,4
+70.0,male,trunk,4
+70.0,male,trunk,4
+65.0,male,face,4
+65.0,male,face,4
+80.0,male,face,4
+80.0,male,face,4
+80.0,male,face,4
+50.0,female,back,4
+50.0,female,back,4
+50.0,female,back,4
+30.0,female,upper extremity,4
+30.0,female,upper extremity,4
+30.0,female,upper extremity,4
+30.0,female,upper extremity,4
+65.0,female,back,4
+65.0,female,back,4
+65.0,male,face,4
+65.0,male,face,4
+70.0,male,scalp,4
+70.0,male,scalp,4
+35.0,male,back,4
+35.0,male,back,4
+85.0,male,trunk,4
+40.0,female,back,4
+40.0,female,back,4
+30.0,female,lower extremity,4
+30.0,female,lower extremity,4
+30.0,female,lower extremity,4
+50.0,male,trunk,4
+50.0,male,trunk,4
+50.0,male,trunk,4
+70.0,female,lower extremity,4
+70.0,female,lower extremity,4
+80.0,male,face,4
+80.0,male,face,4
+40.0,female,chest,4
+65.0,male,ear,4
+65.0,male,ear,4
+65.0,male,ear,4
+65.0,female,lower extremity,4
+65.0,female,lower extremity,4
+65.0,female,lower extremity,4
+65.0,male,back,4
+55.0,male,back,4
+55.0,male,back,4
+55.0,male,back,4
+55.0,female,lower extremity,4
+55.0,female,lower extremity,4
+55.0,female,lower extremity,4
+50.0,male,back,4
+65.0,male,upper extremity,4
+65.0,male,upper extremity,4
+75.0,male,foot,4
+75.0,male,back,4
+75.0,male,back,4
+55.0,male,upper extremity,4
+55.0,male,upper extremity,4
+55.0,male,upper extremity,4
+85.0,male,abdomen,4
+85.0,male,abdomen,4
+60.0,female,lower extremity,4
+60.0,female,lower extremity,4
+65.0,male,chest,4
+70.0,male,scalp,4
+70.0,male,scalp,4
+70.0,male,scalp,4
+45.0,female,upper extremity,4
+45.0,female,upper extremity,4
+45.0,female,upper extremity,4
+70.0,male,upper extremity,4
+70.0,male,upper extremity,4
+70.0,male,upper extremity,4
+55.0,female,back,4
+65.0,male,back,4
+65.0,male,back,4
+60.0,female,face,4
+85.0,male,upper extremity,4
+70.0,male,back,4
+70.0,male,back,4
+70.0,male,upper extremity,4
+70.0,male,upper extremity,4
+70.0,male,upper extremity,4
+70.0,male,upper extremity,4
+70.0,male,upper extremity,4
+70.0,male,upper extremity,4
+85.0,male,upper extremity,4
+85.0,male,upper extremity,4
+85.0,male,upper extremity,4
+65.0,female,ear,4
+65.0,male,neck,4
+50.0,male,abdomen,4
+50.0,male,abdomen,4
+50.0,male,abdomen,4
+65.0,male,chest,4
+65.0,male,chest,4
+65.0,male,chest,4
+80.0,male,face,4
+40.0,male,upper extremity,4
+70.0,male,lower extremity,4
+70.0,male,lower extremity,4
+50.0,male,abdomen,4
+50.0,male,abdomen,4
+50.0,male,abdomen,4
+55.0,male,back,4
+40.0,female,back,4
+60.0,male,back,4
+60.0,male,chest,4
+60.0,male,chest,4
+45.0,male,upper extremity,4
+55.0,female,upper extremity,4
+45.0,male,upper extremity,4
+45.0,male,upper extremity,4
+45.0,male,upper extremity,4
+60.0,female,back,4
+55.0,male,neck,4
+55.0,male,neck,4
+45.0,male,back,4
+45.0,male,back,4
+60.0,male,lower extremity,4
+50.0,female,back,4
+70.0,female,lower extremity,4
+35.0,male,abdomen,4
+45.0,male,back,4
+85.0,male,upper extremity,4
+85.0,male,upper extremity,4
+70.0,male,upper extremity,4
+60.0,male,back,4
+85.0,male,lower extremity,4
+85.0,male,lower extremity,4
+75.0,female,lower extremity,4
+40.0,female,lower extremity,4
+40.0,female,lower extremity,4
+40.0,female,lower extremity,4
+55.0,male,lower extremity,4
+70.0,female,upper extremity,4
+70.0,female,upper extremity,4
+70.0,female,upper extremity,4
+55.0,female,lower extremity,4
+55.0,female,lower extremity,4
+55.0,female,lower extremity,4
+40.0,male,upper extremity,4
+40.0,male,upper extremity,4
+55.0,female,upper extremity,4
+55.0,female,upper extremity,4
+70.0,male,back,4
+40.0,female,lower extremity,4
+40.0,female,lower extremity,4
+40.0,female,lower extremity,4
+40.0,female,lower extremity,4
+25.0,female,back,4
+25.0,female,back,4
+25.0,female,back,4
+80.0,male,upper extremity,4
+80.0,male,upper extremity,4
+70.0,female,neck,4
+70.0,female,neck,4
+65.0,male,face,4
+65.0,male,upper extremity,4
+65.0,male,upper extremity,4
+65.0,male,upper extremity,4
+65.0,male,back,4
+65.0,male,back,4
+65.0,male,back,4
+60.0,male,abdomen,4
+75.0,female,back,4
+60.0,male,abdomen,4
+65.0,male,neck,4
+65.0,male,neck,4
+65.0,male,neck,4
+70.0,female,foot,4
+70.0,female,foot,4
+85.0,male,trunk,4
+85.0,male,trunk,4
+40.0,female,chest,4
+40.0,female,chest,4
+75.0,male,foot,4
+75.0,male,foot,4
+80.0,female,face,4
+45.0,male,back,4
+45.0,male,back,4
+55.0,male,neck,4
+55.0,male,neck,4
+60.0,male,back,4
+45.0,male,back,4
+45.0,male,back,4
+55.0,female,upper extremity,4
+55.0,female,upper extremity,4
+60.0,male,upper extremity,4
+60.0,male,upper extremity,4
+60.0,male,upper extremity,4
+35.0,female,upper extremity,4
+35.0,female,upper extremity,4
+80.0,female,face,4
+80.0,female,face,4
+25.0,female,lower extremity,4
+25.0,female,lower extremity,4
+25.0,female,lower extremity,4
+75.0,female,back,4
+75.0,female,back,4
+80.0,male,upper extremity,4
+60.0,male,back,4
+50.0,male,face,4
+50.0,male,face,4
+50.0,male,face,4
+75.0,male,back,4
+75.0,male,back,4
+50.0,male,face,4
+50.0,male,face,4
+50.0,female,foot,4
+50.0,female,foot,4
+65.0,female,lower extremity,4
+65.0,female,lower extremity,4
+60.0,male,back,4
+70.0,female,lower extremity,4
+50.0,male,face,4
+50.0,male,face,4
+70.0,female,lower extremity,4
+45.0,female,back,4
+70.0,female,lower extremity,4
+50.0,female,face,4
+50.0,female,face,4
+35.0,male,abdomen,4
+50.0,male,lower extremity,4
+70.0,female,back,4
+70.0,female,back,4
+45.0,female,lower extremity,4
+45.0,female,lower extremity,4
+45.0,female,lower extremity,4
+45.0,female,lower extremity,4
+80.0,female,neck,4
+50.0,male,trunk,4
+50.0,male,trunk,4
+55.0,male,trunk,4
+55.0,male,trunk,4
+50.0,female,back,4
+40.0,female,upper extremity,4
+40.0,female,upper extremity,4
+40.0,female,upper extremity,4
+60.0,male,face,4
+60.0,male,face,4
+45.0,male,back,4
+60.0,female,lower extremity,4
+70.0,male,neck,4
+70.0,male,face,4
+55.0,male,back,4
+55.0,male,back,4
+80.0,male,upper extremity,4
+70.0,male,face,4
+80.0,male,upper extremity,4
+85.0,female,foot,4
+85.0,female,foot,4
+55.0,male,back,4
+75.0,male,back,4
+50.0,female,upper extremity,4
+80.0,male,back,4
+45.0,female,upper extremity,4
+80.0,male,face,4
+65.0,female,upper extremity,4
+70.0,female,back,4
+70.0,female,back,4
+70.0,female,back,4
+35.0,female,abdomen,4
+55.0,male,back,4
+55.0,male,back,4
+45.0,male,back,4
+65.0,male,back,4
+65.0,male,upper extremity,4
+65.0,male,upper extremity,4
+60.0,female,back,4
+55.0,female,back,4
+35.0,male,back,4
+35.0,male,back,4
+60.0,male,lower extremity,4
+60.0,male,back,4
+60.0,male,back,4
+75.0,female,back,4
+75.0,female,back,4
+50.0,male,upper extremity,4
+50.0,male,upper extremity,4
+40.0,female,upper extremity,4
+60.0,female,lower extremity,4
+30.0,female,trunk,4
+30.0,female,trunk,4
+65.0,male,lower extremity,4
+65.0,male,lower extremity,4
+65.0,male,trunk,4
+35.0,female,lower extremity,4
+40.0,female,back,4
+40.0,female,back,4
+75.0,male,upper extremity,4
+75.0,male,upper extremity,4
+55.0,male,chest,4
+55.0,male,chest,4
+70.0,female,upper extremity,4
+50.0,female,upper extremity,4
+50.0,female,upper extremity,4
+50.0,female,upper extremity,4
+70.0,female,upper extremity,4
+70.0,female,upper extremity,4
+70.0,female,upper extremity,4
+70.0,female,upper extremity,4
+35.0,male,upper extremity,4
+50.0,female,lower extremity,4
+5.0,male,back,4
+45.0,female,neck,4
+40.0,male,face,4
+30.0,female,abdomen,4
+80.0,male,lower extremity,4
+50.0,male,trunk,4
+45.0,male,lower extremity,4
+70.0,female,back,4
+35.0,female,trunk,4
+35.0,female,neck,4
+55.0,male,back,4
+70.0,male,abdomen,4
+75.0,male,abdomen,4
+30.0,male,lower extremity,4
+40.0,female,trunk,4
+45.0,female,abdomen,4
+40.0,male,face,4
+60.0,female,back,4
+85.0,male,back,4
+70.0,male,lower extremity,4
+70.0,male,lower extremity,4
+45.0,male,foot,4
+35.0,female,lower extremity,4
+85.0,male,back,4
+60.0,female,back,4
+70.0,male,back,4
+65.0,female,upper extremity,4
+70.0,female,lower extremity,4
+70.0,male,back,4
+65.0,female,lower extremity,4
+60.0,female,upper extremity,4
+85.0,female,upper extremity,4
+75.0,female,back,4
+35.0,male,back,4
+70.0,female,lower extremity,4
+45.0,female,foot,4
+45.0,female,foot,4
+70.0,male,back,4
+40.0,female,lower extremity,4
+65.0,male,upper extremity,4
+70.0,male,neck,4
+35.0,female,upper extremity,4
+70.0,male,lower extremity,4
+70.0,male,chest,4
+80.0,male,back,4
+45.0,male,back,4
+20.0,male,back,4
+65.0,male,face,4
+65.0,male,neck,4
+65.0,male,face,4
+50.0,male,back,4
+80.0,female,lower extremity,4
+60.0,male,neck,4
+50.0,female,back,4
+30.0,female,upper extremity,4
+65.0,male,face,4
+80.0,female,lower extremity,4
+70.0,male,back,4
+65.0,female,lower extremity,4
+80.0,female,lower extremity,4
+40.0,male,back,4
+65.0,female,neck,4
+70.0,male,back,4
+60.0,male,upper extremity,4
+45.0,female,face,4
+65.0,male,upper extremity,4
+35.0,female,abdomen,4
+65.0,male,back,4
+70.0,female,lower extremity,4
+80.0,male,neck,4
+80.0,male,neck,4
+70.0,female,lower extremity,4
+50.0,female,upper extremity,4
+80.0,male,back,4
+55.0,male,upper extremity,4
+55.0,male,upper extremity,4
+55.0,male,back,4
+55.0,male,back,4
+70.0,female,back,4
+75.0,male,chest,4
+75.0,male,chest,4
+85.0,male,back,4
+85.0,male,back,4
+60.0,male,upper extremity,4
+60.0,female,back,4
+60.0,female,back,4
+70.0,male,back,4
+65.0,male,back,4
+35.0,female,upper extremity,4
+70.0,male,ear,4
+60.0,male,lower extremity,4
+70.0,male,abdomen,4
+60.0,male,lower extremity,4
+85.0,male,upper extremity,4
+60.0,female,back,4
+60.0,male,back,4
+60.0,male,back,4
+55.0,male,upper extremity,4
+40.0,female,abdomen,4
+60.0,male,upper extremity,4
+60.0,female,lower extremity,4
+60.0,female,lower extremity,4
+80.0,female,upper extremity,4
+55.0,male,back,4
+50.0,male,back,4
+80.0,male,lower extremity,4
+50.0,male,lower extremity,4
+50.0,male,lower extremity,4
+60.0,male,lower extremity,4
+50.0,female,back,4
+50.0,female,back,4
+60.0,male,back,4
+65.0,female,back,4
+65.0,female,back,4
+70.0,female,upper extremity,4
+70.0,female,upper extremity,4
+65.0,male,back,4
+65.0,male,back,4
+55.0,male,back,4
+40.0,male,back,4
+60.0,male,back,4
+40.0,female,chest,4
+80.0,female,upper extremity,4
+60.0,male,back,4
+55.0,male,upper extremity,4
+55.0,male,face,4
+55.0,male,face,4
+65.0,male,back,4
+70.0,male,ear,4
+65.0,male,abdomen,4
+65.0,female,face,4
+60.0,male,back,4
+65.0,female,upper extremity,4
+60.0,male,back,4
+50.0,female,upper extremity,4
+50.0,female,upper extremity,4
+65.0,female,foot,4
+65.0,female,back,4
+85.0,male,upper extremity,4
+85.0,male,upper extremity,4
+60.0,female,back,4
+35.0,male,back,4
+80.0,female,back,4
+65.0,male,back,4
+65.0,male,back,4
+80.0,female,chest,4
+55.0,male,upper extremity,4
+65.0,male,face,4
+35.0,female,upper extremity,4
+85.0,female,lower extremity,4
+65.0,female,foot,4
+70.0,female,upper extremity,4
+80.0,male,lower extremity,4
+65.0,female,face,4
+80.0,male,lower extremity,4
+50.0,male,back,4
+50.0,male,lower extremity,4
+50.0,male,back,4
+70.0,female,upper extremity,4
+70.0,female,upper extremity,4
+60.0,male,back,4
+60.0,male,back,4
+65.0,male,back,4
+65.0,male,back,4
+60.0,male,back,4
+85.0,male,lower extremity,4
+60.0,male,chest,4
+60.0,male,upper extremity,4
+60.0,male,chest,4
+60.0,male,back,4
+75.0,male,upper extremity,4
+75.0,male,upper extremity,4
+85.0,female,face,4
+75.0,female,back,4
+85.0,female,face,4
+65.0,male,back,4
+55.0,male,back,4
+50.0,male,lower extremity,4
+35.0,female,abdomen,4
+25.0,female,face,4
+80.0,male,chest,4
+80.0,male,chest,4
+35.0,female,upper extremity,4
+50.0,male,neck,4
+50.0,male,neck,4
+55.0,female,foot,4
+55.0,female,foot,4
+70.0,female,face,4
+85.0,female,lower extremity,4
+60.0,female,upper extremity,4
+70.0,male,abdomen,4
+65.0,female,back,4
+60.0,male,back,4
+60.0,male,back,4
+85.0,male,back,4
+55.0,female,upper extremity,4
+55.0,female,upper extremity,4
+85.0,male,lower extremity,4
+85.0,male,lower extremity,4
+55.0,female,lower extremity,4
+55.0,female,lower extremity,4
+85.0,male,back,4
+60.0,male,face,4
+75.0,male,upper extremity,4
+85.0,female,face,4
+55.0,male,back,4
+45.0,female,upper extremity,4
+80.0,female,lower extremity,4
+65.0,male,upper extremity,4
+75.0,male,back,4
+65.0,male,back,4
+55.0,male,upper extremity,4
+50.0,female,lower extremity,4
+80.0,female,lower extremity,4
+45.0,male,lower extremity,4
+40.0,female,lower extremity,4
+75.0,male,lower extremity,4
+65.0,male,back,4
+80.0,male,lower extremity,4
+45.0,male,lower extremity,4
+45.0,male,lower extremity,4
+60.0,female,back,4
+85.0,female,lower extremity,4
+70.0,female,lower extremity,4
+65.0,male,face,4
+80.0,male,lower extremity,4
+80.0,male,face,4
+75.0,male,lower extremity,4
+80.0,male,upper extremity,4
+80.0,male,upper extremity,4
+65.0,female,back,4
+65.0,female,back,4
+45.0,female,lower extremity,4
+70.0,female,upper extremity,4
+55.0,male,face,4
+55.0,male,face,4
+55.0,female,upper extremity,4
+85.0,male,chest,4
+55.0,male,upper extremity,4
+55.0,male,upper extremity,4
+60.0,female,back,4
+85.0,male,chest,4
+55.0,female,upper extremity,4
+55.0,female,upper extremity,4
+75.0,male,lower extremity,4
+45.0,female,lower extremity,4
+50.0,female,back,4
+65.0,male,back,4
+20.0,male,upper extremity,6
+20.0,male,upper extremity,6
+55.0,male,back,6
+55.0,male,back,6
+85.0,male,lower extremity,6
+85.0,male,lower extremity,6
+10.0,male,trunk,6
+10.0,male,trunk,6
+25.0,female,abdomen,6
+25.0,female,abdomen,6
+5.0,male,back,6
+5.0,male,back,6
+60.0,female,neck,6
+60.0,female,neck,6
+65.0,female,abdomen,6
+65.0,female,abdomen,6
+80.0,male,back,6
+40.0,female,chest,6
+55.0,female,face,6
+55.0,female,face,6
+50.0,female,hand,6
+50.0,female,hand,6
+55.0,male,lower extremity,6
+55.0,male,lower extremity,6
+55.0,male,lower extremity,6
+45.0,female,lower extremity,6
+60.0,male,upper extremity,6
+15.0,male,chest,6
+15.0,male,chest,6
+45.0,female,chest,6
+45.0,female,chest,6
+45.0,female,chest,6
+35.0,female,lower extremity,6
+35.0,female,lower extremity,6
+35.0,female,lower extremity,6
+45.0,male,upper extremity,6
+45.0,male,upper extremity,6
+45.0,male,upper extremity,6
+80.0,female,lower extremity,6
+80.0,female,lower extremity,6
+80.0,female,lower extremity,6
+25.0,female,back,6
+25.0,female,back,6
+25.0,female,back,6
+60.0,male,trunk,6
+60.0,male,trunk,6
+60.0,male,trunk,6
+80.0,male,lower extremity,6
+80.0,male,lower extremity,6
+55.0,female,upper extremity,6
+70.0,female,lower extremity,6
+40.0,male,lower extremity,6
+60.0,female,back,6
+85.0,female,upper extremity,6
+85.0,female,upper extremity,6
+45.0,female,abdomen,6
+70.0,female,face,6
+70.0,female,face,6
+30.0,female,lower extremity,6
+30.0,female,lower extremity,6
+75.0,female,hand,6
+75.0,female,hand,6
+70.0,male,back,6
+70.0,male,back,6
+0.0,female,back,6
+0.0,female,back,6
+45.0,female,abdomen,6
+45.0,female,abdomen,6
+85.0,male,back,6
+70.0,male,back,6
+70.0,male,back,6
+70.0,female,lower extremity,6
+70.0,female,lower extremity,6
+70.0,female,lower extremity,6
+50.0,male,abdomen,6
+55.0,male,trunk,6
+60.0,male,trunk,6
+35.0,male,face,6
+50.0,female,abdomen,6
+50.0,female,lower extremity,6
+50.0,female,abdomen,6
+80.0,male,abdomen,6
+45.0,female,trunk,6
+45.0,female,abdomen,6
+70.0,male,lower extremity,6
+35.0,male,trunk,6
+5.0,male,back,6
+80.0,male,abdomen,6
+80.0,male,abdomen,6
+80.0,male,trunk,6
+80.0,male,lower extremity,6
+75.0,male,trunk,6
+75.0,male,trunk,6
+45.0,female,trunk,6
+65.0,female,trunk,6
+50.0,female,face,6
+55.0,male,trunk,6
+55.0,male,scalp,6
+35.0,female,trunk,6
+35.0,female,trunk,6
+30.0,male,scalp,6
+70.0,female,abdomen,6
+70.0,female,abdomen,6
+75.0,male,abdomen,6
+75.0,male,back,6
+75.0,male,trunk,6
+70.0,male,trunk,6
+50.0,male,trunk,6
+50.0,male,abdomen,6
+55.0,male,lower extremity,6
+55.0,female,abdomen,6
+55.0,female,abdomen,6
+60.0,female,trunk,6
+60.0,female,trunk,6
+50.0,male,back,1
+80.0,female,face,1
+50.0,male,trunk,1
+50.0,male,trunk,1
+50.0,male,back,1
+50.0,male,back,1
+85.0,male,face,1
+85.0,male,face,1
+85.0,male,face,1
+70.0,male,back,1
+70.0,male,back,1
+60.0,male,back,1
+80.0,male,back,1
+80.0,male,back,1
+80.0,male,back,1
+65.0,female,scalp,1
+65.0,female,scalp,1
+70.0,male,back,1
+70.0,male,back,1
+70.0,male,lower extremity,1
+50.0,female,back,1
+50.0,female,back,1
+45.0,male,chest,1
+80.0,male,back,1
+85.0,male,scalp,1
+85.0,male,scalp,1
+80.0,female,scalp,1
+80.0,female,scalp,1
+75.0,female,back,1
+75.0,female,back,1
+70.0,male,back,1
+85.0,male,lower extremity,1
+70.0,male,back,1
+65.0,female,upper extremity,1
+65.0,female,upper extremity,1
+50.0,female,abdomen,1
+50.0,female,abdomen,1
+75.0,male,chest,1
+75.0,male,chest,1
+85.0,female,face,1
+85.0,female,face,1
+40.0,female,abdomen,1
+40.0,female,abdomen,1
+60.0,male,trunk,1
+60.0,male,trunk,1
+65.0,male,trunk,1
+65.0,male,trunk,1
+80.0,male,face,1
+80.0,male,face,1
+75.0,male,lower extremity,1
+75.0,male,lower extremity,1
+60.0,male,chest,1
+85.0,female,face,1
+85.0,female,face,1
+50.0,male,upper extremity,1
+50.0,male,upper extremity,1
+75.0,female,face,1
+80.0,male,scalp,1
+80.0,male,scalp,1
+80.0,male,scalp,1
+80.0,male,scalp,1
+70.0,female,face,1
+70.0,female,face,1
+75.0,male,lower extremity,1
+75.0,male,lower extremity,1
+70.0,male,face,1
+70.0,male,face,1
+70.0,male,face,1
+75.0,female,face,1
+75.0,female,face,1
+70.0,male,lower extremity,1
+70.0,male,lower extremity,1
+70.0,female,face,1
+70.0,female,face,1
+75.0,male,face,1
+75.0,male,face,1
+75.0,female,lower extremity,1
+75.0,female,lower extremity,1
+60.0,male,scalp,1
+60.0,male,scalp,1
+65.0,female,scalp,1
+50.0,female,chest,1
+50.0,female,chest,1
+50.0,female,back,1
+50.0,female,back,1
+85.0,female,scalp,1
+85.0,female,scalp,1
+80.0,female,chest,1
+80.0,female,chest,1
+40.0,male,back,1
+40.0,male,back,1
+40.0,male,back,1
+85.0,male,face,1
+85.0,male,face,1
+80.0,male,face,1
+55.0,male,upper extremity,1
+55.0,male,upper extremity,1
+85.0,female,face,1
+85.0,female,face,1
+65.0,female,neck,1
+35.0,male,back,1
+35.0,male,back,1
+35.0,male,back,1
+65.0,female,back,1
+65.0,female,back,1
+75.0,male,back,1
+75.0,male,back,1
+75.0,male,back,1
+85.0,male,face,1
+75.0,male,back,1
+75.0,male,back,1
+50.0,female,back,1
+75.0,male,back,1
+75.0,male,back,1
+50.0,male,back,1
+75.0,male,trunk,1
+75.0,male,trunk,1
+50.0,male,lower extremity,1
+50.0,male,lower extremity,1
+50.0,male,lower extremity,1
+75.0,male,abdomen,1
+75.0,male,abdomen,1
+75.0,male,abdomen,1
+65.0,male,face,1
+65.0,male,face,1
+65.0,male,face,1
+25.0,male,back,1
+25.0,male,back,1
+25.0,male,back,1
+70.0,male,face,1
+70.0,male,face,1
+70.0,male,face,1
+70.0,male,face,1
+60.0,male,upper extremity,1
+60.0,male,upper extremity,1
+30.0,female,back,1
+30.0,female,back,1
+40.0,female,back,1
+40.0,female,back,1
+80.0,female,back,1
+80.0,female,back,1
+80.0,male,back,1
+80.0,male,back,1
+80.0,male,back,1
+65.0,female,back,1
+65.0,female,back,1
+65.0,female,back,1
+65.0,male,back,1
+65.0,male,back,1
+65.0,male,back,1
+85.0,male,face,1
+85.0,male,face,1
+70.0,male,chest,1
+70.0,male,chest,1
+80.0,female,face,1
+80.0,female,face,1
+65.0,male,neck,1
+65.0,male,neck,1
+45.0,female,unknown,1
+45.0,female,unknown,1
+85.0,female,neck,1
+85.0,female,neck,1
+70.0,male,lower extremity,1
+70.0,male,lower extremity,1
+70.0,male,lower extremity,1
+80.0,male,upper extremity,1
+40.0,female,abdomen,1
+60.0,male,chest,1
+30.0,female,back,1
+30.0,female,back,1
+70.0,male,trunk,1
+55.0,female,face,1
+85.0,female,face,1
+65.0,male,back,1
+60.0,female,chest,1
+65.0,male,back,1
+65.0,male,back,1
+80.0,female,neck,1
+80.0,male,back,1
+75.0,male,back,1
+70.0,male,upper extremity,1
+70.0,male,foot,1
+40.0,male,back,1
+55.0,male,back,1
+50.0,male,lower extremity,1
+45.0,female,back,1
+75.0,male,upper extremity,1
+75.0,female,back,1
+75.0,female,back,1
+65.0,male,chest,1
+65.0,male,back,1
+60.0,female,lower extremity,1
+85.0,female,back,1
+60.0,male,neck,1
+85.0,male,back,1
+70.0,female,lower extremity,1
+75.0,male,back,1
+60.0,male,back,1
+70.0,female,upper extremity,1
+70.0,female,upper extremity,1
+70.0,male,back,1
+70.0,male,back,1
+70.0,male,back,1
+65.0,male,face,1
+65.0,male,face,1
+45.0,male,back,1
+45.0,male,back,1
+70.0,male,face,1
+70.0,male,face,1
+80.0,male,back,1
+55.0,male,back,1
+75.0,male,back,1
+65.0,female,back,1
+65.0,female,chest,1
+65.0,female,back,1
+65.0,female,back,1
+65.0,female,abdomen,1
+65.0,female,abdomen,1
+85.0,male,back,1
+70.0,male,lower extremity,1
+80.0,male,lower extremity,1
+50.0,male,lower extremity,1
+75.0,male,back,1
+65.0,male,back,1
+65.0,male,back,1
+45.0,female,face,1
+70.0,female,back,1
+75.0,male,back,1
+70.0,female,chest,1
+75.0,female,neck,1
+80.0,female,back,1
+40.0,male,back,1
+45.0,female,upper extremity,1
+65.0,male,back,1
+40.0,female,chest,1
+65.0,female,back,1
+75.0,male,back,1
+80.0,male,face,1
+80.0,male,face,1
+45.0,male,neck,1
+85.0,female,lower extremity,1
+85.0,female,back,1
+85.0,female,back,1
+45.0,male,lower extremity,1
+55.0,male,chest,1
+80.0,male,abdomen,1
+80.0,male,abdomen,1
+80.0,male,abdomen,1
+80.0,female,lower extremity,1
+75.0,female,face,1
+65.0,female,upper extremity,1
+80.0,male,face,1
+80.0,male,upper extremity,1
+80.0,male,chest,1
+40.0,male,back,1
+40.0,male,back,1
+40.0,male,back,1
+75.0,male,back,1
+75.0,male,back,1
+75.0,male,back,1
+65.0,male,lower extremity,1
+55.0,male,back,1
+70.0,female,face,1
+80.0,male,face,1
+65.0,male,chest,1
+55.0,male,chest,1
+65.0,female,back,1
+70.0,female,lower extremity,1
+75.0,male,back,1
+45.0,male,chest,1
+80.0,male,face,1
+80.0,male,face,1
+55.0,female,back,1
+55.0,female,back,1
+55.0,female,back,1
+80.0,male,back,1
+85.0,female,back,1
+85.0,female,back,1
+75.0,female,back,1
+65.0,male,face,1
+40.0,female,back,1
+40.0,female,back,1
+50.0,female,back,1
+65.0,female,face,1
+65.0,female,face,1
+65.0,female,face,1
+45.0,male,chest,1
+80.0,female,upper extremity,1
+55.0,male,back,1
+70.0,female,lower extremity,1
+65.0,female,lower extremity,1
+80.0,male,upper extremity,1
+85.0,male,back,1
+75.0,male,upper extremity,1
+70.0,female,upper extremity,1
+70.0,female,upper extremity,1
+70.0,female,upper extremity,1
+75.0,male,scalp,1
+60.0,male,lower extremity,1
+60.0,male,lower extremity,1
+70.0,male,chest,1
+70.0,male,chest,1
+70.0,male,chest,1
+65.0,female,hand,1
+65.0,female,hand,1
+50.0,female,back,1
+65.0,female,face,1
+65.0,female,face,1
+65.0,female,face,1
+65.0,female,lower extremity,1
+70.0,male,back,1
+40.0,female,lower extremity,1
+70.0,female,back,1
+70.0,female,back,1
+85.0,male,back,1
+70.0,female,face,1
+80.0,male,back,1
+80.0,male,back,1
+75.0,female,upper extremity,1
+80.0,female,foot,1
+80.0,female,foot,1
+80.0,female,foot,1
+60.0,female,back,1
+75.0,male,back,1
+65.0,male,chest,1
+85.0,male,back,1
+85.0,male,back,1
+70.0,female,neck,1
+70.0,female,neck,1
+45.0,male,chest,1
+45.0,male,chest,1
+85.0,female,face,1
+75.0,male,lower extremity,1
+75.0,male,lower extremity,1
+75.0,male,lower extremity,1
+65.0,male,upper extremity,1
+65.0,male,upper extremity,1
+80.0,male,lower extremity,1
+80.0,male,lower extremity,1
+80.0,male,back,1
+80.0,male,back,1
+80.0,male,back,1
+60.0,male,back,1
+65.0,female,back,1
+65.0,female,back,1
+45.0,male,upper extremity,1
+45.0,male,upper extremity,1
+70.0,male,back,1
+70.0,male,back,1
+60.0,female,back,1
+65.0,female,back,1
+75.0,female,back,1
+85.0,male,back,1
+80.0,male,back,1
+75.0,male,lower extremity,1
+70.0,female,back,1
+35.0,male,face,1
+35.0,male,face,1
+70.0,female,back,1
+70.0,female,back,1
+70.0,female,back,1
+70.0,male,neck,1
+55.0,male,back,1
+55.0,male,back,1
+65.0,female,lower extremity,1
+65.0,female,lower extremity,1
+60.0,female,back,1
+75.0,female,lower extremity,1
+60.0,female,chest,1
+70.0,female,lower extremity,1
+80.0,female,lower extremity,1
+60.0,female,upper extremity,1
+60.0,female,upper extremity,1
+70.0,female,back,1
+40.0,female,lower extremity,1
+85.0,male,neck,1
+60.0,female,upper extremity,1
+80.0,male,back,1
+80.0,female,lower extremity,1
+80.0,female,lower extremity,1
+70.0,male,upper extremity,1
+45.0,female,back,1
+45.0,female,back,1
+65.0,male,chest,1
+65.0,male,chest,1
+75.0,male,lower extremity,1
+75.0,male,lower extremity,1
+70.0,female,back,1
+45.0,female,back,1
+55.0,female,back,1
+75.0,male,face,1
+75.0,female,back,1
+55.0,female,back,1
+50.0,female,chest,1
+80.0,male,upper extremity,1
+75.0,male,neck,1
+65.0,female,chest,1
+60.0,male,abdomen,1
+65.0,male,face,1
+85.0,male,upper extremity,1
+75.0,male,face,1
+70.0,male,back,1
+50.0,male,back,1
+65.0,male,face,1
+75.0,male,scalp,1
+75.0,male,scalp,1
+70.0,male,unknown,1
+70.0,male,unknown,1
+45.0,male,chest,1
+40.0,female,abdomen,1
+40.0,female,abdomen,1
+45.0,female,foot,5
+45.0,female,neck,5
+55.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+40.0,male,trunk,5
+45.0,female,upper extremity,5
+45.0,female,neck,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,abdomen,5
+45.0,female,genital,5
+45.0,female,back,5
+45.0,female,trunk,5
+45.0,female,back,5
+45.0,female,lower extremity,5
+50.0,male,upper extremity,5
+50.0,male,trunk,5
+50.0,male,lower extremity,5
+50.0,male,lower extremity,5
+50.0,male,upper extremity,5
+50.0,male,upper extremity,5
+50.0,male,trunk,5
+50.0,male,abdomen,5
+50.0,male,back,5
+50.0,male,lower extremity,5
+50.0,male,lower extremity,5
+50.0,male,upper extremity,5
+50.0,male,lower extremity,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,back,5
+50.0,male,foot,5
+45.0,male,trunk,5
+40.0,female,upper extremity,5
+60.0,male,back,5
+45.0,male,upper extremity,5
+40.0,female,trunk,5
+45.0,male,trunk,5
+40.0,female,lower extremity,5
+45.0,male,abdomen,5
+45.0,male,trunk,5
+45.0,male,trunk,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+60.0,female,lower extremity,5
+45.0,male,back,5
+45.0,male,back,5
+45.0,male,lower extremity,5
+45.0,male,foot,5
+55.0,male,lower extremity,5
+55.0,male,back,5
+55.0,male,back,5
+55.0,male,back,5
+55.0,male,lower extremity,5
+55.0,male,lower extremity,5
+55.0,male,abdomen,5
+45.0,male,trunk,5
+55.0,male,trunk,5
+45.0,male,upper extremity,5
+45.0,male,back,5
+45.0,male,lower extremity,5
+50.0,female,upper extremity,5
+55.0,male,lower extremity,5
+35.0,male,back,5
+55.0,male,upper extremity,5
+55.0,male,upper extremity,5
+55.0,male,abdomen,5
+55.0,male,upper extremity,5
+55.0,male,lower extremity,5
+55.0,male,back,5
+55.0,male,back,5
+55.0,male,upper extremity,5
+55.0,male,upper extremity,5
+55.0,male,trunk,5
+55.0,male,trunk,5
+55.0,male,lower extremity,5
+55.0,male,lower extremity,5
+55.0,male,foot,5
+55.0,male,lower extremity,5
+55.0,male,lower extremity,5
+55.0,male,foot,5
+45.0,male,trunk,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+45.0,male,genital,5
+45.0,male,upper extremity,5
+55.0,female,trunk,5
+45.0,female,lower extremity,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+60.0,male,abdomen,5
+45.0,female,genital,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+65.0,male,abdomen,5
+45.0,female,back,5
+45.0,female,trunk,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+30.0,female,abdomen,5
+75.0,male,abdomen,5
+50.0,female,trunk,5
+50.0,female,trunk,5
+5.0,male,upper extremity,5
+50.0,female,abdomen,5
+50.0,female,trunk,5
+45.0,female,abdomen,5
+50.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,trunk,5
+45.0,female,upper extremity,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,lower extremity,5
+45.0,female,upper extremity,5
+45.0,female,trunk,5
+45.0,female,lower extremity,5
+45.0,female,upper extremity,5
+45.0,female,lower extremity,5
+65.0,female,trunk,5
+65.0,female,abdomen,5
+65.0,female,abdomen,5
+55.0,female,neck,5
+65.0,female,back,5
+65.0,female,lower extremity,5
+65.0,female,lower extremity,5
+40.0,female,lower extremity,5
+50.0,female,back,5
+50.0,female,lower extremity,5
+50.0,female,trunk,5
+50.0,female,abdomen,5
+50.0,female,abdomen,5
+50.0,female,upper extremity,5
+50.0,female,trunk,5
+50.0,female,upper extremity,5
+50.0,female,trunk,5
+50.0,female,abdomen,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+50.0,female,back,5
+50.0,female,trunk,5
+50.0,female,trunk,5
+50.0,male,back,5
+50.0,female,lower extremity,5
+40.0,male,abdomen,5
+45.0,male,back,5
+50.0,female,genital,5
+50.0,female,lower extremity,5
+50.0,female,trunk,5
+50.0,female,upper extremity,5
+50.0,female,trunk,5
+50.0,female,abdomen,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+50.0,male,lower extremity,5
+50.0,male,upper extremity,5
+40.0,male,trunk,5
+40.0,male,upper extremity,5
+40.0,male,trunk,5
+40.0,male,abdomen,5
+40.0,male,abdomen,5
+45.0,female,back,5
+40.0,male,abdomen,5
+40.0,male,abdomen,5
+40.0,male,back,5
+40.0,male,trunk,5
+40.0,male,back,5
+35.0,male,lower extremity,5
+35.0,male,lower extremity,5
+45.0,female,foot,5
+45.0,female,lower extremity,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,abdomen,5
+45.0,female,abdomen,5
+45.0,female,abdomen,5
+45.0,female,lower extremity,5
+45.0,female,back,5
+45.0,female,trunk,5
+45.0,female,back,5
+45.0,female,trunk,5
+50.0,female,back,5
+40.0,female,trunk,5
+25.0,female,neck,5
+25.0,female,trunk,5
+25.0,female,lower extremity,5
+35.0,female,abdomen,5
+45.0,female,lower extremity,5
+55.0,male,back,5
+55.0,male,trunk,5
+55.0,male,abdomen,5
+55.0,male,abdomen,5
+55.0,male,abdomen,5
+55.0,male,abdomen,5
+55.0,male,foot,5
+55.0,male,trunk,5
+55.0,male,trunk,5
+55.0,male,trunk,5
+55.0,male,back,5
+55.0,male,back,5
+55.0,male,lower extremity,5
+65.0,female,trunk,5
+30.0,female,back,5
+75.0,female,abdomen,5
+45.0,male,back,5
+75.0,female,trunk,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+55.0,female,back,5
+50.0,male,lower extremity,5
+50.0,male,foot,5
+50.0,male,face,5
+60.0,male,abdomen,5
+50.0,female,abdomen,5
+50.0,female,lower extremity,5
+50.0,female,abdomen,5
+50.0,female,lower extremity,5
+50.0,female,trunk,5
+50.0,female,genital,5
+50.0,female,back,5
+50.0,female,trunk,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+50.0,male,abdomen,5
+50.0,male,trunk,5
+35.0,female,abdomen,5
+35.0,female,lower extremity,5
+35.0,female,back,5
+60.0,male,trunk,5
+35.0,female,lower extremity,5
+60.0,male,back,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+45.0,male,trunk,5
+45.0,male,trunk,5
+45.0,female,abdomen,5
+45.0,male,trunk,5
+45.0,male,abdomen,5
+45.0,male,lower extremity,5
+45.0,male,trunk,5
+50.0,female,lower extremity,5
+45.0,male,back,5
+45.0,male,back,5
+45.0,female,lower extremity,5
+45.0,female,abdomen,5
+55.0,male,lower extremity,5
+45.0,female,back,5
+45.0,female,upper extremity,5
+45.0,female,upper extremity,5
+45.0,female,lower extremity,5
+45.0,female,trunk,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,upper extremity,5
+45.0,female,lower extremity,5
+45.0,female,abdomen,5
+45.0,female,lower extremity,5
+40.0,female,lower extremity,5
+45.0,female,upper extremity,5
+45.0,female,upper extremity,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,abdomen,5
+45.0,female,abdomen,5
+50.0,male,trunk,5
+45.0,female,foot,5
+45.0,female,lower extremity,5
+45.0,female,back,5
+45.0,female,back,5
+45.0,female,back,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,abdomen,5
+45.0,female,trunk,5
+45.0,female,genital,5
+75.0,female,lower extremity,5
+75.0,female,lower extremity,5
+45.0,female,back,5
+45.0,female,trunk,5
+50.0,female,abdomen,5
+50.0,female,abdomen,5
+50.0,female,trunk,5
+50.0,female,lower extremity,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,foot,5
+55.0,female,lower extremity,5
+50.0,male,trunk,5
+70.0,male,abdomen,5
+50.0,male,trunk,5
+50.0,male,back,5
+50.0,male,lower extremity,5
+55.0,male,trunk,5
+55.0,male,lower extremity,5
+55.0,male,abdomen,5
+55.0,male,abdomen,5
+55.0,male,abdomen,5
+55.0,male,abdomen,5
+55.0,male,abdomen,5
+55.0,male,abdomen,5
+55.0,male,lower extremity,5
+55.0,male,trunk,5
+55.0,male,back,5
+55.0,male,lower extremity,5
+40.0,female,trunk,5
+35.0,male,trunk,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+40.0,female,abdomen,5
+40.0,female,abdomen,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+40.0,female,back,5
+40.0,female,trunk,5
+55.0,male,abdomen,5
+25.0,female,upper extremity,5
+55.0,male,lower extremity,5
+55.0,male,back,5
+35.0,female,trunk,5
+40.0,male,lower extremity,5
+55.0,male,upper extremity,5
+55.0,male,lower extremity,5
+55.0,male,neck,5
+45.0,female,abdomen,5
+45.0,female,upper extremity,5
+45.0,female,lower extremity,5
+40.0,male,abdomen,5
+50.0,male,back,5
+45.0,male,lower extremity,5
+45.0,female,abdomen,5
+45.0,female,abdomen,5
+45.0,female,lower extremity,5
+55.0,female,trunk,5
+40.0,female,abdomen,5
+45.0,female,back,5
+45.0,female,back,5
+45.0,female,foot,5
+55.0,male,lower extremity,5
+55.0,male,trunk,5
+60.0,male,trunk,5
+60.0,male,trunk,5
+75.0,male,back,5
+45.0,male,lower extremity,5
+60.0,male,trunk,5
+60.0,male,lower extremity,5
+45.0,female,foot,5
+45.0,female,foot,5
+55.0,female,abdomen,5
+45.0,female,abdomen,5
+45.0,female,abdomen,5
+45.0,female,back,5
+45.0,female,lower extremity,5
+45.0,female,upper extremity,5
+65.0,female,upper extremity,5
+40.0,female,upper extremity,5
+40.0,female,trunk,5
+55.0,female,genital,5
+40.0,female,genital,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+40.0,male,trunk,5
+40.0,female,back,5
+50.0,female,upper extremity,5
+45.0,male,lower extremity,5
+50.0,female,upper extremity,5
+45.0,male,upper extremity,5
+45.0,male,trunk,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+45.0,male,genital,5
+45.0,male,back,5
+45.0,male,upper extremity,5
+45.0,male,back,5
+45.0,male,back,5
+45.0,male,lower extremity,5
+35.0,male,upper extremity,5
+35.0,male,lower extremity,5
+35.0,male,lower extremity,5
+35.0,male,lower extremity,5
+35.0,male,upper extremity,5
+35.0,male,upper extremity,5
+35.0,male,trunk,5
+35.0,male,trunk,5
+35.0,male,lower extremity,5
+35.0,male,abdomen,5
+35.0,male,abdomen,5
+35.0,male,lower extremity,5
+35.0,male,lower extremity,5
+35.0,male,neck,5
+35.0,male,back,5
+35.0,male,back,5
+35.0,male,back,5
+35.0,male,lower extremity,5
+35.0,male,lower extremity,5
+50.0,male,trunk,5
+35.0,male,lower extremity,5
+35.0,male,trunk,5
+35.0,male,lower extremity,5
+35.0,male,lower extremity,5
+35.0,male,lower extremity,5
+35.0,male,lower extremity,5
+50.0,female,abdomen,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+50.0,female,upper extremity,5
+50.0,female,upper extremity,5
+75.0,female,trunk,5
+75.0,male,lower extremity,5
+75.0,male,abdomen,5
+75.0,male,trunk,5
+75.0,male,trunk,5
+75.0,male,hand,5
+75.0,male,back,5
+75.0,male,back,5
+75.0,male,lower extremity,5
+35.0,female,trunk,5
+40.0,female,back,5
+40.0,female,lower extremity,5
+40.0,female,foot,5
+50.0,male,trunk,5
+50.0,male,abdomen,5
+50.0,male,foot,5
+50.0,male,lower extremity,5
+80.0,male,lower extremity,5
+35.0,female,trunk,5
+35.0,female,trunk,5
+35.0,female,abdomen,5
+35.0,female,abdomen,5
+35.0,female,lower extremity,5
+35.0,female,lower extremity,5
+35.0,female,lower extremity,5
+35.0,female,back,5
+35.0,female,back,5
+35.0,female,trunk,5
+35.0,female,lower extremity,5
+45.0,male,lower extremity,5
+45.0,male,back,5
+45.0,male,abdomen,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+45.0,male,back,5
+45.0,male,lower extremity,5
+45.0,male,abdomen,5
+55.0,male,trunk,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+45.0,male,upper extremity,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+55.0,male,upper extremity,5
+55.0,male,lower extremity,5
+55.0,male,lower extremity,5
+55.0,male,trunk,5
+35.0,female,upper extremity,5
+55.0,male,upper extremity,5
+55.0,male,trunk,5
+55.0,male,back,5
+55.0,male,back,5
+55.0,male,lower extremity,5
+50.0,female,lower extremity,5
+70.0,male,trunk,5
+40.0,male,trunk,5
+50.0,female,upper extremity,5
+50.0,female,back,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+50.0,female,upper extremity,5
+50.0,female,foot,5
+40.0,female,abdomen,5
+40.0,female,trunk,5
+20.0,female,trunk,5
+20.0,female,lower extremity,5
+20.0,female,neck,5
+20.0,female,back,5
+30.0,male,trunk,5
+30.0,male,upper extremity,5
+30.0,male,back,5
+30.0,male,lower extremity,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+60.0,male,upper extremity,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+45.0,male,lower extremity,5
+45.0,male,back,5
+50.0,female,trunk,5
+65.0,female,upper extremity,5
+20.0,female,upper extremity,5
+50.0,female,abdomen,5
+50.0,female,foot,5
+50.0,male,lower extremity,5
+50.0,female,trunk,5
+40.0,male,chest,5
+40.0,male,neck,5
+40.0,male,trunk,5
+40.0,male,trunk,5
+40.0,male,abdomen,5
+40.0,male,lower extremity,5
+40.0,male,foot,5
+40.0,male,lower extremity,5
+40.0,male,lower extremity,5
+40.0,male,lower extremity,5
+40.0,male,trunk,5
+40.0,male,back,5
+40.0,male,lower extremity,5
+80.0,male,trunk,5
+55.0,female,trunk,5
+55.0,female,abdomen,5
+45.0,female,back,5
+55.0,female,abdomen,5
+35.0,male,trunk,5
+20.0,male,back,5
+20.0,male,trunk,5
+45.0,female,abdomen,5
+60.0,male,lower extremity,5
+45.0,female,abdomen,5
+45.0,female,trunk,5
+45.0,female,lower extremity,5
+45.0,female,back,5
+45.0,female,back,5
+45.0,female,back,5
+45.0,female,lower extremity,5
+60.0,male,trunk,5
+50.0,female,abdomen,5
+50.0,female,abdomen,5
+50.0,female,abdomen,5
+50.0,female,trunk,5
+50.0,female,back,5
+50.0,female,trunk,5
+50.0,female,lower extremity,5
+50.0,female,back,5
+50.0,female,back,5
+50.0,female,back,5
+50.0,female,upper extremity,5
+45.0,female,upper extremity,5
+45.0,female,upper extremity,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,genital,5
+45.0,female,trunk,5
+45.0,female,back,5
+45.0,female,lower extremity,5
+30.0,male,trunk,5
+30.0,male,abdomen,5
+30.0,male,lower extremity,5
+30.0,male,back,5
+50.0,male,lower extremity,5
+30.0,male,back,5
+30.0,male,trunk,5
+30.0,male,trunk,5
+30.0,male,lower extremity,5
+35.0,male,trunk,5
+25.0,female,abdomen,5
+75.0,female,lower extremity,5
+60.0,male,lower extremity,5
+55.0,female,lower extremity,5
+35.0,female,upper extremity,5
+60.0,male,abdomen,5
+60.0,male,trunk,5
+50.0,female,trunk,5
+60.0,male,abdomen,5
+45.0,female,abdomen,5
+60.0,male,trunk,5
+60.0,male,lower extremity,5
+60.0,male,foot,5
+55.0,male,foot,5
+55.0,male,upper extremity,5
+55.0,male,trunk,5
+55.0,male,trunk,5
+55.0,male,abdomen,5
+55.0,male,abdomen,5
+55.0,male,lower extremity,5
+55.0,male,trunk,5
+35.0,female,upper extremity,5
+35.0,female,upper extremity,5
+35.0,female,trunk,5
+35.0,female,trunk,5
+35.0,female,trunk,5
+35.0,female,lower extremity,5
+35.0,female,trunk,5
+65.0,male,lower extremity,5
+45.0,male,trunk,5
+45.0,male,back,5
+5.0,male,upper extremity,5
+5.0,male,abdomen,5
+60.0,male,upper extremity,5
+60.0,male,trunk,5
+60.0,male,abdomen,5
+45.0,female,upper extremity,5
+45.0,female,abdomen,5
+45.0,female,lower extremity,5
+45.0,male,trunk,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+50.0,female,lower extremity,5
+40.0,female,upper extremity,5
+40.0,female,trunk,5
+40.0,female,trunk,5
+40.0,male,trunk,5
+35.0,female,abdomen,5
+35.0,female,abdomen,5
+35.0,female,trunk,5
+35.0,female,trunk,5
+5.0,male,lower extremity,5
+5.0,male,lower extremity,5
+45.0,female,foot,5
+5.0,male,trunk,5
+5.0,male,trunk,5
+5.0,male,abdomen,5
+5.0,male,abdomen,5
+5.0,male,abdomen,5
+5.0,male,lower extremity,5
+5.0,male,lower extremity,5
+5.0,male,back,5
+5.0,male,trunk,5
+35.0,male,upper extremity,5
+65.0,female,upper extremity,5
+65.0,female,upper extremity,5
+65.0,female,lower extremity,5
+65.0,female,lower extremity,5
+45.0,female,trunk,5
+45.0,female,lower extremity,5
+45.0,female,foot,5
+45.0,female,back,5
+45.0,female,trunk,5
+50.0,male,trunk,5
+65.0,female,abdomen,5
+65.0,female,foot,5
+65.0,female,back,5
+65.0,female,trunk,5
+65.0,female,trunk,5
+65.0,female,trunk,5
+65.0,female,trunk,5
+65.0,female,lower extremity,5
+35.0,female,lower extremity,5
+35.0,female,lower extremity,5
+60.0,male,upper extremity,5
+35.0,female,foot,5
+60.0,male,trunk,5
+60.0,male,abdomen,5
+60.0,male,abdomen,5
+60.0,male,lower extremity,5
+60.0,male,lower extremity,5
+60.0,male,lower extremity,5
+60.0,male,lower extremity,5
+50.0,female,trunk,5
+50.0,female,trunk,5
+50.0,female,abdomen,5
+50.0,female,genital,5
+50.0,female,lower extremity,5
+50.0,female,back,5
+50.0,female,back,5
+50.0,female,upper extremity,5
+50.0,female,hand,5
+50.0,female,unknown,5
+55.0,male,lower extremity,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+55.0,female,trunk,5
+55.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,abdomen,5
+45.0,female,upper extremity,5
+45.0,female,back,5
+50.0,female,lower extremity,5
+45.0,female,foot,5
+45.0,female,hand,5
+40.0,male,trunk,5
+45.0,female,abdomen,5
+40.0,male,lower extremity,5
+40.0,male,lower extremity,5
+40.0,female,lower extremity,5
+50.0,male,abdomen,5
+50.0,male,back,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,upper extremity,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,lower extremity,5
+40.0,female,lower extremity,5
+40.0,female,trunk,5
+40.0,female,lower extremity,5
+40.0,female,trunk,5
+75.0,female,abdomen,5
+75.0,female,lower extremity,5
+70.0,male,face,5
+55.0,female,genital,5
+55.0,female,back,5
+55.0,female,trunk,5
+55.0,female,lower extremity,5
+45.0,female,upper extremity,5
+30.0,female,foot,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,lower extremity,5
+15.0,male,back,5
+55.0,female,lower extremity,5
+55.0,female,trunk,5
+55.0,female,trunk,5
+75.0,female,trunk,5
+45.0,male,lower extremity,5
+60.0,male,back,5
+55.0,male,trunk,5
+55.0,male,abdomen,5
+55.0,male,trunk,5
+55.0,male,lower extremity,5
+55.0,male,trunk,5
+55.0,male,abdomen,5
+55.0,male,neck,5
+55.0,male,back,5
+55.0,male,trunk,5
+55.0,male,back,5
+55.0,male,lower extremity,5
+55.0,male,lower extremity,5
+65.0,female,lower extremity,5
+65.0,female,abdomen,5
+65.0,female,back,5
+65.0,female,lower extremity,5
+45.0,male,foot,5
+50.0,female,trunk,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+50.0,female,trunk,5
+50.0,female,abdomen,5
+50.0,female,upper extremity,5
+50.0,female,upper extremity,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+50.0,female,back,5
+50.0,female,trunk,5
+50.0,female,trunk,5
+50.0,female,back,5
+50.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,upper extremity,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,abdomen,5
+55.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,upper extremity,5
+45.0,female,back,5
+45.0,female,trunk,5
+45.0,female,back,5
+45.0,female,trunk,5
+45.0,female,lower extremity,5
+45.0,female,neck,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+40.0,female,trunk,5
+60.0,male,upper extremity,5
+55.0,female,back,5
+55.0,female,abdomen,5
+55.0,female,lower extremity,5
+65.0,female,trunk,5
+65.0,female,trunk,5
+65.0,female,upper extremity,5
+65.0,female,back,5
+65.0,female,lower extremity,5
+65.0,female,lower extremity,5
+65.0,female,lower extremity,5
+65.0,female,lower extremity,5
+65.0,female,lower extremity,5
+65.0,female,lower extremity,5
+65.0,male,lower extremity,5
+40.0,female,abdomen,5
+65.0,male,abdomen,5
+65.0,male,back,5
+65.0,male,trunk,5
+65.0,male,trunk,5
+65.0,male,trunk,5
+45.0,female,upper extremity,5
+45.0,female,abdomen,5
+45.0,female,lower extremity,5
+45.0,female,back,5
+40.0,female,abdomen,5
+45.0,female,lower extremity,5
+40.0,female,abdomen,5
+40.0,female,lower extremity,5
+40.0,female,trunk,5
+40.0,female,trunk,5
+40.0,female,lower extremity,5
+40.0,female,back,5
+40.0,female,trunk,5
+60.0,female,foot,5
+60.0,female,hand,5
+60.0,female,foot,5
+55.0,male,trunk,5
+55.0,male,trunk,5
+55.0,male,genital,5
+55.0,male,upper extremity,5
+55.0,male,upper extremity,5
+55.0,male,back,5
+55.0,male,lower extremity,5
+80.0,male,trunk,5
+80.0,male,abdomen,5
+80.0,male,back,5
+80.0,male,back,5
+80.0,male,lower extremity,5
+80.0,male,lower extremity,5
+80.0,male,lower extremity,5
+80.0,male,lower extremity,5
+60.0,female,trunk,5
+60.0,female,back,5
+50.0,male,back,5
+70.0,female,trunk,5
+70.0,female,foot,5
+75.0,male,back,5
+50.0,female,neck,5
+50.0,female,abdomen,5
+50.0,female,abdomen,5
+50.0,female,abdomen,5
+60.0,female,lower extremity,5
+50.0,male,lower extremity,5
+70.0,female,trunk,5
+70.0,female,abdomen,5
+70.0,female,upper extremity,5
+70.0,female,lower extremity,5
+70.0,female,lower extremity,5
+70.0,female,lower extremity,5
+70.0,female,back,5
+70.0,female,lower extremity,5
+60.0,female,scalp,5
+60.0,female,back,5
+60.0,female,lower extremity,5
+80.0,male,upper extremity,5
+80.0,male,back,5
+80.0,male,upper extremity,5
+50.0,male,back,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,abdomen,5
+50.0,male,lower extremity,5
+50.0,male,upper extremity,5
+50.0,male,back,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,back,5
+65.0,male,trunk,5
+65.0,male,trunk,5
+65.0,male,abdomen,5
+45.0,male,back,5
+65.0,male,trunk,5
+65.0,male,back,5
+65.0,male,lower extremity,5
+45.0,male,face,5
+65.0,male,lower extremity,5
+50.0,female,lower extremity,5
+65.0,male,lower extremity,5
+65.0,male,lower extremity,5
+55.0,male,trunk,5
+55.0,male,abdomen,5
+55.0,male,abdomen,5
+55.0,male,abdomen,5
+55.0,male,trunk,5
+50.0,female,back,5
+50.0,female,lower extremity,5
+70.0,male,trunk,5
+70.0,male,lower extremity,5
+70.0,male,unknown,5
+60.0,female,lower extremity,5
+60.0,female,trunk,5
+60.0,female,lower extremity,5
+60.0,female,abdomen,5
+60.0,female,lower extremity,5
+60.0,female,lower extremity,5
+40.0,male,trunk,5
+40.0,male,trunk,5
+40.0,male,lower extremity,5
+40.0,male,lower extremity,5
+40.0,male,trunk,5
+40.0,male,lower extremity,5
+40.0,male,back,5
+40.0,male,lower extremity,5
+40.0,male,abdomen,5
+40.0,male,abdomen,5
+50.0,female,lower extremity,5
+50.0,female,abdomen,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+55.0,female,abdomen,5
+85.0,male,lower extremity,5
+55.0,female,trunk,5
+55.0,female,abdomen,5
+55.0,female,abdomen,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+50.0,female,abdomen,5
+50.0,female,abdomen,5
+50.0,female,upper extremity,5
+75.0,male,chest,5
+60.0,male,lower extremity,5
+75.0,male,trunk,5
+50.0,male,back,5
+80.0,male,trunk,5
+75.0,male,abdomen,5
+75.0,male,abdomen,5
+75.0,male,back,5
+75.0,male,trunk,5
+75.0,male,lower extremity,5
+75.0,male,lower extremity,5
+60.0,male,abdomen,5
+60.0,male,abdomen,5
+60.0,male,back,5
+60.0,male,trunk,5
+60.0,male,lower extremity,5
+60.0,male,trunk,5
+60.0,male,back,5
+60.0,male,upper extremity,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+60.0,male,trunk,5
+60.0,female,lower extremity,5
+60.0,female,genital,5
+50.0,male,abdomen,5
+60.0,female,trunk,5
+60.0,female,foot,5
+55.0,female,trunk,5
+55.0,female,abdomen,5
+55.0,female,upper extremity,5
+55.0,female,foot,5
+55.0,female,trunk,5
+55.0,female,trunk,5
+55.0,female,lower extremity,5
+70.0,female,lower extremity,5
+60.0,male,trunk,5
+60.0,male,lower extremity,5
+60.0,male,lower extremity,5
+50.0,male,back,5
+60.0,male,back,5
+60.0,male,trunk,5
+60.0,male,trunk,5
+60.0,male,back,5
+40.0,male,lower extremity,5
+40.0,male,back,5
+40.0,male,trunk,5
+40.0,male,back,5
+50.0,male,abdomen,5
+40.0,male,trunk,5
+40.0,male,upper extremity,5
+40.0,male,upper extremity,5
+40.0,male,trunk,5
+40.0,male,lower extremity,5
+50.0,male,back,5
+40.0,female,trunk,5
+40.0,female,lower extremity,5
+40.0,female,upper extremity,5
+50.0,male,upper extremity,5
+50.0,male,back,5
+45.0,male,abdomen,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,back,5
+60.0,male,trunk,5
+60.0,male,genital,5
+60.0,male,abdomen,5
+60.0,male,abdomen,5
+50.0,male,trunk,5
+45.0,male,abdomen,5
+40.0,female,trunk,5
+55.0,female,lower extremity,5
+60.0,male,lower extremity,5
+60.0,male,lower extremity,5
+80.0,male,trunk,5
+80.0,male,abdomen,5
+80.0,male,abdomen,5
+80.0,male,back,5
+80.0,male,trunk,5
+80.0,male,trunk,5
+80.0,male,abdomen,5
+35.0,male,lower extremity,5
+35.0,male,back,5
+35.0,male,back,5
+35.0,male,lower extremity,5
+50.0,female,trunk,5
+55.0,female,trunk,5
+45.0,female,upper extremity,5
+55.0,female,trunk,5
+55.0,female,back,5
+55.0,female,back,5
+55.0,female,abdomen,5
+50.0,female,trunk,5
+50.0,female,trunk,5
+50.0,female,lower extremity,5
+45.0,male,chest,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+45.0,male,back,5
+45.0,male,foot,5
+20.0,male,back,5
+50.0,female,trunk,5
+50.0,female,upper extremity,5
+50.0,female,back,5
+50.0,female,back,5
+50.0,female,abdomen,5
+50.0,female,trunk,5
+50.0,female,trunk,5
+35.0,male,back,5
+75.0,female,trunk,5
+75.0,female,abdomen,5
+75.0,female,back,5
+75.0,female,back,5
+50.0,male,trunk,5
+50.0,male,abdomen,5
+50.0,male,lower extremity,5
+70.0,male,trunk,5
+50.0,male,back,5
+50.0,male,back,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,back,5
+40.0,female,lower extremity,5
+50.0,male,back,5
+50.0,male,lower extremity,5
+50.0,female,back,5
+50.0,female,trunk,5
+50.0,female,lower extremity,5
+50.0,female,upper extremity,5
+75.0,female,upper extremity,5
+75.0,female,trunk,5
+75.0,female,trunk,5
+75.0,female,lower extremity,5
+50.0,male,trunk,5
+50.0,male,lower extremity,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,lower extremity,5
+60.0,female,lower extremity,5
+60.0,female,back,5
+60.0,female,lower extremity,5
+55.0,male,trunk,5
+55.0,male,abdomen,5
+55.0,male,trunk,5
+50.0,female,abdomen,5
+30.0,male,lower extremity,5
+55.0,female,back,5
+55.0,female,trunk,5
+55.0,female,trunk,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+50.0,female,back,5
+50.0,female,lower extremity,5
+50.0,female,trunk,5
+50.0,female,trunk,5
+50.0,female,trunk,5
+50.0,female,abdomen,5
+35.0,female,trunk,5
+35.0,female,trunk,5
+35.0,female,lower extremity,5
+50.0,female,abdomen,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+45.0,female,trunk,5
+45.0,female,abdomen,5
+50.0,female,lower extremity,5
+50.0,female,upper extremity,5
+50.0,female,foot,5
+50.0,female,upper extremity,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+40.0,female,lower extremity,5
+40.0,female,trunk,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+75.0,female,trunk,5
+75.0,female,trunk,5
+75.0,female,abdomen,5
+75.0,female,back,5
+50.0,female,abdomen,5
+40.0,male,upper extremity,5
+55.0,female,trunk,5
+55.0,female,abdomen,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+45.0,male,trunk,5
+45.0,male,upper extremity,5
+75.0,female,lower extremity,5
+75.0,female,lower extremity,5
+60.0,male,trunk,5
+60.0,male,abdomen,5
+60.0,male,back,5
+60.0,male,trunk,5
+60.0,male,trunk,5
+55.0,male,abdomen,5
+30.0,male,trunk,5
+30.0,male,abdomen,5
+30.0,male,trunk,5
+30.0,male,lower extremity,5
+40.0,female,trunk,5
+40.0,female,abdomen,5
+40.0,female,trunk,5
+40.0,female,back,5
+40.0,female,trunk,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+40.0,female,ear,5
+65.0,female,abdomen,5
+65.0,female,lower extremity,5
+65.0,female,lower extremity,5
+65.0,female,lower extremity,5
+55.0,female,trunk,5
+60.0,female,trunk,5
+60.0,female,abdomen,5
+60.0,female,abdomen,5
+60.0,female,abdomen,5
+60.0,female,lower extremity,5
+60.0,female,trunk,5
+60.0,female,lower extremity,5
+45.0,male,trunk,5
+45.0,male,lower extremity,5
+40.0,female,trunk,5
+35.0,female,back,5
+40.0,female,genital,5
+30.0,female,trunk,5
+45.0,male,back,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+55.0,female,back,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+75.0,male,trunk,5
+75.0,male,abdomen,5
+50.0,male,trunk,5
+45.0,male,abdomen,5
+45.0,male,back,5
+45.0,male,trunk,5
+45.0,male,lower extremity,5
+45.0,male,trunk,5
+45.0,male,trunk,5
+45.0,male,trunk,5
+70.0,male,lower extremity,5
+70.0,male,lower extremity,5
+70.0,male,abdomen,5
+70.0,male,abdomen,5
+70.0,male,lower extremity,5
+70.0,male,trunk,5
+40.0,male,lower extremity,5
+40.0,male,trunk,5
+40.0,male,trunk,5
+40.0,male,neck,5
+55.0,female,trunk,5
+55.0,female,trunk,5
+55.0,female,back,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+50.0,female,abdomen,5
+35.0,female,back,5
+35.0,female,back,5
+35.0,female,trunk,5
+35.0,female,back,5
+35.0,female,lower extremity,5
+35.0,female,abdomen,5
+35.0,female,upper extremity,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+55.0,female,back,5
+50.0,female,lower extremity,5
+50.0,female,trunk,5
+50.0,female,foot,5
+65.0,male,abdomen,5
+45.0,female,back,5
+45.0,female,trunk,5
+45.0,female,upper extremity,5
+45.0,female,trunk,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,back,5
+60.0,female,trunk,5
+60.0,female,trunk,5
+55.0,female,lower extremity,5
+55.0,female,back,5
+55.0,female,lower extremity,5
+55.0,female,back,5
+55.0,female,lower extremity,5
+55.0,female,genital,5
+55.0,female,trunk,5
+65.0,male,trunk,5
+65.0,male,back,5
+65.0,male,trunk,5
+65.0,male,lower extremity,5
+65.0,male,lower extremity,5
+75.0,female,lower extremity,5
+75.0,female,upper extremity,5
+75.0,female,trunk,5
+40.0,female,trunk,5
+40.0,female,upper extremity,5
+40.0,female,trunk,5
+40.0,female,lower extremity,5
+40.0,female,trunk,5
+40.0,female,upper extremity,5
+60.0,male,trunk,5
+55.0,female,lower extremity,5
+50.0,female,abdomen,5
+40.0,female,upper extremity,5
+45.0,male,abdomen,5
+45.0,male,lower extremity,5
+45.0,male,trunk,5
+45.0,male,lower extremity,5
+45.0,female,trunk,5
+45.0,female,upper extremity,5
+55.0,male,abdomen,5
+55.0,male,abdomen,5
+55.0,male,trunk,5
+55.0,male,upper extremity,5
+55.0,male,back,5
+55.0,male,trunk,5
+55.0,male,trunk,5
+55.0,male,trunk,5
+55.0,male,upper extremity,5
+45.0,female,upper extremity,5
+45.0,female,back,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,chest,5
+45.0,female,abdomen,5
+45.0,female,abdomen,5
+35.0,male,trunk,5
+35.0,male,abdomen,5
+35.0,male,lower extremity,5
+35.0,male,back,5
+35.0,male,trunk,5
+35.0,male,lower extremity,5
+45.0,male,abdomen,5
+45.0,male,lower extremity,5
+45.0,male,back,5
+45.0,male,back,5
+45.0,male,back,5
+55.0,female,trunk,5
+55.0,female,trunk,5
+55.0,female,lower extremity,5
+70.0,female,trunk,5
+70.0,female,trunk,5
+70.0,female,lower extremity,5
+70.0,female,trunk,5
+35.0,female,trunk,5
+35.0,female,lower extremity,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,abdomen,5
+45.0,female,foot,5
+40.0,male,lower extremity,5
+45.0,female,trunk,5
+45.0,female,back,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+60.0,female,trunk,5
+60.0,female,lower extremity,5
+60.0,female,lower extremity,5
+60.0,female,unknown,5
+60.0,female,trunk,5
+60.0,female,trunk,5
+40.0,female,trunk,5
+40.0,female,trunk,5
+40.0,female,trunk,5
+40.0,female,hand,5
+40.0,female,trunk,5
+60.0,male,lower extremity,5
+45.0,male,upper extremity,5
+45.0,male,upper extremity,5
+45.0,male,trunk,5
+45.0,male,back,5
+45.0,male,trunk,5
+45.0,male,back,5
+55.0,male,abdomen,5
+40.0,female,lower extremity,5
+40.0,female,foot,5
+40.0,female,foot,5
+40.0,female,trunk,5
+40.0,female,back,5
+40.0,female,lower extremity,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+45.0,male,genital,5
+45.0,male,lower extremity,5
+45.0,male,back,5
+45.0,male,lower extremity,5
+45.0,male,trunk,5
+45.0,male,lower extremity,5
+50.0,female,ear,5
+35.0,female,trunk,5
+45.0,male,back,5
+45.0,male,upper extremity,5
+45.0,male,lower extremity,5
+45.0,male,trunk,5
+45.0,male,trunk,5
+45.0,male,lower extremity,5
+45.0,male,foot,5
+60.0,male,trunk,5
+60.0,male,trunk,5
+50.0,male,trunk,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+45.0,male,back,5
+45.0,male,trunk,5
+45.0,male,trunk,5
+45.0,male,trunk,5
+45.0,male,back,5
+30.0,male,back,5
+60.0,male,abdomen,5
+50.0,female,lower extremity,5
+40.0,female,upper extremity,5
+40.0,female,trunk,5
+40.0,female,abdomen,5
+70.0,male,trunk,5
+70.0,male,upper extremity,5
+70.0,male,genital,5
+70.0,male,back,5
+70.0,male,back,5
+70.0,male,back,5
+70.0,male,trunk,5
+70.0,male,upper extremity,5
+40.0,female,foot,5
+45.0,female,trunk,5
+45.0,female,lower extremity,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+40.0,female,lower extremity,5
+40.0,female,back,5
+40.0,female,lower extremity,5
+40.0,female,trunk,5
+40.0,female,abdomen,5
+40.0,female,abdomen,5
+40.0,female,lower extremity,5
+75.0,male,lower extremity,5
+50.0,female,trunk,5
+50.0,female,trunk,5
+55.0,female,abdomen,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+55.0,female,foot,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+50.0,female,trunk,5
+50.0,female,abdomen,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+50.0,female,trunk,5
+50.0,female,back,5
+50.0,female,back,5
+50.0,female,foot,5
+75.0,female,lower extremity,5
+50.0,male,upper extremity,5
+50.0,female,trunk,5
+50.0,female,lower extremity,5
+35.0,female,upper extremity,5
+35.0,female,back,5
+35.0,female,back,5
+35.0,female,back,5
+35.0,female,abdomen,5
+75.0,male,lower extremity,5
+75.0,male,trunk,5
+75.0,male,lower extremity,5
+75.0,male,back,5
+60.0,male,neck,5
+60.0,male,trunk,5
+60.0,male,back,5
+60.0,male,lower extremity,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,lower extremity,5
+50.0,male,lower extremity,5
+40.0,male,lower extremity,5
+40.0,male,back,5
+40.0,male,abdomen,5
+40.0,male,abdomen,5
+40.0,male,upper extremity,5
+50.0,female,lower extremity,5
+40.0,male,lower extremity,5
+40.0,male,lower extremity,5
+70.0,female,trunk,5
+45.0,male,back,5
+45.0,male,trunk,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+50.0,male,trunk,5
+50.0,male,abdomen,5
+50.0,male,abdomen,5
+50.0,male,abdomen,5
+50.0,male,abdomen,5
+50.0,male,abdomen,5
+50.0,male,lower extremity,5
+50.0,male,lower extremity,5
+50.0,male,lower extremity,5
+50.0,male,unknown,5
+50.0,male,lower extremity,5
+25.0,male,back,5
+35.0,male,lower extremity,5
+55.0,female,trunk,5
+55.0,female,upper extremity,5
+55.0,female,abdomen,5
+70.0,male,lower extremity,5
+55.0,female,trunk,5
+55.0,female,back,5
+55.0,female,lower extremity,5
+60.0,male,trunk,5
+60.0,male,trunk,5
+60.0,male,abdomen,5
+60.0,male,lower extremity,5
+60.0,male,lower extremity,5
+60.0,male,back,5
+60.0,male,trunk,5
+50.0,male,upper extremity,5
+55.0,male,lower extremity,5
+55.0,male,lower extremity,5
+55.0,male,lower extremity,5
+55.0,male,back,5
+55.0,male,upper extremity,5
+45.0,female,genital,5
+45.0,female,lower extremity,5
+45.0,female,back,5
+40.0,male,trunk,5
+40.0,male,abdomen,5
+40.0,male,abdomen,5
+40.0,male,abdomen,5
+40.0,male,abdomen,5
+40.0,male,lower extremity,5
+40.0,male,back,5
+40.0,male,upper extremity,5
+40.0,male,trunk,5
+40.0,male,lower extremity,5
+45.0,female,back,5
+40.0,male,trunk,5
+40.0,male,hand,5
+35.0,female,upper extremity,5
+65.0,female,trunk,5
+65.0,female,lower extremity,5
+65.0,female,trunk,5
+40.0,female,back,5
+50.0,female,abdomen,5
+50.0,male,trunk,5
+50.0,female,back,5
+60.0,male,trunk,5
+35.0,female,upper extremity,5
+70.0,male,trunk,5
+70.0,male,trunk,5
+70.0,male,lower extremity,5
+50.0,male,abdomen,5
+50.0,male,lower extremity,5
+55.0,female,abdomen,5
+55.0,female,lower extremity,5
+55.0,female,trunk,5
+55.0,female,trunk,5
+55.0,female,unknown,5
+50.0,male,abdomen,5
+55.0,female,upper extremity,5
+55.0,female,upper extremity,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+55.0,female,back,5
+70.0,male,abdomen,5
+70.0,male,trunk,5
+70.0,male,back,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+50.0,female,back,5
+50.0,female,upper extremity,5
+50.0,female,trunk,5
+50.0,female,trunk,5
+50.0,female,upper extremity,5
+50.0,female,neck,5
+50.0,female,upper extremity,5
+50.0,female,back,5
+50.0,female,trunk,5
+50.0,female,back,5
+50.0,female,back,5
+50.0,female,trunk,5
+65.0,female,back,5
+65.0,female,lower extremity,5
+65.0,female,back,5
+65.0,female,lower extremity,5
+65.0,female,lower extremity,5
+65.0,male,lower extremity,5
+65.0,male,upper extremity,5
+65.0,male,trunk,5
+65.0,male,lower extremity,5
+65.0,male,lower extremity,5
+65.0,male,lower extremity,5
+55.0,female,trunk,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+40.0,female,genital,5
+40.0,female,lower extremity,5
+40.0,female,neck,5
+30.0,female,trunk,5
+75.0,female,back,5
+75.0,female,lower extremity,5
+70.0,female,foot,5
+60.0,male,abdomen,5
+60.0,male,back,5
+40.0,male,trunk,5
+40.0,male,trunk,5
+40.0,male,abdomen,5
+40.0,male,abdomen,5
+40.0,male,upper extremity,5
+40.0,male,lower extremity,5
+40.0,male,ear,5
+40.0,male,trunk,5
+40.0,male,lower extremity,5
+40.0,male,trunk,5
+40.0,male,trunk,5
+40.0,male,lower extremity,5
+40.0,male,trunk,5
+40.0,male,trunk,5
+50.0,female,trunk,5
+50.0,female,trunk,5
+50.0,female,lower extremity,5
+50.0,male,trunk,5
+50.0,male,upper extremity,5
+50.0,male,upper extremity,5
+50.0,male,lower extremity,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+55.0,male,abdomen,5
+55.0,male,upper extremity,5
+40.0,female,back,5
+50.0,male,lower extremity,5
+50.0,male,trunk,5
+50.0,male,lower extremity,5
+50.0,male,back,5
+50.0,male,back,5
+50.0,male,back,5
+40.0,female,lower extremity,5
+45.0,male,back,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+45.0,male,upper extremity,5
+45.0,male,lower extremity,5
+50.0,female,abdomen,5
+55.0,female,lower extremity,5
+40.0,male,back,5
+45.0,female,trunk,5
+45.0,female,lower extremity,5
+45.0,female,trunk,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+40.0,male,trunk,5
+40.0,male,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+65.0,male,trunk,5
+55.0,female,trunk,5
+65.0,male,trunk,5
+50.0,female,trunk,5
+50.0,female,abdomen,5
+50.0,female,lower extremity,5
+50.0,female,foot,5
+35.0,male,abdomen,5
+35.0,male,trunk,5
+35.0,male,upper extremity,5
+35.0,male,back,5
+35.0,male,lower extremity,5
+35.0,male,trunk,5
+50.0,female,trunk,5
+50.0,female,trunk,5
+50.0,female,trunk,5
+25.0,female,upper extremity,5
+25.0,female,abdomen,5
+25.0,female,upper extremity,5
+25.0,female,upper extremity,5
+25.0,female,trunk,5
+25.0,female,lower extremity,5
+35.0,female,trunk,5
+65.0,female,lower extremity,5
+60.0,male,trunk,5
+60.0,male,trunk,5
+60.0,male,upper extremity,5
+60.0,male,back,5
+60.0,male,lower extremity,5
+50.0,male,abdomen,5
+50.0,male,abdomen,5
+25.0,male,upper extremity,5
+60.0,female,back,5
+60.0,female,abdomen,5
+60.0,female,upper extremity,5
+60.0,female,upper extremity,5
+55.0,female,trunk,5
+55.0,female,trunk,5
+55.0,female,lower extremity,5
+55.0,male,trunk,5
+55.0,male,lower extremity,5
+55.0,male,abdomen,5
+55.0,male,lower extremity,5
+55.0,male,foot,5
+55.0,male,foot,5
+55.0,male,trunk,5
+45.0,female,abdomen,5
+45.0,female,lower extremity,5
+45.0,female,abdomen,5
+45.0,female,genital,5
+45.0,female,trunk,5
+50.0,female,abdomen,5
+50.0,female,lower extremity,5
+50.0,female,trunk,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+55.0,female,abdomen,5
+55.0,female,trunk,5
+55.0,female,lower extremity,5
+60.0,female,upper extremity,5
+60.0,female,upper extremity,5
+60.0,female,back,5
+60.0,female,back,5
+60.0,female,trunk,5
+60.0,female,lower extremity,5
+60.0,female,lower extremity,5
+65.0,male,upper extremity,5
+65.0,male,trunk,5
+65.0,male,back,5
+65.0,male,trunk,5
+65.0,male,upper extremity,5
+65.0,male,trunk,5
+65.0,male,trunk,5
+65.0,male,trunk,5
+65.0,male,trunk,5
+65.0,male,abdomen,5
+65.0,male,upper extremity,5
+65.0,male,upper extremity,5
+65.0,male,lower extremity,5
+65.0,male,lower extremity,5
+65.0,male,trunk,5
+40.0,male,upper extremity,5
+40.0,male,back,5
+40.0,female,lower extremity,5
+40.0,male,back,5
+45.0,male,trunk,5
+40.0,male,trunk,5
+40.0,male,foot,5
+45.0,female,hand,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+35.0,female,abdomen,5
+35.0,female,back,5
+35.0,female,lower extremity,5
+35.0,female,abdomen,5
+35.0,female,upper extremity,5
+35.0,female,lower extremity,5
+25.0,female,upper extremity,5
+50.0,male,trunk,5
+50.0,male,abdomen,5
+50.0,male,back,5
+50.0,female,lower extremity,5
+50.0,female,back,5
+50.0,female,back,5
+50.0,female,back,5
+55.0,male,lower extremity,5
+55.0,male,lower extremity,5
+55.0,male,back,5
+55.0,male,lower extremity,5
+60.0,female,upper extremity,5
+60.0,female,abdomen,5
+45.0,female,trunk,5
+45.0,female,abdomen,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,back,5
+45.0,female,upper extremity,5
+50.0,male,trunk,5
+50.0,male,back,5
+50.0,male,lower extremity,5
+50.0,male,lower extremity,5
+60.0,female,trunk,5
+60.0,female,genital,5
+60.0,female,abdomen,5
+60.0,female,lower extremity,5
+60.0,female,abdomen,5
+60.0,female,back,5
+55.0,male,abdomen,5
+55.0,male,trunk,5
+55.0,male,trunk,5
+55.0,male,lower extremity,5
+55.0,male,trunk,5
+55.0,male,trunk,5
+55.0,male,abdomen,5
+55.0,female,lower extremity,5
+55.0,female,foot,5
+40.0,male,trunk,5
+40.0,male,trunk,5
+40.0,male,lower extremity,5
+45.0,female,abdomen,5
+45.0,female,trunk,5
+45.0,female,lower extremity,5
+45.0,female,upper extremity,5
+45.0,female,foot,5
+45.0,female,foot,5
+45.0,female,foot,5
+45.0,female,unknown,5
+45.0,female,foot,5
+45.0,male,trunk,5
+45.0,male,abdomen,5
+45.0,male,lower extremity,5
+45.0,male,neck,5
+45.0,male,lower extremity,5
+45.0,male,back,5
+70.0,male,lower extremity,5
+55.0,male,trunk,5
+55.0,male,abdomen,5
+55.0,male,abdomen,5
+55.0,male,back,5
+55.0,male,abdomen,5
+55.0,male,trunk,5
+55.0,male,back,5
+50.0,female,hand,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+35.0,male,trunk,5
+35.0,male,upper extremity,5
+35.0,male,abdomen,5
+35.0,male,lower extremity,5
+35.0,male,lower extremity,5
+35.0,male,trunk,5
+35.0,male,back,5
+35.0,male,back,5
+35.0,male,back,5
+35.0,male,back,5
+35.0,male,back,5
+35.0,male,lower extremity,5
+35.0,male,lower extremity,5
+35.0,male,upper extremity,5
+35.0,male,foot,5
+50.0,male,back,5
+45.0,female,abdomen,5
+45.0,female,lower extremity,5
+45.0,female,back,5
+45.0,female,back,5
+55.0,female,trunk,5
+55.0,female,back,5
+55.0,female,lower extremity,5
+55.0,female,foot,5
+45.0,male,back,5
+45.0,female,trunk,5
+45.0,female,lower extremity,5
+45.0,female,upper extremity,5
+45.0,female,trunk,5
+70.0,male,abdomen,5
+70.0,male,abdomen,5
+70.0,male,trunk,5
+45.0,male,trunk,5
+45.0,male,trunk,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+45.0,male,back,5
+45.0,male,back,5
+45.0,male,foot,5
+50.0,female,abdomen,5
+50.0,female,abdomen,5
+50.0,female,genital,5
+50.0,female,back,5
+50.0,female,back,5
+50.0,female,trunk,5
+50.0,female,back,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+50.0,male,trunk,5
+50.0,male,abdomen,5
+50.0,male,lower extremity,5
+35.0,female,trunk,5
+35.0,female,abdomen,5
+35.0,female,lower extremity,5
+60.0,male,abdomen,5
+60.0,male,trunk,5
+60.0,male,back,5
+60.0,male,upper extremity,5
+60.0,male,back,5
+60.0,male,foot,5
+60.0,male,lower extremity,5
+50.0,male,lower extremity,5
+50.0,male,trunk,5
+50.0,male,upper extremity,5
+50.0,male,back,5
+75.0,male,abdomen,5
+75.0,male,abdomen,5
+75.0,male,back,5
+45.0,male,abdomen,5
+40.0,female,lower extremity,5
+40.0,female,abdomen,5
+40.0,female,lower extremity,5
+45.0,male,abdomen,5
+45.0,male,lower extremity,5
+45.0,male,back,5
+45.0,male,lower extremity,5
+45.0,male,upper extremity,5
+45.0,male,lower extremity,5
+50.0,female,trunk,5
+50.0,female,trunk,5
+50.0,female,abdomen,5
+50.0,female,lower extremity,5
+50.0,female,back,5
+50.0,female,back,5
+50.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,lower extremity,5
+40.0,male,hand,5
+40.0,male,upper extremity,5
+40.0,male,upper extremity,5
+40.0,male,upper extremity,5
+40.0,male,upper extremity,5
+40.0,male,back,5
+40.0,male,trunk,5
+40.0,male,lower extremity,5
+50.0,female,abdomen,5
+60.0,male,abdomen,5
+60.0,male,abdomen,5
+60.0,male,back,5
+60.0,male,back,5
+30.0,female,back,5
+30.0,female,upper extremity,5
+75.0,male,lower extremity,5
+45.0,male,upper extremity,5
+40.0,female,neck,5
+40.0,female,abdomen,5
+40.0,female,trunk,5
+55.0,female,face,5
+50.0,male,back,5
+50.0,male,trunk,5
+50.0,male,lower extremity,5
+50.0,male,lower extremity,5
+40.0,female,upper extremity,5
+40.0,female,upper extremity,5
+40.0,female,abdomen,5
+40.0,female,abdomen,5
+40.0,female,abdomen,5
+40.0,female,trunk,5
+40.0,female,trunk,5
+45.0,female,abdomen,5
+45.0,female,trunk,5
+45.0,female,back,5
+45.0,female,lower extremity,5
+45.0,female,trunk,5
+45.0,female,neck,5
+45.0,male,back,5
+45.0,male,back,5
+50.0,male,abdomen,5
+50.0,male,trunk,5
+50.0,male,back,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+75.0,male,trunk,5
+75.0,male,upper extremity,5
+75.0,male,back,5
+45.0,female,trunk,5
+45.0,female,abdomen,5
+45.0,female,hand,5
+45.0,female,back,5
+45.0,female,trunk,5
+45.0,female,lower extremity,5
+35.0,male,trunk,5
+35.0,male,upper extremity,5
+35.0,male,abdomen,5
+35.0,male,lower extremity,5
+35.0,male,lower extremity,5
+35.0,male,lower extremity,5
+35.0,male,lower extremity,5
+35.0,male,back,5
+35.0,male,trunk,5
+35.0,male,upper extremity,5
+35.0,male,lower extremity,5
+35.0,male,lower extremity,5
+65.0,male,trunk,5
+80.0,male,upper extremity,5
+80.0,male,trunk,5
+80.0,male,upper extremity,5
+80.0,male,trunk,5
+80.0,male,trunk,5
+80.0,male,lower extremity,5
+80.0,male,trunk,5
+80.0,male,back,5
+80.0,male,lower extremity,5
+35.0,male,back,5
+35.0,male,abdomen,5
+35.0,male,upper extremity,5
+30.0,male,abdomen,5
+75.0,male,lower extremity,5
+75.0,male,back,5
+75.0,male,abdomen,5
+50.0,female,genital,5
+50.0,female,abdomen,5
+55.0,male,trunk,5
+55.0,male,abdomen,5
+55.0,male,back,5
+45.0,male,upper extremity,5
+55.0,female,back,5
+45.0,female,trunk,5
+45.0,female,abdomen,5
+45.0,female,abdomen,5
+45.0,female,lower extremity,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,back,5
+65.0,female,upper extremity,5
+65.0,female,upper extremity,5
+65.0,female,lower extremity,5
+20.0,female,neck,5
+45.0,female,lower extremity,5
+45.0,female,neck,5
+75.0,male,trunk,5
+75.0,male,lower extremity,5
+75.0,male,lower extremity,5
+75.0,male,trunk,5
+70.0,male,trunk,5
+70.0,male,lower extremity,5
+70.0,male,lower extremity,5
+70.0,male,lower extremity,5
+70.0,male,lower extremity,5
+60.0,male,abdomen,5
+60.0,male,abdomen,5
+60.0,male,back,5
+75.0,male,lower extremity,5
+75.0,male,lower extremity,5
+75.0,male,abdomen,5
+60.0,male,abdomen,5
+60.0,male,upper extremity,5
+60.0,male,upper extremity,5
+60.0,male,upper extremity,5
+60.0,male,upper extremity,5
+60.0,male,trunk,5
+60.0,male,trunk,5
+60.0,male,lower extremity,5
+60.0,male,lower extremity,5
+60.0,male,lower extremity,5
+60.0,male,lower extremity,5
+70.0,male,lower extremity,5
+70.0,male,lower extremity,5
+35.0,male,lower extremity,5
+35.0,male,abdomen,5
+35.0,male,back,5
+35.0,male,back,5
+35.0,male,lower extremity,5
+35.0,male,trunk,5
+40.0,female,abdomen,5
+40.0,female,lower extremity,5
+40.0,female,trunk,5
+40.0,female,abdomen,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+45.0,male,upper extremity,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+45.0,male,trunk,5
+45.0,male,lower extremity,5
+65.0,male,upper extremity,5
+65.0,male,trunk,5
+65.0,male,abdomen,5
+65.0,male,abdomen,5
+65.0,male,trunk,5
+65.0,male,trunk,5
+65.0,male,trunk,5
+65.0,male,back,5
+45.0,male,upper extremity,5
+45.0,male,trunk,5
+45.0,male,trunk,5
+45.0,male,foot,5
+65.0,male,abdomen,5
+65.0,male,abdomen,5
+65.0,male,back,5
+35.0,male,trunk,5
+35.0,male,back,5
+55.0,female,back,5
+55.0,female,lower extremity,5
+50.0,female,lower extremity,5
+50.0,female,trunk,5
+50.0,female,trunk,5
+50.0,female,trunk,5
+50.0,female,trunk,5
+50.0,female,abdomen,5
+50.0,female,abdomen,5
+50.0,female,back,5
+50.0,female,trunk,5
+50.0,female,lower extremity,5
+35.0,female,trunk,5
+75.0,male,abdomen,5
+75.0,male,trunk,5
+65.0,male,abdomen,5
+65.0,male,upper extremity,5
+65.0,male,lower extremity,5
+65.0,male,back,5
+65.0,male,back,5
+35.0,female,trunk,5
+35.0,female,abdomen,5
+35.0,female,trunk,5
+35.0,female,lower extremity,5
+55.0,male,trunk,5
+55.0,male,trunk,5
+55.0,male,abdomen,5
+55.0,male,abdomen,5
+55.0,male,abdomen,5
+55.0,male,upper extremity,5
+55.0,male,back,5
+55.0,male,upper extremity,5
+55.0,male,abdomen,5
+45.0,female,trunk,5
+50.0,male,trunk,5
+50.0,male,lower extremity,5
+50.0,male,lower extremity,5
+50.0,male,lower extremity,5
+50.0,male,trunk,5
+50.0,female,trunk,5
+50.0,female,trunk,5
+50.0,female,upper extremity,5
+50.0,female,foot,5
+50.0,female,back,5
+50.0,male,back,5
+55.0,female,trunk,5
+55.0,female,abdomen,5
+55.0,female,upper extremity,5
+55.0,female,upper extremity,5
+55.0,female,trunk,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+50.0,male,chest,5
+50.0,male,abdomen,5
+50.0,male,trunk,5
+50.0,male,abdomen,5
+50.0,male,trunk,5
+50.0,male,back,5
+40.0,male,upper extremity,5
+40.0,male,back,5
+40.0,male,trunk,5
+40.0,male,back,5
+40.0,male,trunk,5
+40.0,male,trunk,5
+40.0,male,upper extremity,5
+40.0,male,upper extremity,5
+40.0,male,lower extremity,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+45.0,male,back,5
+45.0,male,back,5
+45.0,male,foot,5
+25.0,female,lower extremity,5
+25.0,female,upper extremity,5
+85.0,male,trunk,5
+85.0,male,back,5
+85.0,male,trunk,5
+50.0,female,foot,5
+50.0,female,foot,5
+75.0,male,trunk,5
+75.0,male,lower extremity,5
+45.0,male,back,5
+55.0,female,trunk,5
+55.0,female,trunk,5
+55.0,female,trunk,5
+55.0,female,abdomen,5
+55.0,female,abdomen,5
+55.0,female,abdomen,5
+55.0,female,lower extremity,5
+55.0,female,trunk,5
+55.0,female,trunk,5
+55.0,female,lower extremity,5
+55.0,female,trunk,5
+55.0,female,lower extremity,5
+40.0,male,upper extremity,5
+40.0,male,abdomen,5
+40.0,male,lower extremity,5
+40.0,male,lower extremity,5
+45.0,male,trunk,5
+55.0,female,lower extremity,5
+55.0,male,trunk,5
+55.0,male,abdomen,5
+55.0,male,back,5
+55.0,male,back,5
+55.0,male,abdomen,5
+55.0,male,trunk,5
+50.0,female,back,5
+50.0,female,back,5
+50.0,female,foot,5
+40.0,female,lower extremity,5
+40.0,female,trunk,5
+40.0,female,back,5
+40.0,female,trunk,5
+40.0,female,trunk,5
+40.0,female,trunk,5
+50.0,male,abdomen,5
+50.0,male,abdomen,5
+50.0,male,back,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,lower extremity,5
+50.0,male,foot,5
+40.0,female,trunk,5
+40.0,female,trunk,5
+40.0,female,abdomen,5
+40.0,female,abdomen,5
+40.0,female,lower extremity,5
+40.0,female,trunk,5
+40.0,female,trunk,5
+40.0,female,back,5
+45.0,female,lower extremity,5
+45.0,female,upper extremity,5
+45.0,female,upper extremity,5
+45.0,female,lower extremity,5
+45.0,female,upper extremity,5
+45.0,female,back,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,lower extremity,5
+30.0,male,trunk,5
+30.0,male,trunk,5
+30.0,male,trunk,5
+30.0,male,abdomen,5
+30.0,male,upper extremity,5
+30.0,male,back,5
+60.0,male,lower extremity,5
+45.0,male,back,5
+50.0,male,abdomen,5
+50.0,male,trunk,5
+35.0,female,back,5
+50.0,male,upper extremity,5
+50.0,male,abdomen,5
+50.0,male,back,5
+50.0,male,foot,5
+50.0,male,foot,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,abdomen,5
+45.0,female,abdomen,5
+45.0,female,back,5
+45.0,female,back,5
+45.0,female,lower extremity,5
+45.0,female,trunk,5
+45.0,female,abdomen,5
+45.0,female,lower extremity,5
+40.0,male,trunk,5
+80.0,male,abdomen,5
+80.0,male,back,5
+40.0,male,back,5
+40.0,male,abdomen,5
+40.0,male,abdomen,5
+40.0,male,abdomen,5
+40.0,male,lower extremity,5
+40.0,male,lower extremity,5
+40.0,male,trunk,5
+40.0,male,lower extremity,5
+40.0,male,lower extremity,5
+50.0,female,abdomen,5
+50.0,female,trunk,5
+50.0,female,upper extremity,5
+45.0,male,foot,5
+60.0,male,upper extremity,5
+60.0,male,back,5
+65.0,male,trunk,5
+55.0,male,trunk,5
+40.0,male,abdomen,5
+40.0,male,trunk,5
+50.0,female,upper extremity,5
+50.0,female,trunk,5
+50.0,female,trunk,5
+50.0,female,lower extremity,5
+50.0,female,upper extremity,5
+50.0,female,lower extremity,5
+40.0,male,abdomen,5
+30.0,male,abdomen,5
+30.0,male,back,5
+30.0,male,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+20.0,female,back,5
+40.0,female,trunk,5
+40.0,female,genital,5
+40.0,female,back,5
+60.0,female,back,5
+75.0,male,lower extremity,5
+45.0,male,trunk,5
+45.0,male,lower extremity,5
+45.0,female,trunk,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+60.0,female,trunk,5
+60.0,female,lower extremity,5
+60.0,female,back,5
+60.0,female,lower extremity,5
+35.0,male,trunk,5
+50.0,female,trunk,5
+50.0,female,trunk,5
+50.0,female,trunk,5
+50.0,female,back,5
+50.0,female,trunk,5
+50.0,female,trunk,5
+40.0,male,abdomen,5
+40.0,male,lower extremity,5
+40.0,male,back,5
+70.0,female,trunk,5
+70.0,female,lower extremity,5
+70.0,female,lower extremity,5
+35.0,male,back,5
+35.0,male,lower extremity,5
+45.0,male,foot,5
+45.0,male,abdomen,5
+45.0,male,upper extremity,5
+45.0,male,upper extremity,5
+45.0,male,hand,5
+45.0,male,hand,5
+35.0,male,lower extremity,5
+50.0,male,trunk,5
+50.0,male,abdomen,5
+35.0,female,trunk,5
+35.0,female,trunk,5
+35.0,female,upper extremity,5
+55.0,female,trunk,5
+55.0,female,back,5
+55.0,female,foot,5
+40.0,female,upper extremity,5
+40.0,female,trunk,5
+40.0,female,trunk,5
+40.0,female,lower extremity,5
+65.0,male,trunk,5
+65.0,male,back,5
+65.0,male,back,5
+65.0,male,back,5
+45.0,male,trunk,5
+45.0,male,upper extremity,5
+45.0,male,upper extremity,5
+45.0,male,upper extremity,5
+45.0,male,back,5
+45.0,male,lower extremity,5
+50.0,male,abdomen,5
+50.0,male,abdomen,5
+50.0,male,lower extremity,5
+50.0,male,lower extremity,5
+35.0,female,foot,5
+45.0,male,trunk,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+45.0,male,trunk,5
+45.0,male,lower extremity,5
+45.0,male,trunk,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+45.0,male,lower extremity,5
+45.0,male,trunk,5
+45.0,male,lower extremity,5
+60.0,male,abdomen,5
+60.0,male,chest,5
+60.0,male,lower extremity,5
+60.0,male,lower extremity,5
+40.0,male,upper extremity,5
+40.0,male,back,5
+70.0,male,trunk,5
+70.0,male,back,5
+60.0,male,abdomen,5
+60.0,male,genital,5
+50.0,female,trunk,5
+50.0,female,abdomen,5
+50.0,female,trunk,5
+50.0,female,lower extremity,5
+35.0,female,trunk,5
+35.0,female,trunk,5
+55.0,female,upper extremity,5
+55.0,female,lower extremity,5
+40.0,female,abdomen,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+80.0,male,lower extremity,5
+80.0,male,lower extremity,5
+80.0,male,lower extremity,5
+80.0,male,back,5
+65.0,female,lower extremity,5
+50.0,male,trunk,5
+75.0,male,abdomen,5
+75.0,male,back,5
+75.0,male,trunk,5
+75.0,male,trunk,5
+25.0,female,trunk,5
+25.0,female,lower extremity,5
+25.0,female,trunk,5
+25.0,female,trunk,5
+25.0,female,trunk,5
+25.0,female,lower extremity,5
+25.0,female,upper extremity,5
+25.0,female,upper extremity,5
+50.0,male,back,5
+50.0,male,upper extremity,5
+45.0,female,trunk,5
+45.0,female,lower extremity,5
+45.0,female,hand,5
+45.0,female,back,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+65.0,male,abdomen,5
+65.0,male,trunk,5
+65.0,male,back,5
+65.0,male,trunk,5
+45.0,male,trunk,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+30.0,male,abdomen,5
+30.0,male,genital,5
+30.0,male,hand,5
+30.0,male,genital,5
+30.0,male,upper extremity,5
+30.0,male,trunk,5
+30.0,male,upper extremity,5
+50.0,female,lower extremity,5
+50.0,female,trunk,5
+50.0,female,trunk,5
+50.0,female,upper extremity,5
+50.0,female,upper extremity,5
+50.0,female,upper extremity,5
+50.0,female,foot,5
+50.0,female,upper extremity,5
+50.0,female,upper extremity,5
+50.0,female,trunk,5
+50.0,female,back,5
+50.0,female,upper extremity,5
+60.0,male,trunk,5
+45.0,male,foot,5
+45.0,male,neck,5
+45.0,male,trunk,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+45.0,male,lower extremity,5
+45.0,male,trunk,5
+45.0,male,foot,5
+45.0,male,foot,5
+55.0,male,lower extremity,5
+55.0,male,trunk,5
+55.0,male,back,5
+55.0,male,trunk,5
+55.0,male,back,5
+55.0,male,trunk,5
+40.0,male,lower extremity,5
+40.0,male,lower extremity,5
+40.0,male,back,5
+40.0,male,foot,5
+40.0,male,foot,5
+35.0,female,lower extremity,5
+35.0,female,lower extremity,5
+50.0,male,lower extremity,5
+50.0,male,lower extremity,5
+30.0,male,abdomen,5
+30.0,male,abdomen,5
+50.0,female,trunk,5
+50.0,female,abdomen,5
+50.0,female,abdomen,5
+50.0,female,lower extremity,5
+55.0,male,abdomen,5
+55.0,male,abdomen,5
+65.0,female,abdomen,5
+55.0,male,lower extremity,5
+55.0,male,lower extremity,5
+55.0,male,lower extremity,5
+55.0,male,lower extremity,5
+55.0,male,abdomen,5
+55.0,male,abdomen,5
+55.0,male,abdomen,5
+55.0,male,back,5
+75.0,male,upper extremity,5
+75.0,male,trunk,5
+50.0,male,abdomen,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+60.0,female,lower extremity,5
+60.0,female,lower extremity,5
+60.0,female,abdomen,5
+60.0,female,trunk,5
+40.0,male,trunk,5
+40.0,male,trunk,5
+40.0,male,abdomen,5
+40.0,male,lower extremity,5
+35.0,female,back,5
+35.0,female,trunk,5
+35.0,female,trunk,5
+35.0,female,back,5
+35.0,female,face,5
+45.0,male,trunk,5
+45.0,male,back,5
+45.0,male,trunk,5
+40.0,male,trunk,5
+40.0,male,trunk,5
+40.0,male,abdomen,5
+40.0,male,back,5
+50.0,female,foot,5
+50.0,female,foot,5
+70.0,male,abdomen,5
+20.0,male,foot,5
+20.0,male,abdomen,5
+20.0,male,lower extremity,5
+20.0,male,lower extremity,5
+20.0,male,lower extremity,5
+20.0,male,lower extremity,5
+20.0,male,upper extremity,5
+20.0,male,trunk,5
+45.0,male,abdomen,5
+45.0,male,lower extremity,5
+45.0,male,trunk,5
+45.0,male,lower extremity,5
+25.0,female,lower extremity,5
+25.0,female,lower extremity,5
+35.0,female,trunk,5
+35.0,female,abdomen,5
+35.0,female,foot,5
+35.0,female,upper extremity,5
+35.0,female,upper extremity,5
+35.0,female,abdomen,5
+35.0,female,abdomen,5
+35.0,female,upper extremity,5
+35.0,female,trunk,5
+35.0,female,lower extremity,5
+35.0,female,lower extremity,5
+35.0,female,lower extremity,5
+35.0,female,lower extremity,5
+65.0,female,trunk,5
+65.0,female,trunk,5
+65.0,female,abdomen,5
+65.0,female,abdomen,5
+30.0,male,lower extremity,5
+30.0,male,abdomen,5
+30.0,male,back,5
+30.0,male,back,5
+30.0,male,trunk,5
+35.0,male,upper extremity,5
+50.0,female,trunk,5
+50.0,female,back,5
+25.0,male,trunk,5
+25.0,male,trunk,5
+25.0,male,abdomen,5
+45.0,male,trunk,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+45.0,male,lower extremity,5
+45.0,male,upper extremity,5
+45.0,male,trunk,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,abdomen,5
+45.0,female,lower extremity,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+40.0,male,abdomen,5
+40.0,male,back,5
+40.0,male,lower extremity,5
+40.0,male,abdomen,5
+40.0,male,back,5
+40.0,male,back,5
+40.0,male,trunk,5
+40.0,male,lower extremity,5
+35.0,male,abdomen,5
+35.0,male,back,5
+35.0,male,trunk,5
+35.0,male,lower extremity,5
+35.0,male,foot,5
+50.0,female,back,5
+50.0,female,back,5
+45.0,male,upper extremity,5
+45.0,male,trunk,5
+45.0,male,abdomen,5
+45.0,male,lower extremity,5
+45.0,male,back,5
+45.0,male,back,5
+45.0,male,back,5
+45.0,male,back,5
+45.0,male,lower extremity,5
+35.0,male,abdomen,5
+35.0,male,lower extremity,5
+35.0,male,lower extremity,5
+40.0,male,abdomen,5
+40.0,male,trunk,5
+40.0,male,trunk,5
+40.0,male,back,5
+40.0,male,foot,5
+40.0,male,foot,5
+45.0,male,abdomen,5
+45.0,male,upper extremity,5
+45.0,male,lower extremity,5
+25.0,male,trunk,5
+35.0,female,trunk,5
+25.0,female,face,5
+35.0,male,back,5
+35.0,male,trunk,5
+70.0,male,trunk,5
+70.0,male,abdomen,5
+70.0,male,lower extremity,5
+70.0,male,back,5
+70.0,male,lower extremity,5
+35.0,male,upper extremity,5
+35.0,male,back,5
+35.0,male,back,5
+55.0,male,abdomen,5
+55.0,male,trunk,5
+55.0,male,lower extremity,5
+55.0,male,lower extremity,5
+50.0,female,hand,5
+40.0,female,trunk,5
+40.0,female,foot,5
+40.0,female,trunk,5
+40.0,female,abdomen,5
+40.0,female,abdomen,5
+25.0,male,lower extremity,5
+45.0,male,upper extremity,5
+45.0,male,trunk,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+45.0,male,trunk,5
+45.0,male,trunk,5
+45.0,male,trunk,5
+30.0,male,trunk,5
+30.0,male,upper extremity,5
+30.0,female,neck,5
+30.0,female,trunk,5
+30.0,female,back,5
+30.0,female,lower extremity,5
+45.0,female,trunk,5
+45.0,female,abdomen,5
+45.0,female,genital,5
+45.0,female,back,5
+45.0,male,trunk,5
+45.0,male,back,5
+30.0,female,upper extremity,5
+30.0,female,trunk,5
+30.0,female,trunk,5
+30.0,female,back,5
+30.0,female,trunk,5
+30.0,male,upper extremity,5
+30.0,male,neck,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+40.0,male,upper extremity,5
+40.0,male,back,5
+40.0,male,trunk,5
+40.0,male,lower extremity,5
+40.0,male,back,5
+50.0,male,abdomen,5
+50.0,male,upper extremity,5
+45.0,male,lower extremity,5
+40.0,female,lower extremity,5
+40.0,female,abdomen,5
+40.0,female,back,5
+40.0,female,trunk,5
+40.0,female,trunk,5
+40.0,female,back,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+55.0,female,abdomen,5
+55.0,female,abdomen,5
+55.0,female,back,5
+55.0,female,trunk,5
+55.0,female,back,5
+55.0,female,trunk,5
+55.0,female,back,5
+40.0,male,abdomen,5
+40.0,male,abdomen,5
+40.0,male,trunk,5
+40.0,male,back,5
+60.0,male,trunk,5
+60.0,male,back,5
+60.0,male,lower extremity,5
+55.0,male,abdomen,5
+40.0,female,trunk,5
+40.0,female,back,5
+40.0,female,back,5
+40.0,female,back,5
+30.0,male,abdomen,5
+30.0,male,abdomen,5
+35.0,male,trunk,5
+35.0,male,lower extremity,5
+30.0,female,lower extremity,5
+65.0,male,lower extremity,5
+65.0,male,back,5
+40.0,male,trunk,5
+40.0,male,trunk,5
+40.0,male,foot,5
+40.0,male,upper extremity,5
+40.0,male,abdomen,5
+55.0,male,trunk,5
+55.0,male,foot,5
+65.0,male,back,5
+65.0,male,back,5
+65.0,male,trunk,5
+65.0,male,back,5
+60.0,male,abdomen,5
+60.0,male,trunk,5
+60.0,male,trunk,5
+50.0,male,abdomen,5
+50.0,male,upper extremity,5
+50.0,male,upper extremity,5
+50.0,male,back,5
+50.0,male,trunk,5
+50.0,male,upper extremity,5
+50.0,male,upper extremity,5
+50.0,male,lower extremity,5
+50.0,male,lower extremity,5
+55.0,female,trunk,5
+55.0,female,abdomen,5
+55.0,female,upper extremity,5
+55.0,female,upper extremity,5
+55.0,female,back,5
+55.0,female,trunk,5
+55.0,female,back,5
+55.0,female,trunk,5
+55.0,female,trunk,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+35.0,female,lower extremity,5
+35.0,female,abdomen,5
+35.0,female,back,5
+35.0,female,lower extremity,5
+35.0,female,lower extremity,5
+35.0,female,lower extremity,5
+35.0,female,foot,5
+35.0,female,lower extremity,5
+35.0,female,lower extremity,5
+60.0,male,upper extremity,5
+60.0,male,abdomen,5
+60.0,male,lower extremity,5
+60.0,male,back,5
+60.0,male,trunk,5
+40.0,male,back,5
+40.0,male,trunk,5
+40.0,male,back,5
+40.0,male,trunk,5
+30.0,female,upper extremity,5
+30.0,female,lower extremity,5
+30.0,female,lower extremity,5
+30.0,female,lower extremity,5
+50.0,male,abdomen,5
+50.0,male,trunk,5
+50.0,male,lower extremity,5
+30.0,female,trunk,5
+30.0,female,trunk,5
+30.0,female,trunk,5
+30.0,female,trunk,5
+30.0,female,trunk,5
+30.0,female,trunk,5
+30.0,female,trunk,5
+30.0,female,trunk,5
+30.0,female,trunk,5
+30.0,female,lower extremity,5
+30.0,female,lower extremity,5
+30.0,female,lower extremity,5
+30.0,female,trunk,5
+30.0,female,trunk,5
+30.0,female,trunk,5
+30.0,female,upper extremity,5
+30.0,female,trunk,5
+30.0,female,trunk,5
+30.0,female,back,5
+30.0,female,lower extremity,5
+30.0,female,lower extremity,5
+35.0,male,trunk,5
+35.0,male,abdomen,5
+35.0,male,abdomen,5
+35.0,male,lower extremity,5
+35.0,male,upper extremity,5
+35.0,male,trunk,5
+35.0,male,abdomen,5
+35.0,male,back,5
+35.0,male,foot,5
+35.0,male,foot,5
+45.0,male,back,5
+45.0,male,lower extremity,5
+45.0,male,trunk,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+45.0,male,trunk,5
+45.0,male,trunk,5
+45.0,male,upper extremity,5
+50.0,male,lower extremity,5
+45.0,male,trunk,5
+55.0,male,trunk,5
+60.0,male,upper extremity,5
+70.0,male,abdomen,5
+55.0,female,upper extremity,5
+35.0,male,trunk,5
+35.0,male,abdomen,5
+35.0,male,trunk,5
+35.0,male,trunk,5
+35.0,male,lower extremity,5
+35.0,male,back,5
+35.0,male,back,5
+35.0,male,lower extremity,5
+35.0,male,abdomen,5
+35.0,male,lower extremity,5
+35.0,male,lower extremity,5
+35.0,male,foot,5
+35.0,male,lower extremity,5
+50.0,male,trunk,5
+50.0,male,back,5
+50.0,male,lower extremity,5
+50.0,male,back,5
+45.0,male,foot,5
+25.0,female,upper extremity,5
+25.0,female,trunk,5
+25.0,female,back,5
+40.0,male,neck,5
+40.0,male,back,5
+40.0,male,trunk,5
+40.0,male,back,5
+40.0,male,back,5
+40.0,male,hand,5
+30.0,female,trunk,5
+30.0,female,back,5
+45.0,male,trunk,5
+45.0,male,abdomen,5
+45.0,male,upper extremity,5
+45.0,male,back,5
+45.0,male,lower extremity,5
+45.0,male,trunk,5
+30.0,female,trunk,5
+30.0,female,abdomen,5
+30.0,female,back,5
+30.0,female,trunk,5
+30.0,female,trunk,5
+30.0,female,lower extremity,5
+40.0,female,trunk,5
+40.0,female,trunk,5
+40.0,female,abdomen,5
+40.0,female,abdomen,5
+40.0,female,back,5
+40.0,female,trunk,5
+40.0,female,trunk,5
+40.0,female,back,5
+40.0,female,back,5
+40.0,female,back,5
+40.0,female,back,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+35.0,female,trunk,5
+35.0,female,lower extremity,5
+35.0,female,trunk,5
+35.0,female,lower extremity,5
+35.0,female,back,5
+35.0,female,back,5
+35.0,female,lower extremity,5
+35.0,female,foot,5
+65.0,male,trunk,5
+65.0,male,trunk,5
+65.0,male,trunk,5
+65.0,male,trunk,5
+65.0,male,abdomen,5
+65.0,male,abdomen,5
+65.0,male,abdomen,5
+65.0,male,abdomen,5
+65.0,male,back,5
+65.0,male,trunk,5
+35.0,female,back,5
+35.0,female,back,5
+35.0,female,trunk,5
+35.0,female,back,5
+30.0,female,upper extremity,5
+70.0,male,abdomen,5
+70.0,male,abdomen,5
+70.0,male,abdomen,5
+70.0,male,abdomen,5
+70.0,male,abdomen,5
+70.0,male,lower extremity,5
+70.0,male,back,5
+70.0,male,trunk,5
+70.0,male,trunk,5
+70.0,male,back,5
+70.0,male,trunk,5
+35.0,female,lower extremity,5
+35.0,female,trunk,5
+55.0,male,foot,5
+55.0,male,foot,5
+50.0,male,abdomen,5
+50.0,male,abdomen,5
+50.0,male,back,5
+40.0,male,trunk,5
+40.0,male,back,5
+40.0,male,trunk,5
+40.0,male,back,5
+40.0,male,back,5
+40.0,male,trunk,5
+40.0,male,trunk,5
+40.0,male,trunk,5
+40.0,female,back,5
+40.0,female,trunk,5
+40.0,female,trunk,5
+40.0,female,abdomen,5
+40.0,female,abdomen,5
+40.0,female,abdomen,5
+40.0,female,trunk,5
+40.0,female,lower extremity,5
+50.0,male,trunk,5
+50.0,male,abdomen,5
+50.0,male,abdomen,5
+50.0,male,upper extremity,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,lower extremity,5
+50.0,male,lower extremity,5
+35.0,female,lower extremity,5
+45.0,female,face,5
+45.0,male,lower extremity,5
+45.0,male,back,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+40.0,female,chest,5
+40.0,female,trunk,5
+40.0,female,lower extremity,5
+40.0,female,back,5
+40.0,female,upper extremity,5
+40.0,female,trunk,5
+40.0,female,upper extremity,5
+40.0,female,foot,5
+40.0,female,foot,5
+35.0,female,trunk,5
+35.0,female,abdomen,5
+35.0,female,trunk,5
+35.0,female,back,5
+75.0,female,lower extremity,5
+65.0,female,trunk,5
+65.0,female,lower extremity,5
+65.0,female,trunk,5
+65.0,female,trunk,5
+65.0,female,trunk,5
+65.0,female,back,5
+65.0,female,lower extremity,5
+65.0,female,abdomen,5
+65.0,female,trunk,5
+65.0,female,upper extremity,5
+65.0,female,back,5
+65.0,female,back,5
+40.0,female,trunk,5
+40.0,female,abdomen,5
+40.0,female,abdomen,5
+40.0,female,trunk,5
+50.0,male,trunk,5
+50.0,male,abdomen,5
+50.0,male,abdomen,5
+50.0,male,abdomen,5
+50.0,male,abdomen,5
+50.0,male,abdomen,5
+50.0,male,abdomen,5
+50.0,male,abdomen,5
+50.0,male,abdomen,5
+50.0,male,abdomen,5
+50.0,male,upper extremity,5
+50.0,male,upper extremity,5
+50.0,male,back,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+50.0,male,lower extremity,5
+50.0,male,lower extremity,5
+50.0,male,lower extremity,5
+35.0,female,trunk,5
+35.0,female,trunk,5
+35.0,female,abdomen,5
+35.0,female,trunk,5
+35.0,female,trunk,5
+35.0,female,lower extremity,5
+35.0,female,back,5
+35.0,female,back,5
+35.0,female,lower extremity,5
+35.0,female,lower extremity,5
+55.0,male,trunk,5
+55.0,male,neck,5
+55.0,male,trunk,5
+55.0,male,lower extremity,5
+60.0,male,abdomen,5
+60.0,male,trunk,5
+60.0,male,back,5
+50.0,female,trunk,5
+50.0,female,trunk,5
+55.0,female,lower extremity,5
+55.0,female,back,5
+55.0,female,upper extremity,5
+70.0,male,abdomen,5
+70.0,male,lower extremity,5
+70.0,male,back,5
+45.0,female,upper extremity,5
+45.0,female,upper extremity,5
+45.0,female,lower extremity,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,abdomen,5
+45.0,female,abdomen,5
+45.0,female,abdomen,5
+45.0,female,upper extremity,5
+45.0,female,upper extremity,5
+45.0,female,upper extremity,5
+45.0,female,upper extremity,5
+45.0,female,upper extremity,5
+45.0,female,back,5
+45.0,female,back,5
+45.0,female,back,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+20.0,male,lower extremity,5
+20.0,male,lower extremity,5
+0.0,male,ear,5
+0.0,male,ear,5
+20.0,male,foot,5
+20.0,male,foot,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+45.0,female,back,5
+45.0,female,back,5
+10.0,female,back,5
+10.0,female,back,5
+30.0,male,lower extremity,5
+30.0,male,lower extremity,5
+45.0,female,back,5
+45.0,female,back,5
+30.0,male,upper extremity,5
+30.0,male,upper extremity,5
+70.0,female,upper extremity,5
+70.0,female,upper extremity,5
+20.0,female,lower extremity,5
+20.0,female,lower extremity,5
+20.0,male,back,5
+20.0,male,back,5
+65.0,male,face,5
+45.0,male,face,5
+45.0,male,face,5
+30.0,female,neck,5
+30.0,female,neck,5
+80.0,female,lower extremity,5
+80.0,female,lower extremity,5
+55.0,female,abdomen,5
+55.0,female,abdomen,5
+40.0,male,upper extremity,5
+55.0,male,face,5
+55.0,male,face,5
+35.0,male,back,5
+35.0,male,back,5
+25.0,male,back,5
+25.0,male,back,5
+70.0,male,foot,5
+70.0,male,foot,5
+60.0,male,lower extremity,5
+60.0,male,lower extremity,5
+50.0,female,upper extremity,5
+50.0,female,upper extremity,5
+35.0,female,back,5
+35.0,female,back,5
+55.0,male,face,5
+55.0,male,face,5
+30.0,female,face,5
+30.0,female,face,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+75.0,female,upper extremity,5
+75.0,female,upper extremity,5
+55.0,male,foot,5
+55.0,male,foot,5
+35.0,female,back,5
+35.0,female,back,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+55.0,female,abdomen,5
+55.0,female,abdomen,5
+25.0,male,upper extremity,4
+70.0,male,upper extremity,5
+70.0,male,upper extremity,5
+25.0,female,unknown,5
+25.0,female,unknown,5
+35.0,female,upper extremity,5
+35.0,female,upper extremity,5
+50.0,male,chest,5
+50.0,male,chest,5
+25.0,female,back,5
+25.0,female,back,5
+55.0,female,scalp,5
+55.0,female,scalp,5
+25.0,male,lower extremity,5
+25.0,male,lower extremity,5
+60.0,female,lower extremity,5
+60.0,female,lower extremity,5
+45.0,female,back,5
+45.0,female,back,5
+45.0,female,back,5
+45.0,female,back,5
+70.0,male,upper extremity,5
+70.0,male,upper extremity,5
+70.0,male,hand,5
+70.0,male,hand,5
+70.0,male,hand,5
+70.0,male,hand,5
+40.0,male,back,5
+40.0,male,back,5
+60.0,male,trunk,5
+60.0,male,trunk,5
+40.0,male,lower extremity,5
+40.0,male,lower extremity,5
+75.0,male,lower extremity,5
+75.0,male,lower extremity,5
+40.0,female,abdomen,5
+40.0,female,abdomen,5
+50.0,female,back,5
+50.0,female,back,5
+50.0,female,back,5
+55.0,female,abdomen,5
+55.0,female,abdomen,5
+35.0,male,foot,5
+75.0,male,back,5
+75.0,male,back,5
+45.0,male,upper extremity,5
+15.0,male,upper extremity,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+45.0,female,hand,5
+45.0,female,hand,5
+15.0,male,neck,5
+15.0,male,neck,5
+50.0,female,ear,5
+50.0,female,ear,5
+45.0,male,back,5
+45.0,male,back,5
+45.0,male,upper extremity,5
+45.0,male,upper extremity,5
+50.0,male,lower extremity,5
+50.0,male,lower extremity,5
+55.0,female,upper extremity,5
+55.0,female,upper extremity,5
+80.0,male,lower extremity,5
+55.0,female,unknown,5
+55.0,female,unknown,5
+35.0,male,back,5
+35.0,male,back,5
+70.0,male,back,5
+70.0,male,back,5
+35.0,male,back,5
+35.0,male,back,5
+40.0,female,back,5
+40.0,female,back,5
+45.0,female,foot,5
+45.0,female,foot,5
+25.0,male,face,5
+25.0,male,face,5
+0.0,male,foot,5
+0.0,male,foot,5
+35.0,female,unknown,5
+35.0,female,unknown,5
+35.0,female,unknown,5
+35.0,female,unknown,5
+35.0,female,abdomen,5
+35.0,female,abdomen,5
+35.0,female,abdomen,5
+35.0,female,abdomen,5
+75.0,male,abdomen,5
+75.0,male,abdomen,5
+45.0,male,back,5
+50.0,female,upper extremity,5
+50.0,female,upper extremity,5
+30.0,male,back,5
+30.0,male,back,5
+40.0,female,back,5
+40.0,female,back,5
+75.0,male,face,5
+75.0,male,face,5
+70.0,male,back,5
+70.0,male,back,5
+10.0,female,hand,5
+10.0,female,hand,5
+70.0,male,back,5
+70.0,male,back,5
+5.0,male,face,5
+70.0,male,trunk,5
+70.0,male,trunk,5
+40.0,female,face,5
+40.0,female,face,5
+25.0,male,abdomen,5
+5.0,female,lower extremity,5
+20.0,female,lower extremity,5
+20.0,female,lower extremity,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+35.0,female,trunk,5
+35.0,female,trunk,5
+60.0,male,upper extremity,5
+60.0,male,upper extremity,5
+30.0,male,unknown,5
+30.0,male,unknown,5
+70.0,male,back,5
+70.0,male,back,5
+20.0,female,abdomen,5
+20.0,female,abdomen,5
+30.0,female,back,5
+30.0,female,back,5
+45.0,female,upper extremity,5
+45.0,female,upper extremity,5
+35.0,female,back,5
+35.0,female,back,5
+10.0,female,lower extremity,5
+10.0,female,lower extremity,5
+35.0,male,abdomen,5
+35.0,male,trunk,5
+45.0,male,foot,5
+45.0,male,foot,5
+15.0,female,lower extremity,5
+75.0,male,face,5
+75.0,male,face,5
+15.0,female,neck,5
+15.0,female,neck,5
+55.0,female,upper extremity,5
+55.0,female,upper extremity,5
+70.0,female,foot,5
+70.0,female,foot,5
+60.0,female,chest,5
+85.0,female,lower extremity,5
+50.0,male,face,5
+50.0,male,face,5
+30.0,female,upper extremity,5
+30.0,female,upper extremity,5
+65.0,female,lower extremity,5
+65.0,female,lower extremity,5
+80.0,male,back,5
+80.0,male,back,5
+45.0,male,upper extremity,5
+45.0,male,upper extremity,5
+45.0,male,back,5
+45.0,male,back,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+55.0,male,upper extremity,5
+55.0,male,upper extremity,5
+55.0,male,abdomen,5
+55.0,male,abdomen,5
+85.0,female,unknown,5
+85.0,female,unknown,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+55.0,male,lower extremity,5
+55.0,male,lower extremity,5
+70.0,male,upper extremity,5
+70.0,male,upper extremity,5
+75.0,female,ear,5
+75.0,female,ear,5
+55.0,male,abdomen,5
+55.0,male,abdomen,5
+55.0,female,back,5
+55.0,female,back,5
+45.0,female,abdomen,5
+45.0,female,abdomen,5
+50.0,male,back,5
+50.0,male,back,5
+30.0,male,lower extremity,5
+30.0,male,lower extremity,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+25.0,male,trunk,5
+25.0,male,trunk,5
+10.0,female,foot,5
+10.0,female,foot,5
+15.0,female,foot,5
+15.0,female,foot,5
+50.0,male,neck,5
+50.0,male,neck,5
+55.0,female,upper extremity,5
+55.0,female,upper extremity,5
+60.0,female,back,5
+60.0,female,back,5
+45.0,male,foot,5
+45.0,male,foot,5
+35.0,male,scalp,5
+35.0,male,scalp,5
+40.0,female,upper extremity,5
+40.0,female,upper extremity,5
+50.0,female,neck,5
+50.0,female,neck,5
+5.0,male,lower extremity,5
+5.0,male,lower extremity,5
+40.0,male,scalp,5
+40.0,male,scalp,5
+50.0,female,upper extremity,5
+50.0,female,upper extremity,5
+25.0,female,foot,5
+25.0,female,foot,5
+10.0,female,upper extremity,5
+10.0,female,upper extremity,5
+30.0,female,abdomen,5
+30.0,female,abdomen,5
+35.0,male,chest,5
+35.0,male,chest,5
+25.0,female,lower extremity,5
+65.0,female,upper extremity,5
+65.0,female,upper extremity,5
+30.0,female,foot,5
+30.0,female,foot,5
+40.0,male,upper extremity,5
+40.0,male,upper extremity,5
+65.0,female,back,5
+65.0,female,back,5
+15.0,male,face,5
+35.0,female,lower extremity,5
+35.0,female,lower extremity,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+15.0,female,upper extremity,5
+60.0,female,foot,5
+60.0,female,foot,5
+60.0,male,abdomen,5
+55.0,male,abdomen,5
+55.0,male,abdomen,5
+30.0,female,lower extremity,5
+30.0,female,lower extremity,5
+50.0,female,upper extremity,5
+50.0,female,upper extremity,5
+45.0,male,foot,5
+45.0,male,foot,5
+55.0,male,back,5
+35.0,female,upper extremity,5
+35.0,female,upper extremity,5
+25.0,male,hand,5
+25.0,male,hand,5
+85.0,male,foot,5
+25.0,male,neck,5
+25.0,male,neck,5
+35.0,female,abdomen,5
+35.0,female,abdomen,5
+35.0,female,abdomen,5
+35.0,female,back,5
+35.0,female,back,5
+70.0,male,lower extremity,5
+25.0,male,back,5
+25.0,male,back,5
+60.0,male,abdomen,5
+60.0,male,abdomen,5
+30.0,female,chest,5
+30.0,female,chest,5
+40.0,male,chest,5
+40.0,male,back,5
+40.0,male,back,5
+50.0,male,back,5
+50.0,male,back,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+50.0,female,upper extremity,2
+75.0,female,lower extremity,5
+50.0,female,back,5
+75.0,male,back,5
+40.0,male,back,5
+35.0,female,face,5
+45.0,female,trunk,5
+50.0,female,foot,5
+50.0,female,foot,5
+45.0,female,trunk,5
+45.0,male,abdomen,5
+50.0,female,lower extremity,5
+35.0,female,trunk,5
+35.0,female,trunk,5
+35.0,female,trunk,5
+30.0,male,abdomen,5
+30.0,male,abdomen,5
+30.0,male,abdomen,5
+25.0,male,neck,5
+25.0,male,back,5
+25.0,male,neck,5
+65.0,female,abdomen,5
+40.0,male,trunk,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+40.0,male,upper extremity,5
+40.0,male,upper extremity,5
+40.0,male,upper extremity,5
+70.0,male,back,5
+70.0,male,back,5
+70.0,male,back,5
+50.0,male,upper extremity,5
+50.0,male,upper extremity,5
+50.0,male,upper extremity,5
+60.0,female,upper extremity,5
+60.0,female,upper extremity,5
+60.0,female,upper extremity,5
+30.0,female,abdomen,5
+55.0,female,back,5
+55.0,female,back,5
+55.0,male,back,5
+55.0,male,back,5
+55.0,male,back,5
+35.0,female,trunk,5
+35.0,female,trunk,5
+35.0,female,trunk,5
+40.0,male,lower extremity,5
+40.0,male,lower extremity,5
+40.0,male,lower extremity,5
+65.0,female,lower extremity,5
+35.0,male,trunk,5
+10.0,male,genital,5
+45.0,female,abdomen,5
+45.0,female,abdomen,5
+45.0,female,abdomen,5
+80.0,female,upper extremity,5
+80.0,female,upper extremity,5
+30.0,male,upper extremity,5
+60.0,female,upper extremity,5
+60.0,female,upper extremity,5
+60.0,female,upper extremity,5
+45.0,male,back,5
+25.0,male,lower extremity,5
+65.0,male,back,5
+45.0,female,chest,5
+45.0,female,chest,5
+35.0,female,lower extremity,5
+35.0,female,lower extremity,5
+35.0,female,lower extremity,5
+70.0,male,abdomen,5
+70.0,male,abdomen,5
+20.0,female,lower extremity,5
+20.0,female,lower extremity,5
+20.0,female,lower extremity,5
+75.0,male,upper extremity,5
+75.0,male,upper extremity,5
+75.0,male,upper extremity,5
+5.0,female,lower extremity,5
+5.0,female,lower extremity,5
+5.0,female,lower extremity,5
+75.0,male,upper extremity,5
+40.0,female,back,5
+10.0,female,trunk,5
+10.0,female,trunk,5
+10.0,female,trunk,5
+45.0,female,abdomen,5
+30.0,female,chest,5
+30.0,female,abdomen,5
+30.0,female,abdomen,5
+30.0,female,abdomen,5
+30.0,female,lower extremity,5
+30.0,female,lower extremity,5
+30.0,female,lower extremity,5
+20.0,female,back,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+40.0,male,abdomen,5
+40.0,male,abdomen,5
+40.0,male,abdomen,5
+30.0,male,trunk,5
+15.0,female,back,5
+25.0,female,upper extremity,5
+60.0,female,back,5
+60.0,female,back,5
+60.0,female,back,5
+40.0,female,back,5
+40.0,female,back,5
+40.0,female,back,5
+40.0,male,lower extremity,5
+40.0,male,lower extremity,5
+45.0,male,abdomen,5
+75.0,female,upper extremity,5
+75.0,female,upper extremity,5
+30.0,female,back,5
+30.0,female,back,5
+30.0,female,back,5
+30.0,female,back,5
+30.0,female,back,5
+30.0,female,back,5
+30.0,female,back,5
+30.0,female,back,5
+20.0,female,abdomen,5
+20.0,female,abdomen,5
+20.0,female,abdomen,5
+20.0,female,abdomen,5
+40.0,male,upper extremity,5
+40.0,male,upper extremity,5
+25.0,male,genital,5
+65.0,male,back,5
+65.0,male,back,5
+65.0,female,back,5
+65.0,female,back,5
+30.0,female,abdomen,5
+30.0,female,abdomen,5
+25.0,male,back,5
+25.0,male,back,5
+50.0,male,back,5
+50.0,male,back,5
+55.0,female,back,5
+55.0,female,back,5
+85.0,female,back,5
+85.0,female,back,5
+50.0,female,foot,5
+50.0,female,foot,5
+60.0,male,lower extremity,5
+60.0,male,lower extremity,5
+60.0,female,chest,5
+60.0,female,chest,5
+50.0,female,back,5
+50.0,female,back,5
+85.0,male,back,5
+85.0,male,back,5
+45.0,male,back,5
+45.0,male,back,5
+25.0,female,hand,5
+25.0,female,hand,5
+40.0,male,upper extremity,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+30.0,female,upper extremity,5
+30.0,female,upper extremity,5
+30.0,female,upper extremity,5
+30.0,male,lower extremity,5
+30.0,male,lower extremity,5
+30.0,male,lower extremity,5
+65.0,male,back,5
+65.0,male,back,5
+65.0,male,back,5
+60.0,male,foot,5
+60.0,male,foot,5
+60.0,male,foot,5
+70.0,female,back,5
+70.0,female,back,5
+70.0,female,back,5
+40.0,female,chest,5
+40.0,female,chest,5
+40.0,female,chest,5
+40.0,male,lower extremity,5
+40.0,male,lower extremity,5
+40.0,male,lower extremity,5
+40.0,male,trunk,5
+40.0,male,trunk,5
+40.0,male,trunk,5
+55.0,male,chest,5
+55.0,male,chest,5
+55.0,male,chest,5
+40.0,female,upper extremity,5
+40.0,female,upper extremity,5
+40.0,female,upper extremity,5
+70.0,female,lower extremity,5
+70.0,female,lower extremity,5
+70.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+35.0,female,abdomen,5
+35.0,female,abdomen,5
+35.0,female,abdomen,5
+35.0,female,abdomen,5
+35.0,female,abdomen,5
+35.0,female,abdomen,5
+35.0,female,abdomen,5
+30.0,male,upper extremity,5
+30.0,male,upper extremity,5
+30.0,male,upper extremity,5
+70.0,male,lower extremity,5
+70.0,male,lower extremity,5
+70.0,male,lower extremity,5
+45.0,male,upper extremity,5
+45.0,male,upper extremity,5
+45.0,male,upper extremity,5
+25.0,female,chest,5
+25.0,female,chest,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,male,upper extremity,5
+45.0,male,upper extremity,5
+45.0,male,upper extremity,5
+50.0,male,back,5
+50.0,male,back,5
+15.0,female,back,5
+40.0,female,face,5
+40.0,female,face,5
+30.0,female,upper extremity,5
+30.0,female,upper extremity,5
+30.0,female,upper extremity,5
+25.0,male,abdomen,5
+25.0,male,abdomen,5
+25.0,male,abdomen,5
+40.0,male,back,5
+40.0,male,back,5
+40.0,male,back,5
+70.0,male,chest,5
+70.0,male,chest,5
+70.0,male,chest,5
+45.0,male,trunk,5
+45.0,male,trunk,5
+45.0,male,trunk,5
+45.0,female,back,5
+45.0,female,back,5
+40.0,female,acral,5
+40.0,female,acral,5
+40.0,female,acral,5
+35.0,male,trunk,5
+35.0,male,trunk,5
+35.0,male,trunk,5
+40.0,female,back,5
+40.0,female,back,5
+40.0,female,back,5
+40.0,female,back,5
+40.0,female,back,5
+40.0,female,back,5
+35.0,female,abdomen,5
+35.0,female,abdomen,5
+35.0,female,abdomen,5
+35.0,female,trunk,5
+35.0,female,trunk,5
+35.0,female,trunk,5
+25.0,female,upper extremity,5
+25.0,female,upper extremity,5
+25.0,female,upper extremity,5
+70.0,male,chest,5
+70.0,male,chest,5
+70.0,male,chest,5
+60.0,female,ear,5
+60.0,female,ear,5
+60.0,female,ear,5
+50.0,male,back,5
+50.0,male,back,5
+50.0,male,back,5
+50.0,male,back,5
+55.0,male,lower extremity,5
+55.0,male,lower extremity,5
+55.0,male,lower extremity,5
+55.0,male,back,5
+55.0,male,back,5
+55.0,male,back,5
+50.0,male,lower extremity,5
+50.0,male,lower extremity,5
+50.0,male,lower extremity,5
+15.0,male,back,5
+15.0,male,back,5
+15.0,male,back,5
+55.0,female,trunk,5
+55.0,female,trunk,5
+55.0,female,trunk,5
+40.0,female,back,5
+40.0,female,back,5
+40.0,female,back,5
+40.0,male,lower extremity,5
+40.0,male,lower extremity,5
+40.0,male,lower extremity,5
+0.0,male,upper extremity,5
+0.0,male,upper extremity,5
+50.0,female,back,5
+50.0,female,back,5
+50.0,female,back,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+45.0,female,trunk,5
+70.0,male,trunk,5
+70.0,male,trunk,5
+70.0,male,trunk,5
+15.0,female,lower extremity,5
+15.0,female,lower extremity,5
+15.0,female,lower extremity,5
+45.0,male,chest,5
+45.0,male,chest,5
+45.0,male,chest,5
+35.0,male,back,5
+35.0,male,back,5
+35.0,male,back,5
+65.0,male,back,5
+65.0,male,back,5
+65.0,male,back,5
+30.0,male,chest,5
+30.0,male,chest,5
+30.0,male,chest,5
+35.0,female,back,5
+35.0,female,back,5
+35.0,female,back,5
+50.0,male,upper extremity,5
+50.0,male,upper extremity,5
+40.0,male,chest,5
+40.0,male,chest,5
+40.0,male,chest,5
+60.0,male,abdomen,5
+60.0,male,abdomen,5
+60.0,male,abdomen,5
+35.0,male,back,5
+35.0,male,back,5
+35.0,male,back,5
+20.0,female,back,5
+20.0,female,back,5
+20.0,female,back,5
+50.0,male,abdomen,5
+50.0,male,abdomen,5
+30.0,female,upper extremity,5
+50.0,male,abdomen,5
+30.0,female,upper extremity,5
+35.0,female,lower extremity,5
+35.0,female,lower extremity,5
+35.0,female,lower extremity,5
+50.0,female,chest,5
+35.0,male,back,5
+35.0,male,back,5
+35.0,male,back,5
+35.0,male,back,5
+35.0,male,back,5
+35.0,male,back,5
+35.0,female,back,5
+35.0,female,back,5
+35.0,female,back,5
+20.0,female,lower extremity,5
+35.0,female,back,5
+35.0,female,back,5
+50.0,female,ear,5
+50.0,female,ear,5
+20.0,female,lower extremity,5
+20.0,female,foot,5
+50.0,female,foot,5
+40.0,female,back,5
+40.0,female,back,5
+40.0,female,back,5
+35.0,female,chest,5
+35.0,female,chest,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+65.0,male,back,5
+65.0,male,back,5
+40.0,female,neck,5
+40.0,female,neck,5
+50.0,female,foot,5
+50.0,female,foot,5
+50.0,female,foot,5
+35.0,female,trunk,5
+35.0,female,trunk,5
+35.0,female,trunk,5
+65.0,male,lower extremity,5
+65.0,male,lower extremity,5
+65.0,male,lower extremity,5
+35.0,female,abdomen,5
+35.0,female,abdomen,5
+35.0,female,abdomen,5
+30.0,female,back,5
+30.0,female,back,5
+30.0,female,back,5
+45.0,male,upper extremity,5
+45.0,male,upper extremity,5
+45.0,male,upper extremity,5
+35.0,female,abdomen,5
+35.0,female,abdomen,5
+35.0,female,abdomen,5
+40.0,female,back,5
+40.0,female,back,5
+40.0,female,back,5
+70.0,male,chest,5
+70.0,male,chest,5
+70.0,male,chest,5
+20.0,male,foot,5
+20.0,male,foot,5
+20.0,male,foot,5
+20.0,male,chest,5
+20.0,male,chest,5
+20.0,male,chest,5
+75.0,male,lower extremity,5
+75.0,male,lower extremity,5
+75.0,male,lower extremity,5
+55.0,male,back,5
+55.0,male,back,5
+55.0,male,back,5
+55.0,male,back,5
+10.0,female,upper extremity,5
+10.0,female,upper extremity,5
+60.0,male,abdomen,5
+60.0,male,abdomen,5
+60.0,male,abdomen,5
+35.0,male,back,5
+35.0,male,back,5
+35.0,male,back,5
+25.0,female,chest,5
+25.0,female,chest,5
+25.0,female,chest,5
+35.0,female,acral,5
+35.0,female,acral,5
+35.0,female,acral,5
+35.0,female,foot,5
+35.0,female,foot,5
+35.0,female,foot,5
+35.0,female,back,5
+35.0,female,back,5
+50.0,female,back,5
+50.0,female,back,5
+50.0,female,back,5
+40.0,male,back,5
+40.0,male,back,5
+20.0,male,chest,5
+20.0,male,chest,5
+20.0,male,chest,5
+40.0,female,upper extremity,5
+40.0,female,upper extremity,5
+40.0,female,upper extremity,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+30.0,male,chest,5
+30.0,male,chest,5
+30.0,male,chest,5
+30.0,male,chest,5
+30.0,male,chest,5
+30.0,male,chest,5
+35.0,female,lower extremity,5
+35.0,female,lower extremity,5
+35.0,female,lower extremity,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+40.0,female,back,5
+40.0,female,back,5
+40.0,female,back,5
+40.0,female,back,5
+40.0,female,back,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+35.0,female,foot,5
+35.0,female,foot,5
+30.0,female,abdomen,5
+30.0,female,abdomen,5
+50.0,male,scalp,5
+50.0,male,scalp,5
+40.0,male,lower extremity,5
+40.0,male,lower extremity,5
+45.0,male,back,5
+45.0,male,back,5
+25.0,female,lower extremity,5
+25.0,female,lower extremity,5
+65.0,male,back,5
+65.0,male,back,5
+55.0,male,lower extremity,5
+55.0,male,lower extremity,5
+55.0,male,lower extremity,5
+40.0,male,back,5
+40.0,male,back,5
+30.0,female,upper extremity,5
+30.0,female,upper extremity,5
+50.0,female,abdomen,5
+50.0,female,abdomen,5
+25.0,female,back,5
+25.0,female,back,5
+25.0,female,back,5
+55.0,male,upper extremity,5
+55.0,male,upper extremity,5
+55.0,male,upper extremity,5
+20.0,female,lower extremity,5
+20.0,female,lower extremity,5
+20.0,female,lower extremity,5
+30.0,female,back,5
+30.0,female,back,5
+30.0,female,back,5
+5.0,female,back,5
+5.0,female,back,5
+5.0,female,back,5
+65.0,male,back,5
+40.0,male,lower extremity,5
+40.0,male,lower extremity,5
+40.0,male,lower extremity,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+45.0,male,back,5
+45.0,male,back,5
+45.0,male,back,5
+50.0,male,chest,5
+50.0,male,chest,5
+50.0,male,chest,5
+5.0,female,lower extremity,5
+5.0,female,lower extremity,5
+5.0,female,lower extremity,5
+45.0,male,face,5
+45.0,male,face,5
+45.0,male,face,5
+50.0,female,back,5
+50.0,female,back,5
+50.0,female,back,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+20.0,female,face,5
+20.0,female,face,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+25.0,female,face,5
+25.0,female,face,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+10.0,female,chest,5
+40.0,female,trunk,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+35.0,female,back,5
+35.0,female,back,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+70.0,male,back,5
+70.0,male,back,5
+15.0,female,foot,5
+15.0,female,foot,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+70.0,female,upper extremity,5
+70.0,female,upper extremity,5
+5.0,female,foot,5
+5.0,female,foot,5
+5.0,female,foot,5
+20.0,male,foot,5
+20.0,male,foot,5
+20.0,male,lower extremity,5
+20.0,male,lower extremity,5
+20.0,male,lower extremity,5
+65.0,male,abdomen,5
+65.0,male,abdomen,5
+65.0,male,abdomen,5
+35.0,female,back,5
+35.0,female,back,5
+15.0,female,lower extremity,5
+15.0,female,lower extremity,5
+15.0,male,back,5
+15.0,male,back,5
+80.0,female,upper extremity,5
+80.0,female,upper extremity,5
+80.0,female,upper extremity,5
+65.0,female,back,5
+65.0,female,back,5
+60.0,male,lower extremity,5
+60.0,male,lower extremity,5
+60.0,female,upper extremity,5
+60.0,female,upper extremity,5
+40.0,female,back,5
+40.0,female,back,5
+50.0,female,abdomen,5
+50.0,female,abdomen,5
+15.0,female,lower extremity,5
+15.0,female,lower extremity,5
+15.0,female,lower extremity,5
+15.0,female,lower extremity,5
+40.0,male,abdomen,5
+40.0,male,abdomen,5
+40.0,male,abdomen,5
+30.0,female,back,5
+30.0,female,back,5
+35.0,male,abdomen,5
+35.0,male,abdomen,5
+35.0,male,abdomen,5
+60.0,female,lower extremity,5
+30.0,female,back,5
+30.0,female,back,5
+25.0,male,lower extremity,5
+25.0,male,lower extremity,5
+25.0,male,lower extremity,5
+40.0,female,back,5
+40.0,female,back,5
+40.0,female,back,5
+50.0,female,abdomen,5
+50.0,female,abdomen,5
+35.0,female,upper extremity,5
+35.0,female,upper extremity,5
+30.0,female,trunk,5
+30.0,female,trunk,5
+40.0,female,neck,5
+40.0,female,neck,5
+65.0,female,abdomen,5
+65.0,female,abdomen,5
+65.0,female,upper extremity,5
+65.0,female,upper extremity,5
+65.0,female,upper extremity,5
+30.0,male,lower extremity,5
+30.0,male,lower extremity,5
+35.0,female,trunk,5
+35.0,female,trunk,5
+35.0,female,trunk,5
+45.0,female,foot,5
+45.0,female,foot,5
+45.0,female,foot,5
+25.0,female,trunk,5
+25.0,female,trunk,5
+25.0,female,trunk,5
+35.0,female,back,5
+15.0,female,chest,5
+15.0,female,chest,5
+80.0,male,abdomen,5
+80.0,male,abdomen,5
+45.0,female,back,5
+45.0,female,back,5
+20.0,female,abdomen,5
+20.0,female,abdomen,5
+20.0,female,abdomen,5
+65.0,male,upper extremity,5
+65.0,male,upper extremity,5
+65.0,male,upper extremity,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+5.0,female,lower extremity,5
+5.0,female,lower extremity,5
+5.0,female,lower extremity,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+65.0,female,back,5
+65.0,female,back,5
+65.0,female,back,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+35.0,female,back,5
+35.0,female,back,5
+35.0,female,back,5
+50.0,male,chest,5
+55.0,male,chest,5
+55.0,male,chest,5
+55.0,male,chest,5
+55.0,male,lower extremity,5
+55.0,male,lower extremity,5
+50.0,male,upper extremity,5
+50.0,male,upper extremity,5
+80.0,male,back,5
+80.0,male,back,5
+50.0,male,abdomen,5
+50.0,male,abdomen,5
+5.0,female,lower extremity,5
+5.0,female,lower extremity,5
+55.0,male,unknown,5
+55.0,male,unknown,5
+55.0,male,unknown,5
+55.0,male,unknown,5
+55.0,male,unknown,5
+55.0,male,unknown,5
+55.0,male,unknown,5
+55.0,male,unknown,5
+55.0,male,unknown,5
+55.0,male,unknown,5
+25.0,male,lower extremity,5
+25.0,male,lower extremity,5
+45.0,male,back,5
+45.0,male,back,5
+60.0,male,back,5
+60.0,male,back,5
+40.0,female,unknown,5
+45.0,female,foot,5
+45.0,female,foot,5
+35.0,female,upper extremity,5
+35.0,female,upper extremity,5
+35.0,female,upper extremity,5
+60.0,female,back,5
+60.0,female,back,5
+60.0,female,back,5
+5.0,female,back,5
+5.0,female,back,5
+60.0,female,lower extremity,5
+40.0,male,back,5
+60.0,male,back,5
+65.0,male,back,5
+65.0,male,back,5
+15.0,female,hand,5
+15.0,female,hand,5
+60.0,male,abdomen,5
+60.0,male,abdomen,5
+45.0,female,upper extremity,5
+45.0,female,upper extremity,5
+25.0,female,back,5
+25.0,female,back,5
+25.0,female,back,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+10.0,male,foot,5
+10.0,male,foot,5
+35.0,male,foot,5
+35.0,male,foot,5
+35.0,male,foot,5
+25.0,male,unknown,5
+25.0,male,unknown,5
+25.0,male,unknown,5
+25.0,male,unknown,5
+25.0,male,unknown,5
+25.0,male,unknown,5
+25.0,male,unknown,5
+25.0,male,unknown,5
+25.0,male,unknown,5
+25.0,male,unknown,5
+25.0,male,unknown,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+35.0,female,lower extremity,5
+35.0,female,lower extremity,5
+25.0,male,trunk,5
+35.0,female,acral,5
+15.0,male,back,5
+45.0,female,unknown,5
+55.0,male,upper extremity,5
+55.0,male,upper extremity,5
+25.0,female,trunk,5
+40.0,male,trunk,5
+40.0,male,back,5
+35.0,female,abdomen,5
+35.0,female,abdomen,5
+40.0,male,trunk,5
+40.0,male,trunk,5
+45.0,male,back,5
+45.0,male,back,5
+30.0,male,lower extremity,5
+25.0,male,back,5
+45.0,male,lower extremity,5
+35.0,male,trunk,5
+35.0,male,back,5
+35.0,female,lower extremity,5
+55.0,female,trunk,5
+55.0,female,lower extremity,5
+40.0,male,chest,5
+30.0,female,back,5
+35.0,female,back,5
+35.0,female,back,5
+75.0,male,trunk,5
+40.0,female,trunk,5
+10.0,male,chest,5
+10.0,male,chest,5
+70.0,male,trunk,5
+55.0,male,chest,5
+40.0,female,lower extremity,5
+35.0,female,foot,5
+35.0,female,foot,5
+35.0,female,lower extremity,5
+35.0,female,lower extremity,5
+25.0,female,chest,5
+25.0,female,lower extremity,5
+45.0,male,lower extremity,5
+20.0,female,lower extremity,5
+20.0,female,lower extremity,5
+35.0,male,upper extremity,5
+30.0,male,back,5
+40.0,female,back,5
+30.0,male,trunk,5
+25.0,female,unknown,5
+25.0,male,lower extremity,5
+25.0,male,lower extremity,5
+55.0,male,lower extremity,5
+55.0,female,upper extremity,5
+25.0,female,lower extremity,5
+40.0,female,lower extremity,5
+35.0,male,back,5
+30.0,male,chest,5
+45.0,female,chest,5
+25.0,male,back,5
+20.0,female,upper extremity,5
+65.0,male,upper extremity,5
+60.0,male,neck,5
+15.0,female,foot,5
+40.0,male,upper extremity,5
+40.0,male,abdomen,5
+40.0,male,abdomen,5
+30.0,female,abdomen,5
+20.0,female,lower extremity,5
+35.0,male,foot,5
+35.0,male,foot,5
+30.0,female,abdomen,5
+30.0,female,abdomen,5
+40.0,male,chest,5
+15.0,male,trunk,5
+25.0,male,back,5
+85.0,male,back,5
+85.0,male,back,5
+25.0,female,abdomen,5
+25.0,female,lower extremity,5
+40.0,female,foot,5
+40.0,male,lower extremity,5
+10.0,female,upper extremity,5
+10.0,female,upper extremity,5
+25.0,female,lower extremity,5
+20.0,female,back,5
+30.0,male,chest,5
+15.0,male,lower extremity,5
+15.0,male,lower extremity,5
+35.0,male,chest,5
+60.0,female,abdomen,5
+25.0,male,abdomen,5
+25.0,male,lower extremity,5
+70.0,male,trunk,5
+70.0,male,trunk,5
+60.0,male,neck,5
+60.0,male,neck,5
+60.0,male,neck,5
+55.0,male,back,5
+30.0,male,scalp,5
+30.0,male,scalp,5
+50.0,male,back,5
+50.0,male,back,5
+35.0,male,trunk,5
+35.0,male,trunk,5
+35.0,male,trunk,5
+30.0,female,lower extremity,5
+35.0,female,back,5
+40.0,female,back,5
+40.0,female,back,5
+35.0,male,back,5
+35.0,male,back,5
+40.0,male,foot,5
+55.0,female,back,5
+70.0,male,chest,5
+60.0,male,abdomen,5
+35.0,male,back,5
+60.0,male,back,5
+30.0,male,back,5
+30.0,male,back,5
+35.0,female,trunk,5
+35.0,female,trunk,5
+25.0,female,lower extremity,5
+25.0,female,lower extremity,5
+25.0,female,abdomen,5
+25.0,female,abdomen,5
+45.0,female,trunk,5
+70.0,male,back,5
+70.0,male,back,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+50.0,male,foot,5
+50.0,male,foot,5
+50.0,male,back,5
+30.0,female,upper extremity,5
+30.0,female,upper extremity,5
+40.0,male,upper extremity,5
+40.0,male,upper extremity,5
+40.0,female,foot,5
+40.0,female,foot,5
+40.0,female,foot,5
+60.0,female,chest,5
+60.0,female,chest,5
+60.0,female,lower extremity,5
+60.0,female,lower extremity,5
+75.0,female,lower extremity,5
+75.0,female,lower extremity,5
+75.0,female,lower extremity,5
+75.0,female,lower extremity,5
+75.0,female,lower extremity,5
+75.0,female,lower extremity,5
+75.0,female,lower extremity,5
+75.0,female,lower extremity,5
+75.0,female,lower extremity,5
+75.0,female,lower extremity,5
+75.0,female,lower extremity,5
+35.0,female,back,5
+35.0,female,back,5
+35.0,female,back,5
+30.0,female,lower extremity,5
+30.0,female,lower extremity,5
+30.0,female,lower extremity,5
+30.0,female,abdomen,5
+30.0,female,abdomen,5
+30.0,female,abdomen,5
+20.0,female,trunk,5
+20.0,female,trunk,5
+20.0,female,trunk,5
+20.0,female,trunk,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+45.0,male,trunk,5
+45.0,male,trunk,5
+45.0,male,trunk,5
+35.0,male,trunk,5
+35.0,female,abdomen,5
+35.0,female,abdomen,5
+35.0,female,abdomen,5
+30.0,female,lower extremity,5
+30.0,female,lower extremity,5
+30.0,female,lower extremity,5
+25.0,male,abdomen,5
+25.0,male,abdomen,5
+35.0,male,upper extremity,5
+35.0,male,upper extremity,5
+60.0,male,back,5
+35.0,male,upper extremity,5
+60.0,male,back,5
+20.0,female,back,5
+20.0,female,back,5
+40.0,female,trunk,5
+20.0,female,back,5
+20.0,female,back,5
+35.0,female,back,5
+35.0,female,back,5
+20.0,male,back,5
+20.0,male,back,5
+20.0,male,back,5
+65.0,male,upper extremity,5
+65.0,male,upper extremity,5
+65.0,male,upper extremity,5
+70.0,male,chest,5
+70.0,male,chest,5
+70.0,male,chest,5
+15.0,female,back,5
+15.0,female,back,5
+15.0,female,back,5
+20.0,female,back,5
+20.0,female,back,5
+20.0,female,back,5
+35.0,female,lower extremity,5
+35.0,female,lower extremity,5
+35.0,female,lower extremity,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+35.0,male,lower extremity,5
+35.0,male,lower extremity,5
+35.0,male,lower extremity,5
+60.0,male,back,5
+60.0,male,back,5
+50.0,male,lower extremity,5
+50.0,male,lower extremity,5
+50.0,male,lower extremity,5
+35.0,male,abdomen,5
+35.0,male,abdomen,5
+35.0,male,abdomen,5
+10.0,female,lower extremity,5
+10.0,female,lower extremity,5
+65.0,male,abdomen,5
+65.0,male,abdomen,5
+65.0,male,abdomen,5
+65.0,male,abdomen,5
+65.0,male,abdomen,5
+75.0,male,trunk,5
+75.0,male,trunk,5
+75.0,male,trunk,5
+75.0,male,trunk,5
+75.0,male,trunk,5
+75.0,male,trunk,5
+75.0,male,trunk,5
+25.0,female,abdomen,5
+25.0,female,abdomen,5
+25.0,female,abdomen,5
+35.0,female,abdomen,5
+35.0,female,abdomen,5
+35.0,female,abdomen,5
+20.0,female,back,5
+20.0,female,back,5
+75.0,male,face,5
+35.0,male,chest,5
+15.0,female,back,5
+35.0,female,upper extremity,5
+80.0,female,upper extremity,5
+35.0,female,back,5
+35.0,female,back,5
+20.0,male,abdomen,5
+70.0,female,foot,5
+25.0,male,chest,5
+55.0,male,lower extremity,5
+35.0,female,abdomen,5
+15.0,male,back,5
+35.0,female,upper extremity,5
+25.0,male,upper extremity,5
+25.0,male,trunk,5
+30.0,female,foot,5
+25.0,male,upper extremity,5
+70.0,male,hand,5
+70.0,male,trunk,5
+35.0,male,foot,5
+30.0,female,trunk,5
+35.0,male,upper extremity,5
+60.0,male,upper extremity,5
+40.0,male,trunk,5
+50.0,female,abdomen,5
+50.0,female,trunk,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+35.0,female,trunk,5
+35.0,female,trunk,5
+50.0,male,back,5
+65.0,female,trunk,5
+35.0,male,lower extremity,5
+45.0,male,trunk,5
+35.0,female,abdomen,5
+55.0,male,back,5
+75.0,male,face,5
+65.0,female,lower extremity,5
+55.0,male,back,5
+70.0,female,back,5
+30.0,male,back,5
+30.0,male,back,5
+30.0,male,scalp,5
+15.0,male,face,5
+55.0,male,lower extremity,5
+50.0,female,upper extremity,5
+60.0,male,neck,5
+70.0,male,back,5
+60.0,male,lower extremity,5
+75.0,female,back,5
+25.0,male,lower extremity,5
+50.0,male,lower extremity,5
+50.0,female,back,5
+50.0,female,back,5
+40.0,female,back,5
+40.0,female,back,5
+30.0,female,back,5
+80.0,male,unknown,5
+35.0,female,scalp,5
+35.0,female,scalp,5
+25.0,female,lower extremity,5
+15.0,male,back,5
+60.0,male,back,5
+60.0,male,back,5
+70.0,male,neck,5
+30.0,male,back,5
+30.0,male,back,5
+60.0,male,back,5
+50.0,female,back,5
+35.0,female,upper extremity,5
+60.0,female,ear,5
+60.0,female,ear,5
+20.0,male,back,5
+60.0,male,back,5
+10.0,female,upper extremity,5
+35.0,female,face,5
+15.0,female,face,5
+50.0,male,back,5
+50.0,male,back,5
+50.0,male,back,5
+70.0,male,lower extremity,5
+40.0,female,trunk,5
+70.0,female,lower extremity,5
+30.0,female,upper extremity,5
+70.0,male,abdomen,5
+60.0,female,foot,5
+55.0,female,foot,5
+50.0,female,ear,5
+50.0,female,back,5
+50.0,female,back,5
+60.0,female,back,5
+60.0,female,back,5
+85.0,male,scalp,5
+85.0,male,genital,5
+50.0,female,upper extremity,5
+45.0,female,back,5
+30.0,female,lower extremity,5
+5.0,female,hand,5
+65.0,female,face,5
+60.0,female,chest,5
+50.0,male,back,5
+50.0,male,hand,5
+20.0,male,back,5
+75.0,male,back,5
+75.0,male,back,5
+75.0,male,lower extremity,5
+45.0,female,back,5
+75.0,male,ear,5
+35.0,female,abdomen,5
+55.0,male,back,5
+50.0,female,back,5
+70.0,female,back,5
+25.0,male,abdomen,5
+20.0,male,lower extremity,5
+30.0,male,foot,5
+30.0,male,foot,5
+60.0,male,back,5
+60.0,male,back,5
+20.0,female,upper extremity,5
+20.0,female,upper extremity,5
+70.0,female,hand,5
+50.0,male,back,5
+35.0,female,back,5
+25.0,female,unknown,5
+45.0,male,abdomen,5
+25.0,female,unknown,5
+60.0,female,neck,5
+25.0,female,unknown,5
+25.0,female,unknown,5
+25.0,female,unknown,5
+35.0,male,back,5
+35.0,male,back,5
+35.0,male,back,5
+35.0,female,lower extremity,5
+45.0,male,back,5
+45.0,male,back,5
+60.0,female,back,5
+25.0,female,chest,5
+65.0,female,back,5
+25.0,female,chest,5
+45.0,female,upper extremity,5
+55.0,male,back,5
+30.0,male,back,5
+50.0,female,chest,5
+60.0,male,lower extremity,5
+60.0,male,back,5
+80.0,male,abdomen,5
+80.0,male,back,5
+50.0,male,back,5
+60.0,female,lower extremity,5
+35.0,female,hand,5
+40.0,female,lower extremity,5
+35.0,female,back,5
+75.0,male,lower extremity,5
+65.0,female,back,5
+35.0,male,ear,5
+40.0,female,lower extremity,5
+45.0,male,abdomen,5
+60.0,male,back,5
+20.0,male,back,5
+60.0,male,lower extremity,5
+60.0,female,face,5
+60.0,female,face,5
+30.0,female,back,5
+60.0,female,back,5
+65.0,male,back,5
+65.0,male,back,5
+80.0,female,lower extremity,5
+80.0,female,lower extremity,5
+50.0,male,lower extremity,5
+50.0,male,back,5
+20.0,female,back,5
+25.0,female,back,5
+30.0,female,lower extremity,5
+40.0,female,face,5
+75.0,female,lower extremity,5
+75.0,female,lower extremity,5
+40.0,female,back,5
+65.0,male,lower extremity,5
+20.0,female,back,5
+40.0,female,foot,5
+45.0,male,back,5
+45.0,male,back,5
+35.0,female,upper extremity,5
+70.0,male,chest,5
+45.0,male,back,5
+45.0,male,back,5
+70.0,female,back,5
+70.0,female,back,5
+65.0,male,back,5
+65.0,male,back,5
+65.0,male,back,5
+50.0,female,back,5
+50.0,male,face,5
+50.0,male,face,5
+50.0,male,face,5
+60.0,female,upper extremity,5
+50.0,male,face,5
+70.0,female,back,5
+70.0,female,back,5
+30.0,female,lower extremity,5
+65.0,female,back,5
+65.0,male,back,5
+50.0,female,lower extremity,5
+40.0,male,back,5
+60.0,male,neck,5
+80.0,male,abdomen,5
+65.0,female,back,5
+65.0,female,back,5
+45.0,male,back,5
+60.0,female,face,5
+30.0,male,lower extremity,5
+30.0,male,lower extremity,5
+45.0,female,foot,5
+50.0,female,back,5
+60.0,male,upper extremity,5
+60.0,male,back,5
+60.0,male,back,5
+80.0,male,abdomen,5
+50.0,female,back,5
+55.0,male,back,5
+30.0,female,lower extremity,5
+85.0,female,back,5
+30.0,female,lower extremity,5
+40.0,female,lower extremity,5
+80.0,male,back,5
+80.0,male,back,5
+30.0,male,back,5
+25.0,male,back,5
+55.0,male,back,5
+55.0,male,back,5
+20.0,male,lower extremity,5
+70.0,male,back,5
+75.0,male,back,5
+70.0,male,back,5
+35.0,male,upper extremity,5
+30.0,male,back,5
+5.0,male,upper extremity,5
+5.0,male,upper extremity,5
+40.0,female,back,5
+40.0,female,back,5
+75.0,male,foot,5
+75.0,male,foot,5
+80.0,male,upper extremity,5
+80.0,male,upper extremity,5
+40.0,male,back,5
+40.0,male,back,5
+55.0,female,back,5
+40.0,male,chest,5
+40.0,male,chest,5
+65.0,male,back,5
+85.0,male,upper extremity,5
+85.0,male,upper extremity,5
+60.0,male,back,5
+60.0,male,back,5
+60.0,male,back,5
+55.0,male,back,5
+45.0,female,lower extremity,5
+55.0,male,back,5
+40.0,female,back,5
+45.0,male,chest,5
+75.0,male,back,5
+50.0,male,back,5
+30.0,male,lower extremity,5
+60.0,male,back,5
+85.0,male,back,5
+65.0,female,upper extremity,5
+45.0,female,upper extremity,5
+75.0,male,foot,5
+75.0,male,foot,5
+45.0,male,back,5
+70.0,female,back,5
+15.0,male,face,5
+15.0,male,face,5
+55.0,female,back,5
+60.0,female,face,5
+25.0,male,back,5
+20.0,female,lower extremity,5
+80.0,male,lower extremity,5
+80.0,male,lower extremity,5
+60.0,female,lower extremity,5
+60.0,female,lower extremity,5
+50.0,female,back,5
+30.0,female,back,5
+60.0,female,back,5
+30.0,male,back,5
+75.0,female,foot,5
+20.0,female,abdomen,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+45.0,male,lower extremity,5
+45.0,female,lower extremity,5
+75.0,female,foot,5
+85.0,male,lower extremity,5
+75.0,female,foot,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+40.0,male,back,5
+40.0,male,back,5
+40.0,male,chest,5
+25.0,female,lower extremity,5
+40.0,female,neck,5
+70.0,male,back,5
+70.0,male,back,5
+40.0,male,back,5
+45.0,male,back,5
+30.0,male,back,5
+50.0,female,lower extremity,5
+60.0,male,back,5
+20.0,male,back,5
+20.0,male,back,5
+35.0,male,hand,5
+35.0,female,upper extremity,5
+70.0,female,lower extremity,5
+70.0,female,back,5
+25.0,female,abdomen,5
+65.0,male,back,5
+40.0,female,genital,5
+40.0,female,genital,5
+60.0,male,abdomen,5
+60.0,male,abdomen,5
+20.0,female,upper extremity,5
+20.0,female,upper extremity,5
+70.0,male,upper extremity,5
+45.0,female,back,5
+50.0,female,upper extremity,5
+55.0,male,lower extremity,5
+75.0,male,back,5
+75.0,male,back,5
+75.0,male,back,5
+60.0,female,face,5
+60.0,female,face,5
+60.0,female,face,5
+70.0,male,chest,5
+45.0,male,back,5
+45.0,male,back,5
+75.0,male,back,5
+75.0,male,back,5
+35.0,male,lower extremity,5
+30.0,female,abdomen,5
+30.0,female,abdomen,5
+30.0,female,abdomen,5
+65.0,male,scalp,5
+20.0,female,face,5
+65.0,male,scalp,5
+80.0,male,back,5
+40.0,female,scalp,5
+40.0,female,scalp,5
+40.0,female,scalp,5
+75.0,female,back,5
+75.0,female,back,5
+75.0,female,back,5
+70.0,female,foot,5
+45.0,male,abdomen,5
+40.0,male,back,5
+30.0,female,hand,5
+30.0,female,hand,5
+25.0,male,upper extremity,4
+80.0,female,lower extremity,5
+5.0,male,scalp,5
+80.0,male,abdomen,5
+80.0,male,abdomen,5
+80.0,male,abdomen,5
+45.0,female,abdomen,5
+45.0,female,scalp,5
+50.0,male,upper extremity,5
+55.0,male,lower extremity,5
+25.0,male,upper extremity,4
+35.0,female,upper extremity,5
+35.0,female,upper extremity,5
+45.0,female,back,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+35.0,male,back,5
+80.0,male,back,5
+45.0,female,foot,5
+30.0,male,back,5
+45.0,female,foot,5
+80.0,male,back,5
+35.0,male,lower extremity,5
+70.0,male,back,5
+30.0,female,back,5
+30.0,female,back,5
+70.0,female,abdomen,5
+80.0,male,back,5
+45.0,female,lower extremity,5
+80.0,male,back,5
+65.0,male,abdomen,5
+30.0,male,back,5
+50.0,male,upper extremity,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+30.0,female,lower extremity,5
+30.0,female,lower extremity,5
+45.0,female,foot,5
+65.0,male,upper extremity,5
+65.0,male,upper extremity,5
+75.0,female,lower extremity,5
+75.0,female,lower extremity,5
+75.0,female,lower extremity,5
+25.0,male,back,5
+15.0,male,foot,5
+55.0,male,lower extremity,5
+55.0,male,lower extremity,5
+40.0,male,chest,5
+35.0,female,upper extremity,5
+5.0,male,scalp,5
+5.0,male,scalp,5
+35.0,female,upper extremity,5
+40.0,male,chest,5
+40.0,male,chest,5
+35.0,female,upper extremity,5
+40.0,male,abdomen,5
+40.0,male,abdomen,5
+40.0,male,abdomen,5
+35.0,female,hand,5
+55.0,male,unknown,5
+55.0,male,back,5
+35.0,male,chest,5
+35.0,male,back,5
+40.0,male,neck,5
+35.0,female,upper extremity,5
+30.0,female,hand,5
+75.0,male,back,5
+75.0,male,back,5
+70.0,male,back,5
+65.0,male,lower extremity,5
+30.0,male,lower extremity,5
+50.0,male,scalp,5
+30.0,female,face,5
+30.0,female,face,5
+30.0,male,foot,5
+60.0,female,back,5
+60.0,female,back,5
+65.0,female,neck,5
+70.0,male,scalp,5
+30.0,female,lower extremity,5
+30.0,female,lower extremity,5
+35.0,male,back,5
+65.0,female,lower extremity,5
+65.0,female,lower extremity,5
+55.0,male,neck,5
+60.0,female,upper extremity,5
+60.0,female,upper extremity,5
+35.0,male,back,5
+45.0,female,abdomen,5
+45.0,female,abdomen,5
+45.0,female,abdomen,5
+70.0,male,back,5
+50.0,female,lower extremity,5
+65.0,male,back,5
+65.0,male,back,5
+30.0,male,foot,5
+30.0,male,scalp,5
+30.0,female,lower extremity,5
+30.0,female,lower extremity,5
+45.0,female,back,5
+50.0,female,back,5
+50.0,female,back,5
+55.0,male,back,5
+55.0,male,back,5
+60.0,male,upper extremity,5
+55.0,male,chest,5
+55.0,male,chest,5
+55.0,male,upper extremity,5
+55.0,male,upper extremity,5
+70.0,male,lower extremity,5
+30.0,female,back,5
+30.0,female,back,5
+30.0,female,back,5
+30.0,female,back,5
+40.0,male,chest,5
+60.0,male,chest,5
+40.0,male,chest,5
+60.0,female,back,5
+35.0,male,upper extremity,5
+25.0,female,back,5
+60.0,female,back,5
+75.0,female,foot,5
+55.0,male,chest,5
+55.0,male,back,5
+50.0,male,back,5
+50.0,male,back,5
+60.0,male,abdomen,5
+65.0,female,back,5
+45.0,male,back,5
+45.0,female,back,5
+75.0,male,lower extremity,5
+75.0,male,trunk,5
+55.0,male,lower extremity,5
+45.0,female,lower extremity,5
+55.0,female,upper extremity,5
+45.0,female,abdomen,5
+55.0,male,chest,5
+30.0,male,neck,5
+75.0,female,upper extremity,5
+80.0,male,back,5
+80.0,female,lower extremity,5
+80.0,female,lower extremity,5
+55.0,male,upper extremity,5
+60.0,male,back,5
+60.0,male,back,5
+40.0,male,chest,5
+65.0,male,back,5
+70.0,female,abdomen,5
+70.0,female,abdomen,5
+70.0,male,back,5
+70.0,female,abdomen,5
+60.0,female,upper extremity,5
+45.0,female,foot,5
+70.0,male,back,5
+70.0,female,upper extremity,5
+25.0,male,upper extremity,5
+65.0,male,back,5
+70.0,male,upper extremity,5
+55.0,male,back,5
+55.0,male,back,5
+60.0,female,lower extremity,5
+40.0,male,back,5
+20.0,female,lower extremity,5
+20.0,female,lower extremity,5
+35.0,male,back,5
+45.0,male,abdomen,5
+45.0,female,ear,5
+45.0,female,ear,5
+50.0,male,trunk,5
+50.0,male,trunk,5
+65.0,male,back,5
+65.0,male,back,5
+65.0,male,back,5
+65.0,male,back,5
+40.0,male,back,5
+75.0,male,back,5
+65.0,female,back,5
+65.0,female,back,5
+75.0,male,face,5
+75.0,male,face,5
+45.0,female,lower extremity,5
+35.0,male,hand,5
+45.0,female,lower extremity,5
+70.0,female,upper extremity,5
+65.0,male,abdomen,5
+65.0,male,abdomen,5
+65.0,male,abdomen,5
+65.0,male,abdomen,5
+35.0,male,upper extremity,5
+50.0,male,scalp,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+45.0,female,back,5
+45.0,female,back,5
+45.0,female,back,5
+45.0,female,back,5
+55.0,male,back,5
+55.0,male,back,5
+50.0,female,upper extremity,5
+60.0,male,upper extremity,5
+55.0,male,back,5
+55.0,male,back,5
+55.0,female,lower extremity,5
+55.0,female,lower extremity,5
+25.0,female,lower extremity,5
+25.0,female,lower extremity,5
+25.0,female,lower extremity,5
+55.0,male,back,5
+80.0,male,back,5
+55.0,male,chest,5
+55.0,male,chest,5
+50.0,male,abdomen,5
+50.0,male,abdomen,5
+80.0,male,back,5
+55.0,male,chest,5
+75.0,male,back,5
+75.0,male,back,5
+20.0,female,back,5
+20.0,female,back,5
+25.0,male,upper extremity,5
+60.0,female,chest,5
+60.0,female,chest,5
+65.0,female,lower extremity,5
+70.0,male,chest,5
+70.0,male,chest,5
+45.0,female,abdomen,5
+45.0,female,abdomen,5
+65.0,male,foot,5
+65.0,male,foot,5
+65.0,male,foot,5
+65.0,male,foot,5
+60.0,male,chest,5
+60.0,male,chest,5
+65.0,female,back,5
+70.0,male,neck,5
+65.0,male,back,5
+45.0,male,abdomen,5
+50.0,female,lower extremity,5
+50.0,female,lower extremity,5
+65.0,male,back,5
+40.0,male,chest,5
+45.0,female,back,5
+75.0,male,back,5
+75.0,male,back,5
+30.0,female,hand,5
+60.0,female,lower extremity,5
+60.0,female,lower extremity,5
+70.0,female,foot,5
+45.0,male,back,5
+45.0,male,back,5
+65.0,male,lower extremity,5
+65.0,male,lower extremity,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+45.0,female,abdomen,5
+45.0,female,abdomen,5
+45.0,female,abdomen,5
+45.0,female,lower extremity,5
+65.0,female,upper extremity,5
+60.0,male,back,5
+60.0,male,back,5
+30.0,female,foot,5
+35.0,male,hand,5
+65.0,male,upper extremity,5
+65.0,male,upper extremity,5
+30.0,male,upper extremity,5
+30.0,male,upper extremity,5
+45.0,female,lower extremity,5
+45.0,female,lower extremity,5
+30.0,female,back,5
+30.0,female,back,5
+70.0,male,lower extremity,5
+85.0,male,lower extremity,5
+65.0,female,back,5
+55.0,male,upper extremity,5
+65.0,male,chest,5
+45.0,female,lower extremity,5
+50.0,male,back,5
+55.0,female,upper extremity,5
+75.0,male,back,5
+75.0,male,back,5
+50.0,male,chest,5
+40.0,female,abdomen,5
+70.0,male,back,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+80.0,male,back,5
+30.0,male,chest,5
+85.0,male,lower extremity,5
+45.0,female,upper extremity,5
+85.0,male,upper extremity,5
+40.0,female,lower extremity,5
+40.0,male,back,5
+40.0,male,back,5
+50.0,male,chest,5
+35.0,male,back,5
+35.0,male,abdomen,5
+65.0,male,back,5
+65.0,male,back,5
+35.0,male,back,5
+35.0,male,back,5
+35.0,female,back,5
+35.0,female,back,5
+70.0,female,upper extremity,5
+75.0,female,upper extremity,5
+75.0,female,upper extremity,5
+65.0,male,lower extremity,5
+35.0,female,back,5
+25.0,female,upper extremity,5
+25.0,female,back,5
+40.0,female,foot,5
+60.0,male,lower extremity,5
+60.0,male,lower extremity,5
+60.0,male,back,5
+60.0,male,back,5
+40.0,male,back,5
+45.0,female,chest,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+70.0,male,upper extremity,5
+70.0,female,lower extremity,5
+65.0,male,back,5
+55.0,male,back,5
+50.0,female,abdomen,5
+55.0,male,scalp,5
+55.0,male,back,5
+20.0,female,back,5
+85.0,male,back,5
+85.0,male,back,5
+40.0,female,chest,5
+45.0,female,foot,5
+40.0,female,foot,5
+35.0,male,ear,5
+10.0,female,hand,5
+25.0,female,lower extremity,5
+25.0,female,lower extremity,5
+35.0,female,unknown,5
+35.0,female,unknown,5
+50.0,female,face,5
+25.0,male,face,5
+25.0,male,face,5
+30.0,female,lower extremity,5
+30.0,female,lower extremity,5
+60.0,female,abdomen,5
+60.0,female,abdomen,5
+30.0,male,trunk,5
+30.0,male,trunk,5
+75.0,female,back,5
+75.0,female,back,5
+0.0,male,foot,5
+0.0,male,foot,5
+0.0,male,upper extremity,5
+0.0,male,upper extremity,5
+30.0,female,abdomen,5
+30.0,female,abdomen,5
+0.0,male,lower extremity,5
+0.0,male,lower extremity,5
+10.0,male,upper extremity,5
+10.0,male,upper extremity,5
+60.0,female,chest,5
+60.0,female,chest,5
+15.0,female,chest,5
+15.0,female,chest,5
+5.0,female,face,5
+5.0,female,face,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+5.0,female,hand,5
+5.0,female,hand,5
+5.0,female,hand,5
+30.0,female,back,5
+30.0,female,back,5
+45.0,female,foot,5
+45.0,female,foot,5
+45.0,male,lower extremity,5
+45.0,male,lower extremity,5
+75.0,female,back,5
+75.0,female,back,5
+30.0,male,foot,5
+30.0,male,foot,5
+60.0,female,back,5
+60.0,female,back,5
+60.0,female,abdomen,5
+60.0,female,abdomen,5
+35.0,female,lower extremity,5
+35.0,female,lower extremity,5
+60.0,female,abdomen,5
+60.0,female,abdomen,5
+55.0,male,back,5
+55.0,male,back,5
+40.0,male,back,5
+40.0,male,back,5
+40.0,male,back,5
+40.0,male,back,5
+50.0,female,back,5
+65.0,male,back,5
+65.0,male,back,5
+65.0,male,back,5
+65.0,female,lower extremity,5
+65.0,female,lower extremity,5
+5.0,female,hand,5
+5.0,female,hand,5
+65.0,male,upper extremity,5
+65.0,male,upper extremity,5
+0.0,male,foot,5
+0.0,male,foot,5
+10.0,female,upper extremity,5
+10.0,female,upper extremity,5
+20.0,female,foot,5
+20.0,female,foot,5
+65.0,female,face,5
+65.0,female,face,5
+85.0,female,back,5
+85.0,female,back,5
+50.0,female,scalp,5
+50.0,female,scalp,5
+5.0,male,lower extremity,5
+5.0,male,lower extremity,5
+50.0,female,ear,5
+50.0,female,ear,5
+5.0,female,lower extremity,5
+5.0,female,lower extremity,5
+20.0,female,face,5
+20.0,female,face,5
+15.0,female,lower extremity,5
+15.0,female,lower extremity,5
+50.0,female,back,5
+50.0,female,back,5
+0.0,female,abdomen,5
+30.0,male,foot,5
+30.0,male,foot,5
+5.0,male,trunk,5
+5.0,male,trunk,5
+5.0,male,trunk,5
+5.0,male,trunk,5
+25.0,male,lower extremity,5
+25.0,male,lower extremity,5
+15.0,female,lower extremity,5
+15.0,female,lower extremity,5
+20.0,female,back,5
+20.0,female,back,5
+0.0,male,face,5
+0.0,male,face,5
+35.0,female,back,5
+35.0,female,back,5
+5.0,male,face,5
+5.0,male,face,5
+35.0,male,back,5
+35.0,male,back,5
+5.0,male,foot,5
+5.0,male,foot,5
+0.0,male,foot,5
+0.0,male,foot,5
+55.0,male,neck,5
+55.0,male,neck,5
+25.0,male,foot,5
+25.0,male,foot,5
+30.0,female,chest,5
+30.0,female,chest,5
+55.0,female,back,5
+0.0,male,chest,5
+0.0,male,chest,5
+0.0,male,scalp,5
+10.0,male,abdomen,5
+0.0,female,lower extremity,5
+0.0,female,lower extremity,5
+60.0,male,neck,5
+60.0,male,neck,5
+5.0,female,hand,5
+50.0,male,foot,5
+50.0,male,foot,5
+50.0,male,back,5
+50.0,male,back,5
+15.0,male,back,5
+25.0,male,neck,5
+25.0,male,neck,5
+80.0,male,upper extremity,5
+70.0,male,trunk,5
+70.0,male,trunk,5
+70.0,male,trunk,5
+70.0,male,trunk,5
+70.0,male,trunk,5
+45.0,female,unknown,5
+45.0,female,unknown,5
+45.0,female,unknown,5
+45.0,female,unknown,5
+45.0,female,unknown,5
+45.0,female,unknown,5
+45.0,female,unknown,5
+45.0,female,unknown,5
+45.0,female,unknown,5
+45.0,female,unknown,5
+45.0,female,unknown,5
+45.0,female,unknown,5
+45.0,female,unknown,5
+75.0,male,back,5
+40.0,female,abdomen,5
+55.0,female,back,5
+60.0,female,lower extremity,5
+30.0,female,abdomen,5
+75.0,female,foot,5
+35.0,male,foot,5
+50.0,female,upper extremity,5
+50.0,female,upper extremity,5
+50.0,female,upper extremity,5
+50.0,female,chest,5
+50.0,female,chest,5
+50.0,female,chest,5
+50.0,female,back,5
+50.0,female,back,5
+50.0,female,back,5
+20.0,male,back,5
+20.0,male,back,5
+20.0,male,back,5
+20.0,male,back,5
+20.0,male,back,5
+20.0,male,back,5
+20.0,male,back,5
+20.0,male,back,5
+40.0,male,back,5
+40.0,male,back,5
+40.0,male,back,5
+40.0,male,unknown,5
+35.0,male,unknown,5
+35.0,male,unknown,5
+35.0,male,unknown,5
+35.0,male,unknown,5
+35.0,male,chest,5
+35.0,male,chest,5
+25.0,female,foot,5
+40.0,male,trunk,5
+40.0,male,trunk,5
+40.0,male,trunk,5
+40.0,male,trunk,5
+40.0,male,trunk,5
+40.0,male,trunk,5
+55.0,female,trunk,5
+55.0,female,trunk,5
+85.0,male,back,5
+85.0,male,back,5
+85.0,male,unknown,5
+85.0,male,unknown,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+40.0,female,lower extremity,5
+20.0,female,lower extremity,5
+20.0,female,lower extremity,5
+20.0,female,lower extremity,5
+30.0,male,back,5
+30.0,male,back,5
+30.0,male,back,5
+30.0,male,back,5
+30.0,male,back,5
+30.0,male,back,5
+30.0,male,back,5
+30.0,male,back,5
+70.0,female,back,5
+70.0,female,back,5
+70.0,female,back,5
+35.0,female,back,5
+35.0,female,back,5
+35.0,female,back,5
+75.0,male,back,5
+75.0,male,back,5
+45.0,male,abdomen,5
+45.0,male,abdomen,5
+30.0,female,back,5
+30.0,female,back,5
+65.0,male,abdomen,5
+65.0,male,abdomen,5
+65.0,male,abdomen,5
+70.0,male,upper extremity,5
+70.0,male,upper extremity,5
+70.0,male,upper extremity,5
+40.0,female,face,5
+40.0,female,face,5
+35.0,male,upper extremity,5
+35.0,male,upper extremity,5
+30.0,male,back,5
+30.0,male,back,5
+20.0,male,back,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,male,unknown,5
+40.0,male,unknown,5
+40.0,male,unknown,5
+40.0,male,unknown,5
+40.0,male,unknown,5
+40.0,male,unknown,5
+40.0,male,unknown,5
+40.0,male,unknown,5
+40.0,male,unknown,5
+40.0,male,unknown,5
+40.0,male,unknown,2
+60.0,male,unknown,5
+60.0,male,unknown,5
+60.0,male,unknown,5
+60.0,male,unknown,5
+60.0,male,unknown,5
+60.0,male,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+40.0,female,unknown,5
+30.0,female,upper extremity,5
+30.0,female,upper extremity,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+50.0,male,unknown,5
+40.0,male,unknown,2
+40.0,male,unknown,2
+50.0,female,lower extremity,5
+0.0,female,lower extremity,5
+0.0,female,lower extremity,5
+10.0,male,unknown,5
+10.0,male,unknown,5
+50.0,female,chest,5
+50.0,female,chest,5
+50.0,female,back,5
+50.0,female,back,5
+50.0,female,lower extremity,5
+55.0,female,chest,5
+55.0,female,chest,5
+55.0,female,chest,5
+55.0,female,chest,5
+55.0,female,back,5
+55.0,female,back,5
+65.0,male,neck,5
+65.0,male,neck,5
+30.0,female,back,5
+30.0,female,back,5
+30.0,female,scalp,5
+30.0,female,scalp,5
+50.0,female,back,5
+50.0,female,back,5
+70.0,male,unknown,5
+70.0,male,unknown,5
+55.0,male,upper extremity,5
+55.0,male,upper extremity,5
+15.0,female,back,5
+30.0,male,back,5
+70.0,male,lower extremity,5
+70.0,male,lower extremity,5
+30.0,male,face,5
+30.0,male,back,5
+20.0,male,chest,5
+55.0,female,chest,5
+55.0,female,chest,5
+15.0,female,back,5
+20.0,male,chest,5
+20.0,male,back,5
+20.0,male,back,5
+40.0,male,neck,5
+50.0,female,face,5
+80.0,female,neck,0
+50.0,female,face,0
+70.0,male,upper extremity,0
+70.0,male,upper extremity,0
+70.0,female,face,0
+80.0,male,face,0
+80.0,male,face,0
+65.0,male,lower extremity,0
+65.0,male,lower extremity,0
+80.0,male,scalp,0
+80.0,male,scalp,0
+70.0,male,ear,0
+85.0,male,back,0
+85.0,female,back,0
+60.0,male,lower extremity,0
+75.0,male,face,0
+80.0,male,scalp,0
+80.0,male,face,0
+75.0,male,chest,0
+60.0,female,upper extremity,0
+70.0,female,face,0
+65.0,female,lower extremity,0
+80.0,male,upper extremity,0
+70.0,female,hand,0
+60.0,male,face,0
+65.0,male,neck,0
+65.0,female,face,0
+65.0,female,face,0
+60.0,male,back,0
+70.0,female,face,0
+55.0,female,neck,0
+60.0,male,upper extremity,0
+65.0,female,face,0
+65.0,male,upper extremity,0
+75.0,male,upper extremity,0
+80.0,male,upper extremity,0
+50.0,male,upper extremity,0
+80.0,female,face,0
+85.0,female,upper extremity,0
+60.0,male,face,0
+60.0,male,face,0
+65.0,male,upper extremity,0
+75.0,male,lower extremity,0
+75.0,male,lower extremity,0
+85.0,male,face,0
+80.0,male,face,0
+55.0,male,face,0
+80.0,male,upper extremity,0
+65.0,male,lower extremity,0
+85.0,male,upper extremity,0
+70.0,female,face,0
+55.0,female,upper extremity,0
+60.0,male,lower extremity,0
+50.0,female,face,0
+45.0,male,face,0
+55.0,male,face,0
+75.0,male,hand,0
+75.0,male,hand,0
+40.0,female,face,0
+55.0,female,lower extremity,0
+75.0,male,lower extremity,0
+55.0,female,hand,0
+55.0,female,hand,0
+60.0,male,face,0
+70.0,female,chest,0
+60.0,female,face,0
+55.0,male,face,0
+70.0,male,face,0
+70.0,male,face,0
+70.0,male,lower extremity,0
+70.0,male,lower extremity,0
+70.0,male,lower extremity,0
+60.0,male,face,0
+85.0,male,upper extremity,0
+85.0,male,upper extremity,0
+80.0,male,scalp,0
+70.0,male,lower extremity,0
+85.0,male,chest,0
+40.0,male,neck,0
+70.0,female,back,0
+65.0,male,back,0
+80.0,female,face,0
+50.0,male,back,0
+85.0,male,lower extremity,0
+65.0,male,back,0
+75.0,male,lower extremity,0
+65.0,male,upper extremity,0
+50.0,male,upper extremity,0
+50.0,male,upper extremity,0
+50.0,male,upper extremity,0
+75.0,male,neck,0
+65.0,female,upper extremity,0
+70.0,female,upper extremity,0
+65.0,male,face,0
+70.0,female,upper extremity,0
+60.0,male,face,0
+60.0,male,back,0
+60.0,female,lower extremity,0
+45.0,male,face,0
+60.0,male,lower extremity,0
+85.0,female,back,0
+45.0,male,back,0
+45.0,male,back,0
+45.0,male,back,0
+80.0,female,upper extremity,0
+75.0,male,lower extremity,0
+55.0,male,lower extremity,0
+80.0,female,upper extremity,0
+80.0,female,upper extremity,0
+75.0,male,neck,0
+55.0,male,lower extremity,0
+80.0,female,lower extremity,0
+60.0,female,hand,0
+70.0,female,upper extremity,0
+70.0,female,back,0
+75.0,male,face,0
+65.0,female,abdomen,0
+75.0,male,face,0
+85.0,male,scalp,0
+70.0,male,back,0
+55.0,male,upper extremity,0
+85.0,male,lower extremity,0
+75.0,male,upper extremity,0
+85.0,male,upper extremity,0
+70.0,male,upper extremity,0
+65.0,female,face,0
+40.0,male,face,0
+75.0,male,chest,0
+75.0,male,chest,0
+60.0,male,lower extremity,0
+70.0,male,lower extremity,0
+70.0,male,lower extremity,0
+65.0,male,lower extremity,0
+65.0,male,lower extremity,0
+80.0,male,scalp,0
+80.0,male,lower extremity,0
+80.0,male,lower extremity,0
+75.0,male,face,0
+50.0,male,upper extremity,0
+50.0,male,upper extremity,0
+50.0,male,upper extremity,0
+70.0,male,lower extremity,0
+70.0,male,lower extremity,0
+70.0,male,upper extremity,0
+65.0,male,upper extremity,0
+85.0,male,upper extremity,0
+75.0,male,lower extremity,0
+75.0,male,lower extremity,0
+75.0,male,lower extremity,0
+75.0,male,lower extremity,0
+55.0,female,face,0
+55.0,female,face,0
+55.0,female,face,0
+65.0,male,face,0
+65.0,male,face,0
+85.0,male,upper extremity,0
+75.0,male,face,0
+45.0,male,face,0
+60.0,female,face,0
+40.0,female,chest,0
+60.0,female,lower extremity,0
+85.0,male,lower extremity,0
+80.0,male,chest,0
+80.0,male,chest,0
+60.0,female,face,0
+50.0,male,upper extremity,0
+70.0,male,lower extremity,0
+70.0,male,lower extremity,0
+60.0,male,back,0
+60.0,male,back,0
+60.0,male,back,0
+60.0,male,back,0
+65.0,male,upper extremity,0
+65.0,male,upper extremity,0
+75.0,female,lower extremity,0
+75.0,female,lower extremity,0
+75.0,female,lower extremity,0
+75.0,female,lower extremity,0
+75.0,female,upper extremity,0
+75.0,female,upper extremity,0
+70.0,male,chest,0
+75.0,female,lower extremity,0
+75.0,female,lower extremity,0
+65.0,female,face,0
+75.0,male,upper extremity,0
+80.0,male,face,0
+55.0,male,lower extremity,0
+55.0,male,lower extremity,0
+55.0,male,upper extremity,0
+60.0,male,face,0
+70.0,male,back,0
+60.0,male,upper extremity,0
+70.0,female,face,0
+65.0,male,ear,0
+65.0,male,ear,0
+60.0,male,lower extremity,0
+60.0,male,lower extremity,0
+75.0,male,neck,0
+85.0,male,chest,0
+75.0,male,neck,0
+60.0,male,scalp,0
+75.0,female,lower extremity,0
+75.0,male,abdomen,0
+70.0,male,face,0
+45.0,male,face,0
+45.0,male,face,0
+70.0,male,face,0
+60.0,female,lower extremity,0
+65.0,female,upper extremity,0
+60.0,female,lower extremity,0
+50.0,male,back,0
+75.0,male,back,0
+60.0,female,face,0
+75.0,female,lower extremity,0
+55.0,male,face,0
+60.0,female,face,0
+70.0,male,face,0
+85.0,male,upper extremity,0
+65.0,female,face,0
+85.0,male,back,0
+60.0,male,scalp,0
+85.0,male,upper extremity,0
+70.0,male,face,0
+70.0,female,face,0
+60.0,male,back,0
+50.0,male,hand,0
+80.0,female,face,0
+70.0,male,upper extremity,0
+50.0,male,face,0
+50.0,male,neck,0
+60.0,female,lower extremity,0
+55.0,male,face,0
+40.0,male,face,0
+60.0,male,face,0
+55.0,female,face,0
+75.0,male,face,0
+40.0,female,face,0
+30.0,male,face,0
+55.0,female,chest,0
+55.0,female,face,0
+70.0,female,face,0
+60.0,male,upper extremity,0
+50.0,female,face,0
+70.0,male,face,0
+45.0,male,trunk,0
+65.0,male,face,0
+65.0,female,face,0
+70.0,male,face,0
+60.0,female,face,0
+60.0,female,face,0
+65.0,female,face,0
+60.0,female,face,0
+65.0,female,face,0
+60.0,female,face,0
+80.0,male,face,0
+80.0,male,face,0
+55.0,female,face,0
+60.0,female,face,0
+60.0,male,face,0
+40.0,male,abdomen,0
+40.0,male,abdomen,0
+40.0,male,abdomen,0
+70.0,female,back,4

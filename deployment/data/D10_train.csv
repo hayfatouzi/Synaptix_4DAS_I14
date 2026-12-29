@@ -1,0 +1,760 @@
+Age,Gender,Family_Diabetes,highBP,PhysicallyActive,BMI,Smoking,Alcohol,Sleep,SoundSleep,RegularMedicine,JunkFood,Stress,BPLevel,Pregancies,Pdiabetes,UriationFreq,target
+50-59,Male,no,yes,one hr or more,39.0,no,no,8.0,6.0,no,occasionally,sometimes,high,0.0,0,not much,0
+40-49,Male,no,no,one hr or more,24.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+50-59,Male,no,no,one hr or more,23.0,no,no,8.0,6.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+40-49,Male,no,no,less than half an hr,27.0,no,no,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+40-49,Male,no,yes,none,21.0,no,yes,10.0,10.0,no,occasionally,sometimes,high,0.0,0,not much,1
+less than 40,Male,no,no,one hr or more,24.0,no,no,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,less than half an hr,20.0,no,no,7.0,7.0,yes,occasionally,sometimes,low,0.0,0,not much,0
+less than 40,Male,no,no,more than half an hr,20.0,no,no,8.0,8.0,o,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,none,20.0,no,no,7.0,7.0,no,occasionally,not at all,normal,0.0,0,not much,0
+40-49,Male,no,no,less than half an hr,26.0,yes,no,8.0,7.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,no,no,one hr or more,22.0,no,no,8.0,7.0,no,occasionally,very often,normal,2.0,0,not much,0
+less than 40,Male,no,no,one hr or more,15.0,no,no,7.0,7.0,no,occasionally,very often,normal,0.0,0,not much,0
+40-49,Female,yes,no,none,34.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,3.0,0,not much,0
+50-59,Male,yes,no,more than half an hr,22.0,no,no,7.0,6.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,no,no,more than half an hr,24.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,2.0,0,quite often,0
+40-49,Male,yes,no,one hr or more,24.0,no,no,11.0,11.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,yes,no,one hr or more,22.0,no,no,8.0,6.0,no,often,not at all,normal,0.0,0,not much,0
+less than 40,Male,yes,no,one hr or more,30.0,no,yes,9.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,yes,no,one hr or more,24.0,no,no,4.0,4.0,yes,often,always,normal,3.0,0,quite often,1
+less than 40,Female,yes,no,one hr or more,24.0,no,no,4.0,4.0,yes,often,always,normal,3.0,0,not much,1
+less than 40,Male,yes,no,more than half an hr,24.0,yes,no,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,no,no,more than half an hr,21.0,no,no,7.0,7.0,no,often,not at all,normal,0.0,0,not much,0
+less than 40,Female,no,no,one hr or more,20.0,no,no,6.0,6.0,no,very often,not at all,normal,0.0,0,not much,0
+50-59,Male,no,no,one hr or more,27.0,no,no,7.0,7.0,no,very often,not at all,normal,0.0,0,not much,0
+40-49,Male,yes,no,none,29.0,no,no,6.0,6.0,no,occasionally,not at all,normal,0.0,0,not much,0
+60 or older,Female,no,no,none,18.0,no,no,6.0,6.0,yes,occasionally,sometimes,normal,3.0,0,quite often,1
+less than 40,Female,no,no,one hr or more,32.0,no,no,8.0,8.0,yes,occasionally,sometimes,normal,3.0,0,not much,0
+40-49,Female,no,no,one hr or more,21.0,no,no,7.0,7.0,no,occasionally,sometimes,normal,3.0,0,quite often,0
+60 or older,Female,yes,no,more than half an hr,31.0,no,no,8.0,7.0,yes,occasionally,not at all,normal,3.0,0,not much,0
+60 or older,Female,yes,no,none,26.0,no,no,7.0,7.0,no,occasionally,sometimes,normal,3.0,0,not much,0
+40-49,Female,yes,no,more than half an hr,28.0,no,no,8.0,6.0,yes,occasionally,always,normal,2.0,0,not much,1
+50-59,Male,no,yes,one hr or more,24.0,no,no,8.0,8.0,yes,occasionally,sometimes,high,0.0,0,not much,1
+40-49,Male,no,yes,more than half an hr,27.0,no,no,8.0,8.0,yes,occasionally,not at all,high,0.0,0,not much,1
+40-49,Male,no,no,more than half an hr,21.0,no,no,6.0,6.0,yes,occasionally,sometimes,normal,0.0,0,not much,1
+60 or older,Male,no,no,none,27.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+60 or older,Male,no,no,none,24.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,yes,no,more than half an hr,36.0,no,no,6.0,4.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,yes,no,less than half an hr,21.0,no,no,6.0,6.0,no,occasionally,not at all,normal,0.0,0,not much,0
+40-49,Male,yes,no,less than half an hr,22.0,no,no,6.0,6.0,yes,occasionally,sometimes,normal,0.0,0,not much,0
+40-49,Male,yes,no,less than half an hr,21.0,no,no,6.0,6.0,no,occasionally,sometimes,low,0.0,0,not much,0
+50-59,Male,yes,no,one hr or more,38.0,no,yes,8.0,6.0,yes,occasionally,very often,normal,0.0,0,not much,1
+60 or older,Male,yes,no,none,35.0,no,no,5.0,5.0,no,occasionally,sometimes,high,0.0,0,quite often,1
+60 or older,Female,yes,yes,none,24.0,no,no,4.0,4.0,yes,occasionally,always,high,3.0,0,quite often,1
+60 or older,Male,no,no,none,18.0,no,no,5.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+40-49,Male,no,no,more than half an hr,23.0,no,no,7.0,4.0,no,often,sometimes,normal,2.0,0,not much,0
+60 or older,Male,no,yes,less than half an hr,19.0,no,yes,6.0,6.0,yes,often,sometimes,high,1.0,0,not much,0
+less than 40,Male,no,no,more than half an hr,30.0,yes,yes,5.0,5.0,yes,often,not at all,normal,1.0,0,not much,0
+60 or older,Female,no,yes,less than half an hr,27.0,no,no,6.0,6.0,yes,occasionally,always,high,0.0,0,quite often,1
+less than 40,Male,no,no,none,18.0,yes,yes,7.0,6.0,no,occasionally,very often,normal,0.0,0,not much,0
+less than 40,Male,no,no,less than half an hr,29.0,yes,yes,6.0,5.0,yes,often,very often,normal,0.0,0,not much,0
+50-59,Male,no,yes,less than half an hr,19.0,no,yes,6.0,6.0,yes,occasionally,very often,high,0.0,0,not much,0
+less than 40,Male,no,no,none,24.0,no,no,10.0,10.0,no,occasionally,not at all,normal,0.0,0,not much,0
+50-59,Male,no,no,one hr or more,27.0,no,no,6.0,4.0,no,occasionally,very often,normal,0.0,0,not much,0
+40-49,Male,yes,yes,less than half an hr,26.0,no,no,10.0,6.0,yes,occasionally,very often,high,0.0,0,quite often,1
+50-59,Female,yes,no,none,21.0,no,no,8.0,5.0,yes,occasionally,sometimes,normal,0.0,0,not much,1
+60 or older,Male,yes,no,one hr or more,26.0,no,no,6.0,5.0,yes,occasionally,not at all,normal,0.0,0,not much,1
+50-59,Male,yes,no,one hr or more,23.0,yes,yes,5.0,4.0,yes,occasionally,very often,normal,0.0,0,not much,1
+less than 40,Male,yes,yes,one hr or more,26.0,yes,yes,5.0,4.0,yes,often,not at all,high,0.0,0,not much,1
+60 or older,Female,yes,yes,less than half an hr,19.0,no,no,9.0,9.0,yes,occasionally,always,high,4.0,0,quite often,1
+50-59,Male,yes,no,none,24.0,no,yes,7.0,7.0,no,occasionally,always,normal,0.0,0,not much,0
+60 or older,Female,yes,yes,less than half an hr,33.0,no,no,6.0,5.0,yes,occasionally,sometimes,high,2.0,0,not much,1
+40-49,Female,no,no,none,23.0,no,no,7.0,7.0,no,often,very often,normal,1.0,0,not much,0
+50-59,Male,yes,no,less than half an hr,23.0,no,no,7.0,7.0,yes,occasionally,sometimes,normal,0.0,0,not much,1
+50-59,Female,no,yes,none,20.0,no,no,7.0,4.0,yes,occasionally,sometimes,high,1.0,0,not much,1
+50-59,Male,no,no,more than half an hr,28.0,no,yes,7.0,4.0,no,occasionally,sometimes,high,0.0,0,not much,0
+60 or older,Male,yes,yes,less than half an hr,26.0,no,yes,6.0,6.0,yes,occasionally,not at all,high,0.0,0,not much,0
+less than 40,Male,no,no,one hr or more,24.0,no,no,7.0,7.0,no,often,sometimes,normal,0.0,0,not much,0
+less than 40,Female,no,no,less than half an hr,17.0,no,no,4.0,4.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,less than half an hr,28.0,yes,yes,4.0,4.0,no,occasionally,very often,normal,0.0,0,not much,0
+less than 40,Male,no,no,less than half an hr,24.0,no,no,6.0,6.0,no,occasionally,not at all,normal,0.0,0,not much,0
+60 or older,Male,no,yes,less than half an hr,15.0,no,no,4.0,4.0,yes,occasionally,very often,high,0.0,0,quite often,0
+less than 40,Male,no,no,one hr or more,18.0,no,no,8.0,4.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,more than half an hr,21.0,no,no,5.0,5.0,no,very often,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,one hr or more,21.0,no,no,7.0,6.0,yes,often,very often,normal,0.0,0,not much,0
+less than 40,Male,yes,no,one hr or more,21.0,no,no,9.0,6.0,no,very often,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,one hr or more,25.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+50-59,Male,no,yes,less than half an hr,20.0,yes,yes,6.0,6.0,no,occasionally,very often,high,0.0,0,quite often,0
+less than 40,Male,no,no,more than half an hr,24.0,no,no,8.0,5.0,no,often,not at all,normal,0.0,0,not much,0
+50-59,Female,no,no,less than half an hr,27.0,no,no,8.0,6.0,no,occasionally,sometimes,low,1.0,0,not much,0
+less than 40,Female,no,no,one hr or more,26.0,no,no,8.0,6.0,no,occasionally,sometimes,low,0.0,0,not much,0
+less than 40,Male,no,yes,less than half an hr,24.0,no,no,8.0,8.0,no,occasionally,very often,normal,0.0,0,not much,0
+less than 40,Female,no,no,less than half an hr,21.0,no,no,8.0,8.0,no,occasionally,not at all,normal,3.0,yes,not much,1
+40-49,Female,no,no,less than half an hr,22.0,no,no,8.0,8.0,no,occasionally,not at all,normal,3.0,yes,not much,0
+60 or older,Male,no,no,more than half an hr,23.0,no,yes,7.0,6.0,yes,occasionally,very often,high,0.0,0,quite often,1
+60 or older,Male,no,no,less than half an hr,28.0,no,no,8.0,8.0,yes,occasionally,not at all,normal,0.0,0,quite often,1
+60 or older,Male,yes,yes,less than half an hr,32.0,no,no,8.0,8.0,no,often,very often,high,0.0,0,not much,1
+40-49,Female,yes,no,less than half an hr,33.0,no,no,6.0,6.0,no,very often,very often,normal,2.0,yes,not much,1
+less than 40,Female,yes,no,one hr or more,24.0,no,no,8.0,8.0,no,often,sometimes,normal,0.0,0,not much,0
+50-59,Female,yes,no,less than half an hr,28.0,no,no,7.0,4.0,yes,occasionally,very often,high,0.0,0,quite often,1
+50-59,Male,no,no,less than half an hr,30.0,no,no,7.0,2.0,no,often,always,normal,0.0,0,not much,0
+50-59,Male,yes,yes,one hr or more,30.0,yes,yes,7.0,7.0,yes,often,always,high,0.0,0,quite often,1
+less than 40,Female,no,no,more than half an hr,27.0,no,no,9.0,6.0,no,always,very often,high,0.0,0,not much,0
+less than 40,Male,no,no,one hr or more,22.0,yes,no,9.0,2.0,no,always,always,high,0.0,yes,quite often,0
+less than 40,Female,no,no,more than half an hr,26.200973019018832,no,no,5.0,4.0,no,often,very often,normal,0.0,0,not much,0
+less than 40,Female,yes,no,more than half an hr,18.0,no,no,7.0,3.0,yes,often,very often,normal,0.0,0,not much,0
+less than 40,Male,yes,no,more than half an hr,22.0,no,no,7.0,5.0,no,often,very often,normal,0.0,0,not much,0
+60 or older,Male,yes,yes,more than half an hr,21.0,no,yes,8.0,4.0,yes,occasionally,sometimes,normal,0.0,0,quite often,0
+60 or older,Female,no,yes,one hr or more,26.0,no,no,8.0,6.0,yes,occasionally,sometimes,normal,0.0,yes,not much,1
+50-59,Female,no,yes,less than half an hr,31.0,no,no,7.0,4.0,yes,occasionally,very often,high,0.0,0,quite often,0
+less than 40,Female,no,yes,one hr or more,30.0,no,no,7.0,3.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,yes,no,more than half an hr,23.0,no,yes,6.0,6.0,no,often,very often,normal,0.0,0,not much,0
+less than 40,Female,yes,no,one hr or more,29.0,no,no,6.0,6.0,no,often,sometimes,normal,2.0,0,quite often,0
+40-49,Female,yes,no,more than half an hr,17.0,no,no,7.0,7.0,no,very often,sometimes,normal,3.0,0,not much,0
+50-59,Female,yes,no,less than half an hr,24.0,no,no,8.0,5.0,yes,occasionally,sometimes,normal,2.0,0,not much,0
+60 or older,Male,yes,no,more than half an hr,26.0,no,yes,8.0,3.0,yes,occasionally,sometimes,normal,0.0,0,quite often,1
+less than 40,Female,yes,no,one hr or more,27.0,no,yes,8.0,6.0,no,very often,very often,normal,0.0,0,not much,0
+40-49,Male,yes,yes,more than half an hr,21.0,no,no,6.0,4.0,yes,occasionally,sometimes,normal,0.0,0,not much,1
+less than 40,Male,yes,no,one hr or more,20.0,no,no,7.0,6.0,no,occasionally,not at all,normal,0.0,0,not much,0
+less than 40,Male,no,no,more than half an hr,22.0,no,no,6.0,6.0,no,occasionally,sometimes,Low,0.0,0,not much,0
+less than 40,Male,yes,no,more than half an hr,21.0,yes,no,8.0,8.0,no,occasionally,very often,normal,0.6213803466943916,0,not much,0
+less than 40,Female,yes,no,one hr or more,26.0,no,no,7.0,5.0,no,often,sometimes,Low,0.3487040726733558,no,not much,0
+less than 40,Female,yes,no,none,21.0,no,yes,9.0,8.0,no,occasionally,sometimes,normal,0.5298094621235415,0,not much,0
+less than 40,Female,yes,no,none,21.0,no,yes,8.0,8.0,no,occasionally,sometimes,normal,0.6213803466943916,0,not much,0
+less than 40,Female,yes,no,more than half an hr,24.0,no,no,8.0,8.0,yes,often,sometimes,normal,0.624607671997514,0,quite often,0
+less than 40,Male,no,no,more than half an hr,24.0,yes,yes,7.0,6.0,no,often,sometimes,normal,0.4697612005036375,0,not much,0
+less than 40,Male,no,no,less than half an hr,26.0,no,yes,6.0,4.0,no,occasionally,very often,normal,0.3170662792118427,0,not much,0
+50-59,Male,yes,no,less than half an hr,32.0,no,no,8.0,4.0,yes,occasionally,sometimes,normal,0.14037916067638745,0,not much,0
+40-49,Male,yes,no,more than half an hr,34.0,no,no,7.0,5.0,no,often,sometimes,normal,0.3573102734816823,0,quite often,0
+50-59,Female,no,yes,more than half an hr,42.0,no,no,7.0,3.0,yes,occasionally,always,high,0.11949911822528234,0,not much,0
+less than 40,Male,yes,no,less than half an hr,33.0,no,no,8.0,4.0,no,occasionally,sometimes,normal,0.14145493577742818,0,not much,0
+less than 40,Male,no,no,one hr or more,23.0,no,no,7.0,5.0,no,occasionally,sometimes,normal,0.3454767473702334,0,not much,0
+40-49,Female,no,no,one hr or more,25.0,no,no,5.0,4.0,no,occasionally,sometimes,normal,0.407561388681652,0,not much,0
+less than 40,Female,no,no,more than half an hr,28.0,no,no,6.0,5.0,no,occasionally,sometimes,normal,0.44242650744628764,0,not much,0
+40-49,Female,no,no,less than half an hr,33.0,no,no,7.0,5.0,no,occasionally,sometimes,normal,0.3562344983806415,0,not much,0
+50-59,Female,no,no,less than half an hr,33.0,no,no,7.0,5.0,yes,occasionally,sometimes,normal,0.3562344983806415,0,quite often,0
+50-59,Female,no,no,more than half an hr,28.0,no,no,7.0,3.0,no,occasionally,sometimes,normal,0.10443826681071097,0,quite often,0
+less than 40,Female,no,no,less than half an hr,28.0,no,no,6.0,3.0,no,occasionally,not at all,normal,0.19600915138156114,0,quite often,0
+40-49,Female,yes,yes,more than half an hr,36.0,no,no,7.0,6.0,yes,occasionally,sometimes,normal,0.4826705017161273,0,quite often,0
+less than 40,Female,no,no,less than half an hr,28.0,no,no,6.0,5.0,no,occasionally,sometimes,normal,0.44242650744628764,0,not much,0
+less than 40,Male,no,no,more than half an hr,33.0,no,no,8.0,4.0,no,occasionally,sometimes,normal,0.14145493577742818,0,not much,0
+50-59,Female,no,yes,more than half an hr,33.0,no,no,6.0,4.0,yes,occasionally,sometimes,high,0.3245967049191284,0,quite often,0
+40-49,Male,no,no,less than half an hr,38.0,no,no,5.0,4.0,yes,occasionally,sometimes,normal,0.42154646499518256,0,quite often,0
+40-49,Female,yes,no,less than half an hr,36.0,no,no,7.0,5.0,no,occasionally,sometimes,normal,0.359461823683764,0,quite often,0
+less than 40,Female,yes,no,less than half an hr,33.0,no,no,6.0,4.0,no,occasionally,very often,normal,0.3245967049191284,0,quite often,0
+less than 40,Female,no,no,more than half an hr,33.0,no,no,7.0,4.0,no,often,not at all,normal,0.23302582034827823,0,quite often,0
+40-49,Female,no,no,less than half an hr,38.0,no,no,6.0,4.0,no,occasionally,sometimes,normal,0.3299755804243325,0,quite often,0
+40-49,Female,yes,no,more than half an hr,36.0,no,no,7.0,3.0,yes,occasionally,sometimes,normal,0.1130444676190375,0,quite often,0
+60 or older,Female,yes,no,less than half an hr,38.0,no,no,5.0,2.0,yes,occasionally,very often,high,0.17512910893045602,0,quite often,1
+less than 40,Female,no,no,less than half an hr,33.0,no,no,8.0,3.0,no,occasionally,sometimes,normal,0.018246257745064942,0,quite often,0
+less than 40,Female,yes,yes,more than half an hr,38.0,no,no,8.0,4.0,yes,occasionally,sometimes,normal,0.1468338112826323,0,quite often,0
+less than 40,Male,no,no,more than half an hr,33.0,no,no,8.0,3.0,no,often,sometimes,normal,0.018246257745064942,0,quite often,0
+40-49,Female,yes,no,none,22.0,no,no,10.0,10.0,yes,occasionally,always,normal,2.0,0,not much,0
+40-49,Male,yes,no,none,24.0,no,no,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,1
+60 or older,Female,yes,yes,more than half an hr,23.0,no,no,9.0,9.0,yes,occasionally,always,high,3.0,0,quite often,1
+60 or older,Female,yes,yes,less than half an hr,27.0,no,no,7.0,7.0,yes,occasionally,sometimes,high,3.0,0,quite often,1
+less than 40,Female,yes,no,none,18.0,no,no,8.0,8.0,yes,often,sometimes,normal,0.0,0,not much,0
+less than 40,Female,yes,no,none,20.0,no,no,9.0,9.0,no,often,sometimes,normal,0.0,0,not much,0
+less than 40,Male,yes,no,one hr or more,28.0,yes,yes,7.0,7.0,no,often,not at all,normal,0.0,0,not much,1
+less than 40,Female,no,no,less than half an hr,19.0,no,no,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,more than half an hr,25.0,yes,yes,7.0,5.0,no,often,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,less than half an hr,24.0,yes,yes,10.0,7.0,no,always,always,normal,0.0,0,not much,0
+less than 40,Male,yes,yes,more than half an hr,27.0,no,no,7.0,5.0,no,occasionally,sometimes,High,0.0,0,not much,0
+less than 40,Male,no,no,none,25.0,yes,yes,10.0,10.0,no,often,very often,normal,0.0,0,quite often,0
+less than 40,Male,no,no,less than half an hr,28.0,no,no,8.0,8.0,yes,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,yes,no,one hr or more,25.0,no,no,5.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,yes,no,more than half an hr,24.0,no,no,6.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,yes,less than half an hr,28.0,yes,yes,8.0,4.0,no,always,always,normal,0.0,0,not much,0
+less than 40,Male,no,no,less than half an hr,20.0,no,no,7.0,4.0,no,often,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,more than half an hr,18.0,no,no,6.0,1.0,no,always,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,one hr or more,25.0,no,no,6.0,6.0,no,always,always,normal,0.0,0,not much,0
+less than 40,Male,yes,yes,less than half an hr,28.0,no,no,6.0,2.0,no,occasionally,not at all,high,0.0,0,quite often,0
+less than 40,Male,yes,no,less than half an hr,27.0,yes,yes,6.0,6.0,no,always,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,less than half an hr,20.0,no,no,8.0,6.0,no,always,not at all,normal,0.0,0,not much,0
+less than 40,Male,yes,no,less than half an hr,20.0,no,no,7.0,4.0,no,often,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,yes,one hr or more,17.0,no,no,8.0,0.0,no,occasionally,not at all,normal,0.0,0,not much,0
+less than 40,Male,no,yes,less than half an hr,26.0,no,no,6.0,4.0,no,very often,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,more than half an hr,21.0,no,no,7.0,4.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,yes,no,less than half an hr,29.0,no,no,8.0,7.0,no,often,sometimes,Low,0.0,0,not much,0
+less than 40,Male,yes,yes,more than half an hr,29.0,no,yes,6.0,4.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,yes,no,more than half an hr,24.0,yes,yes,8.0,8.0,no,occasionally,sometimes,High,0.0,0,not much,0
+less than 40,Male,yes,no,less than half an hr,23.0,no,no,5.0,5.0,no,occasionally,not at all,normal,0.0,0,not much,0
+less than 40,Female,yes,no,more than half an hr,29.0,no,no,6.0,3.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,less than half an hr,23.0,yes,yes,8.0,6.0,no,very often,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,one hr or more,17.0,no,no,6.0,6.0,no,often,sometimes,normal,0.0,0,not much,0
+50-59,Female,yes,no,one hr or more,23.0,no,no,6.0,5.0,no,occasionally,sometimes,high,2.0,0,not much,0
+40-49,Male,yes,no,less than half an hr,24.0,no,no,7.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+50-59,Female,yes,no,less than half an hr,35.0,no,no,8.0,5.0,yes,often,very often,normal,2.0,0,quite often,1
+40-49,Female,yes,yes,more than half an hr,33.0,no,no,7.0,2.0,yes,occasionally,sometimes,High,0.0,0,quite often,1
+50-59,Male,yes,yes,more than half an hr,36.0,yes,no,6.0,4.0,yes,often,very often,high,0.0,0,not much,1
+60 or older,Male,no,no,less than half an hr,30.0,no,yes,6.0,2.0,yes,often,always,High,0.0,0,not much,1
+less than 40,Male,yes,no,one hr or more,28.0,yes,yes,5.0,3.0,yes,always,always,normal,0.0,0,quite often,1
+40-49,Male,yes,yes,less than half an hr,35.0,yes,yes,5.0,2.0,yes,very often,sometimes,high,0.0,0,not much,1
+40-49,Male,no,no,one hr or more,24.0,no,yes,6.0,5.0,no,occasionally,not at all,normal,0.0,0,not much,0
+50-59,Female,no,yes,one hr or more,22.0,no,no,8.0,5.0,yes,occasionally,always,normal,3.0,0,not much,1
+less than 40,Male,no,no,less than half an hr,30.0,no,yes,8.0,8.0,yes,occasionally,sometimes,normal,0.0,0,not much,1
+40-49,Male,yes,yes,one hr or more,22.0,no,no,7.0,6.0,yes,occasionally,sometimes,High,0.0,0,not much,1
+less than 40,Male,yes,no,more than half an hr,22.0,no,no,8.0,6.0,no,often,sometimes,normal,0.0,0,not much,1
+60 or older,Male,yes,yes,more than half an hr,27.0,no,no,6.0,5.0,yes,occasionally,sometimes,high,0.0,0,quite often,1
+60 or older,Female,yes,yes,one hr or more,29.0,no,no,7.0,4.0,yes,occasionally,sometimes,high,2.0,0,quite often,1
+50-59,Male,no,yes,one hr or more,39.0,no,no,8.0,6.0,no,occasionally,sometimes,high,0.0,0,not much,0
+50-59,Male,yes,yes,less than half an hr,28.0,no,no,8.0,6.0,yes,very often,sometimes,normal,0.0,0,not much,1
+40-49,Male,no,no,one hr or more,24.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+50-59,Male,no,no,one hr or more,23.0,no,no,8.0,6.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+40-49,Male,yes,no,less than half an hr,27.0,no,no,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,1
+40-49,Male,yes,yes,none,21.0,no,yes,10.0,10.0,no,occasionally,sometimes,high,0.0,0,not much,1
+less than 40,Male,no,no,one hr or more,24.0,no,no,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,less than half an hr,20.0,no,no,7.0,7.0,yes,occasionally,sometimes,low,0.0,0,not much,0
+less than 40,Male,no,no,more than half an hr,20.0,no,no,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,none,20.0,no,no,7.0,7.0,no,occasionally,not at all,normal,0.0,0,not much,0
+40-49,Male,no,no,less than half an hr,26.0,yes,no,8.0,7.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,no,no,one hr or more,22.0,no,no,8.0,7.0,no,occasionally,very often,normal,2.0,0,not much,0
+less than 40,Male,no,no,one hr or more,15.0,no,no,7.0,7.0,no,occasionally,very often,normal,0.0,0,not much,0
+40-49,Female,yes,no,none,34.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,3.0,0,not much,0
+50-59,Male,yes,no,more than half an hr,22.0,no,no,7.0,6.0,no,occasionally,sometimes,normal,0.0,0,not much,1
+less than 40,Female,no,no,more than half an hr,24.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,2.0,0,quite often,0
+40-49,Male,yes,no,one hr or more,24.0,no,no,11.0,11.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,yes,no,one hr or more,22.0,no,no,8.0,6.0,no,often,not at all,normal,0.0,0,not much,0
+less than 40,Male,yes,no,one hr or more,30.0,no,yes,9.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,yes,no,one hr or more,24.0,no,no,4.0,4.0,yes,often,always,normal,3.0,0,quite often,1
+less than 40,Female,yes,no,one hr or more,24.0,no,no,4.0,4.0,yes,often,always,normal,3.0,0,not much,1
+less than 40,Male,yes,no,more than half an hr,24.0,yes,no,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,no,no,more than half an hr,21.0,no,no,7.0,7.0,no,often,not at all,normal,0.0,0,not much,0
+less than 40,Female,no,no,one hr or more,20.0,no,no,6.0,6.0,no,very often,not at all,normal,0.0,0,not much,0
+50-59,Male,no,no,one hr or more,27.0,no,no,7.0,7.0,no,very often,not at all,normal,0.0,0,not much,1
+40-49,Male,yes,no,none,29.0,no,no,6.0,6.0,no,occasionally,not at all,normal,0.0,0,not much,0
+60 or older,Female,no,no,none,18.0,no,no,6.0,6.0,yes,occasionally,sometimes,normal,3.0,0,quite often,1
+less than 40,Female,no,no,one hr or more,32.0,no,no,8.0,8.0,yes,occasionally,sometimes,normal,3.0,0,not much,0
+40-49,Female,no,no,one hr or more,21.0,no,no,7.0,7.0,no,occasionally,sometimes,normal,3.0,0,quite often,0
+60 or older,Female,yes,no,more than half an hr,31.0,no,no,8.0,7.0,yes,occasionally,not at all,normal,3.0,0,not much,1
+60 or older,Female,yes,no,none,26.0,no,no,7.0,7.0,no,occasionally,sometimes,normal,3.0,0,not much,1
+40-49,Female,yes,no,more than half an hr,28.0,no,no,8.0,6.0,yes,occasionally,always,normal,2.0,0,not much,1
+50-59,Male,no,yes,one hr or more,24.0,no,no,8.0,8.0,yes,occasionally,sometimes,high,0.0,0,not much,1
+40-49,Male,no,yes,more than half an hr,27.0,no,no,8.0,8.0,yes,occasionally,not at all,high,0.0,0,not much,1
+40-49,Male,no,no,more than half an hr,21.0,no,no,6.0,6.0,yes,occasionally,sometimes,normal,0.0,0,not much,1
+60 or older,Male,no,no,none,27.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+60 or older,Male,no,no,none,24.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,0.0,0,not much,1
+less than 40,Male,yes,no,more than half an hr,36.0,no,no,6.0,4.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,yes,no,less than half an hr,21.0,no,no,6.0,6.0,no,occasionally,not at all,normal,0.0,0,not much,0
+40-49,Male,yes,no,less than half an hr,22.0,no,no,6.0,6.0,yes,occasionally,sometimes,normal,0.0,0,not much,0
+40-49,Male,yes,no,less than half an hr,21.0,no,no,6.0,6.0,no,occasionally,sometimes,low,0.0,0,not much,0
+50-59,Male,yes,no,one hr or more,38.0,no,yes,8.0,6.0,yes,occasionally,very often,normal,0.0,0,not much,1
+60 or older,Male,yes,no,none,35.0,no,no,5.0,5.0,no,occasionally,sometimes,high,0.0,0,quite often,1
+60 or older,Female,yes,yes,none,24.0,no,no,4.0,4.0,yes,occasionally,always,high,3.0,0,quite often,1
+60 or older,Male,no,no,none,18.0,no,no,5.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+40-49,Male,no,no,more than half an hr,23.0,no,no,7.0,4.0,no,often,sometimes,normal,2.0,0,not much,0
+60 or older,Male,no,yes,less than half an hr,19.0,no,yes,6.0,6.0,yes,often,sometimes,high,1.0,0,not much,1
+less than 40,Male,no,no,more than half an hr,30.0,yes,yes,5.0,5.0,yes,often,not at all,normal,1.0,0,not much,0
+60 or older,Female,no,yes,less than half an hr,27.0,no,no,6.0,6.0,yes,occasionally,always,high,0.0,0,quite often,1
+less than 40,Male,no,no,none,18.0,yes,yes,7.0,6.0,no,occasionally,very often,normal,0.0,0,not much,0
+less than 40,Male,no,no,less than half an hr,29.0,yes,yes,6.0,5.0,yes,often,very often,normal,0.0,0,not much,0
+50-59,Male,no,yes,less than half an hr,19.0,no,yes,6.0,6.0,yes,occasionally,very often,high,0.0,0,not much,1
+less than 40,Male,no,no,none,24.0,no,no,10.0,10.0,no,occasionally,not at all,normal,0.0,0,not much,0
+50-59,Male,no,no,one hr or more,27.0,no,no,6.0,4.0,no,occasionally,very often,normal,0.0,0,not much,0
+40-49,Male,yes,yes,less than half an hr,26.0,no,no,10.0,6.0,yes,occasionally,very often,high,0.0,0,quite often,1
+50-59,Female,yes,no,none,21.0,no,no,8.0,5.0,yes,occasionally,sometimes,normal,0.0,0,not much,1
+60 or older,Male,yes,no,one hr or more,26.0,no,no,6.0,5.0,yes,occasionally,not at all,normal,0.0,0,not much,1
+50-59,Male,yes,no,one hr or more,23.0,yes,yes,5.0,4.0,yes,occasionally,very often,normal,0.0,0,not much,1
+less than 40,Male,yes,yes,one hr or more,26.0,yes,yes,5.0,4.0,yes,often,not at all,high,0.0,0,not much,1
+60 or older,Female,yes,yes,less than half an hr,19.0,no,no,9.0,9.0,yes,occasionally,always,high,4.0,0,quite often,1
+50-59,Male,yes,no,none,24.0,no,yes,7.0,7.0,no,occasionally,always,normal,0.0,0,not much,0
+60 or older,Female,yes,yes,less than half an hr,33.0,no,no,6.0,5.0,yes,occasionally,sometimes,high,2.0,0,not much,1
+40-49,Female,no,no,none,23.0,no,no,7.0,7.0,no,often,very often,normal,1.0,0,not much,0
+50-59,Male,yes,no,less than half an hr,23.0,no,no,7.0,7.0,yes,occasionally,sometimes,normal,0.0,0,not much,1
+50-59,Female,no,yes,none,20.0,no,no,7.0,4.0,yes,occasionally,sometimes,high,1.0,0,not much,1
+50-59,Male,no,no,more than half an hr,28.0,no,yes,7.0,4.0,no,occasionally,sometimes,high,0.0,0,not much,1
+60 or older,Male,yes,yes,less than half an hr,26.0,no,yes,6.0,6.0,yes,occasionally,not at all,high,0.0,0,not much,1
+less than 40,Male,no,no,one hr or more,24.0,no,no,7.0,7.0,no,often,sometimes,normal,0.0,0,not much,0
+less than 40,Female,no,no,less than half an hr,17.0,no,no,4.0,4.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,less than half an hr,28.0,yes,yes,4.0,4.0,no,occasionally,very often,normal,0.0,0,not much,0
+less than 40,Male,no,no,less than half an hr,24.0,no,no,6.0,6.0,no,occasionally,not at all,normal,0.0,0,not much,0
+60 or older,Male,no,yes,less than half an hr,15.0,no,no,4.0,4.0,yes,occasionally,very often,high,0.0,0,quite often,0
+less than 40,Male,no,no,one hr or more,18.0,no,no,8.0,4.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,yes,no,more than half an hr,21.0,no,no,5.0,5.0,no,very often,sometimes,normal,0.0,0,not much,0
+less than 40,Male,yes,no,one hr or more,21.0,no,no,7.0,6.0,yes,often,very often,normal,0.0,0,not much,0
+less than 40,Male,yes,no,one hr or more,21.0,no,no,9.0,6.0,no,very often,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,one hr or more,25.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+50-59,Male,no,yes,less than half an hr,20.0,yes,yes,6.0,6.0,no,occasionally,very often,high,0.0,0,quite often,1
+less than 40,Male,no,no,more than half an hr,24.0,no,no,8.0,5.0,no,often,not at all,normal,0.0,0,not much,0
+50-59,Female,no,no,less than half an hr,27.0,no,no,8.0,6.0,no,occasionally,sometimes,low,1.0,0,not much,0
+less than 40,Female,no,no,one hr or more,26.0,no,no,8.0,6.0,no,occasionally,sometimes,low,0.0,0,not much,0
+less than 40,Male,no,yes,less than half an hr,24.0,no,no,8.0,8.0,no,occasionally,very often,normal,0.0,0,not much,0
+less than 40,Female,no,no,less than half an hr,21.0,no,no,8.0,8.0,no,occasionally,not at all,normal,3.0,yes,not much,1
+40-49,Female,no,no,less than half an hr,22.0,no,no,8.0,8.0,no,occasionally,not at all,normal,3.0,0,not much,0
+60 or older,Male,no,no,more than half an hr,23.0,no,yes,7.0,6.0,yes,occasionally,very often,high,0.0,0,quite often,1
+60 or older,Male,no,no,less than half an hr,28.0,no,no,8.0,8.0,yes,occasionally,not at all,normal,0.0,0,quite often,1
+60 or older,Male,yes,yes,less than half an hr,32.0,no,no,8.0,8.0,no,often,very often,high,0.0,0,not much,1
+40-49,Female,yes,no,less than half an hr,33.0,no,no,6.0,6.0,no,very often,very often,normal,2.0,yes,not much,1
+less than 40,Female,yes,no,one hr or more,24.0,no,no,8.0,8.0,no,often,sometimes,normal,0.0,0,not much,0
+50-59,Female,yes,no,less than half an hr,28.0,no,no,7.0,4.0,yes,occasionally,very often,high,0.0,0,quite often,1
+50-59,Male,no,no,less than half an hr,30.0,no,no,7.0,2.0,no,often,always,normal,0.0,0,not much,0
+50-59,Male,yes,yes,one hr or more,30.0,yes,yes,7.0,7.0,yes,often,always,high,0.0,0,quite often,1
+less than 40,Female,yes,no,more than half an hr,27.0,no,no,7.0,6.0,no,occasionally,not at all,normal,0.0,0,not much,0
+less than 40,Female,no,no,more than half an hr,27.0,no,no,9.0,6.0,no,always,very often,high,0.0,0,not much,0
+less than 40,Male,no,no,one hr or more,22.0,yes,no,9.0,2.0,no,always,always,high,0.0,0,quite often,0
+less than 40,Female,no,no,more than half an hr,23.0,no,no,5.0,4.0,no,often,very often,normal,0.0,0,not much,0
+less than 40,Female,yes,no,more than half an hr,18.0,no,no,7.0,3.0,yes,often,very often,normal,0.0,0,not much,0
+less than 40,Male,yes,no,more than half an hr,22.0,no,no,7.0,5.0,no,often,very often,normal,0.0,0,not much,0
+60 or older,Male,yes,yes,more than half an hr,21.0,no,yes,8.0,4.0,yes,occasionally,sometimes,normal,0.0,0,quite often,0
+60 or older,Female,no,yes,one hr or more,26.0,no,no,8.0,6.0,yes,occasionally,sometimes,normal,0.0,0,not much,1
+less than 40,Male,no,yes,more than half an hr,26.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+50-59,Female,no,yes,less than half an hr,31.0,no,no,7.0,4.0,yes,occasionally,very often,high,0.0,0,quite often,0
+less than 40,Female,no,yes,one hr or more,30.0,no,no,7.0,3.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,yes,no,more than half an hr,23.0,no,yes,6.0,6.0,no,often,very often,normal,0.0,0,not much,0
+less than 40,Female,yes,no,one hr or more,29.0,no,no,6.0,6.0,no,often,sometimes,normal,2.0,0,quite often,0
+40-49,Female,yes,no,more than half an hr,17.0,no,no,7.0,7.0,no,very often,sometimes,normal,3.0,0,not much,0
+50-59,Female,yes,no,less than half an hr,24.0,no,no,8.0,5.0,yes,occasionally,sometimes,normal,2.0,0,not much,0
+60 or older,Male,yes,no,more than half an hr,26.0,no,yes,8.0,3.0,yes,occasionally,sometimes,normal,0.0,0,quite often,1
+less than 40,Female,yes,no,one hr or more,27.0,no,yes,8.0,6.0,no,very often,very often,normal,0.0,0,not much,0
+40-49,Male,yes,yes,more than half an hr,21.0,no,no,6.0,4.0,yes,occasionally,sometimes,normal,0.0,0,not much,1
+less than 40,Male,yes,no,one hr or more,20.0,no,no,7.0,6.0,no,occasionally,not at all,normal,0.0,0,not much,0
+less than 40,Male,no,no,more than half an hr,22.0,no,no,6.0,6.0,no,occasionally,sometimes,low,0.0,0,not much,0
+less than 40,Male,yes,no,more than half an hr,21.0,yes,no,8.0,8.0,no,occasionally,very often,normal,0.0,0,not much,0
+less than 40,Female,yes,no,one hr or more,26.0,no,no,7.0,5.0,no,often,sometimes,low,0.0,0,not much,0
+less than 40,Female,yes,no,none,21.0,no,yes,9.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,yes,no,none,21.0,no,yes,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,yes,no,more than half an hr,24.0,no,no,8.0,8.0,yes,often,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,more than half an hr,24.0,yes,yes,7.0,6.0,no,often,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,less than half an hr,26.0,no,yes,6.0,4.0,no,occasionally,very often,normal,0.0,0,not much,0
+50-59,Male,yes,no,less than half an hr,32.0,no,no,8.0,4.0,yes,occasionally,sometimes,normal,0.0,0,not much,1
+40-49,Male,yes,no,more than half an hr,34.0,no,no,7.0,5.0,no,often,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,more than half an hr,30.0,no,no,7.0,4.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+50-59,Female,no,yes,more than half an hr,42.0,no,no,7.0,3.0,yes,occasionally,always,high,0.0,0,not much,0
+less than 40,Male,no,no,one hr or more,23.0,no,no,7.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+50-59,Male,yes,yes,more than half an hr,27.0,no,yes,7.0,5.0,no,occasionally,sometimes,high,0.0,0,not much,0
+40-49,Female,no,no,one hr or more,25.0,no,no,5.0,4.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,no,no,more than half an hr,28.0,no,no,6.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+40-49,Female,no,no,less than half an hr,28.0,no,no,6.0,4.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+40-49,Female,no,no,less than half an hr,33.0,no,no,7.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,no,no,less than half an hr,28.0,no,no,6.0,3.0,no,occasionally,not at all,normal,0.0,0,quite often,0
+40-49,Female,yes,yes,more than half an hr,36.0,no,no,7.0,6.0,yes,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Female,no,no,more than half an hr,33.0,no,no,8.0,4.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Female,no,no,less than half an hr,28.0,no,no,6.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+40-49,Male,yes,no,more than half an hr,28.0,no,no,7.0,5.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+50-59,Female,no,yes,more than half an hr,33.0,no,no,6.0,4.0,yes,occasionally,sometimes,high,0.0,0,quite often,1
+40-49,Male,no,no,less than half an hr,38.0,no,no,5.0,4.0,yes,occasionally,sometimes,normal,0.0,0,quite often,0
+40-49,Female,yes,no,less than half an hr,36.0,no,no,7.0,5.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Female,yes,no,less than half an hr,33.0,no,no,6.0,4.0,no,occasionally,very often,normal,0.0,0,quite often,0
+40-49,Female,yes,no,more than half an hr,36.0,no,no,7.0,3.0,yes,occasionally,sometimes,normal,0.0,0,quite often,0
+50-59,Male,no,no,less than half an hr,38.0,no,no,6.0,3.0,yes,occasionally,sometimes,normal,0.0,0,quite often,0
+60 or older,Male,no,yes,less than half an hr,33.0,no,no,6.0,2.0,yes,occasionally,very often,high,0.0,0,quite often,1
+less than 40,Female,no,no,less than half an hr,33.0,no,no,8.0,3.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Female,yes,yes,more than half an hr,38.0,no,no,8.0,4.0,yes,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,yes,no,less than half an hr,32.0,no,no,6.0,4.0,no,often,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,more than half an hr,33.0,no,no,8.0,3.0,no,often,sometimes,normal,0.0,0,quite often,0
+40-49,Female,yes,no,none,22.0,no,no,10.0,10.0,yes,occasionally,always,normal,2.0,0,not much,0
+40-49,Male,yes,no,none,24.0,no,no,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,1
+60 or older,Female,yes,yes,more than half an hr,23.0,no,no,9.0,9.0,yes,occasionally,always,high,3.0,0,quite often,1
+60 or older,Female,yes,yes,less than half an hr,27.0,no,no,7.0,7.0,yes,occasionally,sometimes,high,3.0,0,quite often,1
+less than 40,Female,yes,no,none,18.0,no,no,8.0,8.0,yes,often,sometimes,normal,0.0,0,not much,0
+less than 40,Female,yes,no,none,20.0,no,no,9.0,9.0,no,often,sometimes,normal,0.0,0,not much,0
+less than 40,Male,yes,no,one hr or more,28.0,yes,yes,7.0,7.0,no,often,not at all,normal,0.0,0,not much,1
+less than 40,Female,no,no,less than half an hr,19.0,no,no,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,more than half an hr,25.0,yes,yes,7.0,5.0,no,often,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,less than half an hr,24.0,yes,yes,10.0,7.0,no,always,always,normal,0.0,0,not much,0
+less than 40,Male,yes,yes,more than half an hr,27.0,no,no,7.0,5.0,no,occasionally,sometimes,high,0.0,0,not much,0
+less than 40,Male,no,no,none,25.0,yes,yes,10.0,10.0,no,often,very often,normal,0.0,0,quite often,0
+less than 40,Male,no,no,less than half an hr,28.0,no,no,8.0,8.0,yes,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,yes,no,one hr or more,25.0,no,no,5.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,yes,no,more than half an hr,24.0,no,no,6.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,yes,less than half an hr,28.0,yes,yes,8.0,4.0,no,always,always,normal,0.0,0,not much,0
+less than 40,Male,no,no,less than half an hr,20.0,no,no,7.0,4.0,no,often,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,more than half an hr,18.0,no,no,6.0,1.0,no,always,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,one hr or more,25.0,no,no,6.0,6.0,no,always,always,normal,0.0,0,not much,0
+less than 40,Male,yes,yes,less than half an hr,28.0,no,no,6.0,2.0,no,occasionally,not at all,high,0.0,0,quite often,0
+less than 40,Male,yes,no,less than half an hr,27.0,yes,yes,6.0,6.0,no,always,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,less than half an hr,20.0,no,no,8.0,6.0,no,always,not at all,normal,0.0,0,not much,0
+less than 40,Male,yes,no,less than half an hr,20.0,no,no,7.0,4.0,no,often,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,yes,one hr or more,17.0,no,no,8.0,0.0,no,occasionally,not at all,normal,0.0,0,not much,0
+less than 40,Male,no,yes,less than half an hr,26.0,no,no,6.0,4.0,no,very often,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,more than half an hr,21.0,no,no,7.0,4.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,yes,yes,more than half an hr,29.0,no,yes,6.0,4.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,yes,no,more than half an hr,24.0,yes,yes,8.0,8.0,no,occasionally,sometimes,high,0.0,0,not much,0
+less than 40,Male,yes,no,less than half an hr,23.0,no,no,5.0,5.0,no,occasionally,not at all,normal,0.0,0,not much,0
+less than 40,Female,yes,no,more than half an hr,29.0,no,no,6.0,3.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,less than half an hr,23.0,yes,yes,8.0,6.0,no,very often,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,one hr or more,17.0,no,no,6.0,6.0,no,often,sometimes,normal,0.0,0,not much,0
+50-59,Female,yes,no,one hr or more,23.0,no,no,6.0,5.0,no,occasionally,sometimes,high,2.0,0,not much,0
+40-49,Male,yes,no,less than half an hr,24.0,no,no,7.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+50-59,Female,yes,no,less than half an hr,35.0,no,no,8.0,5.0,yes,often,very often,normal,2.0,0,quite often,1
+50-59,Male,yes,yes,more than half an hr,36.0,yes,no,6.0,4.0,yes,often,very often,high,0.0,0,not much,1
+60 or older,Male,no,no,less than half an hr,30.0,no,yes,6.0,2.0,yes,often,always,high,0.0,0,not much,1
+less than 40,Male,yes,no,one hr or more,28.0,yes,yes,5.0,3.0,yes,always,always,normal,0.0,0,quite often,1
+40-49,Male,yes,yes,less than half an hr,35.0,yes,yes,5.0,2.0,yes,very often,sometimes,high,0.0,0,not much,1
+40-49,Male,no,no,one hr or more,24.0,no,yes,6.0,5.0,no,occasionally,not at all,normal,0.0,0,not much,0
+50-59,Female,no,yes,one hr or more,22.0,no,no,8.0,5.0,yes,occasionally,always,normal,3.0,0,not much,1
+less than 40,Male,no,no,less than half an hr,30.0,no,yes,8.0,8.0,yes,occasionally,sometimes,normal,0.0,0,not much,1
+40-49,Male,yes,yes,one hr or more,22.0,no,no,7.0,6.0,yes,occasionally,sometimes,high,0.0,0,not much,1
+less than 40,Male,yes,no,more than half an hr,22.0,no,no,8.0,6.0,no,often,sometimes,normal,0.0,0,not much,1
+60 or older,Male,yes,yes,more than half an hr,27.0,no,no,6.0,5.0,yes,occasionally,sometimes,high,0.0,0,quite often,1
+60 or older,Female,yes,yes,one hr or more,29.0,no,no,7.0,4.0,yes,occasionally,sometimes,high,2.0,0,quite often,1
+50-59,Male,no,yes,one hr or more,39.0,no,no,8.0,6.0,no,occasionally,sometimes,high,0.0,0,not much,0
+40-49,Male,no,no,one hr or more,24.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+50-59,Male,no,no,one hr or more,23.0,no,no,8.0,6.0,no,occasionally,sometimes,normal,0.0,0,not much,1
+40-49,Male,no,no,less than half an hr,27.0,no,no,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+40-49,Male,no,yes,none,21.0,no,yes,10.0,10.0,no,occasionally,sometimes,high,0.0,0,not much,1
+less than 40,Male,no,no,one hr or more,24.0,no,no,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,less than half an hr,20.0,no,no,7.0,7.0,yes,occasionally,sometimes,low,0.0,0,not much,0
+less than 40,Male,no,no,more than half an hr,20.0,no,no,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,none,20.0,no,no,7.0,7.0,no,occasionally,not at all,normal,0.0,0,not much,0
+40-49,Male,no,no,less than half an hr,26.0,yes,no,8.0,7.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,no,no,one hr or more,22.0,no,no,8.0,7.0,no,occasionally,very often,normal,2.0,0,not much,0
+less than 40,Male,no,no,one hr or more,15.0,no,no,7.0,7.0,no,occasionally,very often,normal,0.0,0,not much,0
+40-49,Female,yes,no,none,34.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,3.0,0,not much,0
+50-59,Male,yes,no,more than half an hr,22.0,no,no,7.0,6.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,no,no,more than half an hr,24.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,2.0,0,quite often,0
+40-49,Male,yes,no,one hr or more,24.0,no,no,11.0,11.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,yes,no,one hr or more,22.0,no,no,8.0,6.0,no,often,not at all,normal,0.0,0,not much,0
+less than 40,Male,yes,no,one hr or more,30.0,no,yes,9.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,yes,no,one hr or more,24.0,no,no,4.0,4.0,yes,often,always,normal,3.0,0,quite often,1
+less than 40,Female,yes,no,one hr or more,24.0,no,no,4.0,4.0,yes,often,always,normal,3.0,0,not much,1
+less than 40,Male,yes,no,more than half an hr,24.0,yes,no,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,no,no,more than half an hr,21.0,no,no,7.0,7.0,no,often,not at all,normal,0.0,0,not much,0
+less than 40,Female,no,no,one hr or more,20.0,no,no,6.0,6.0,no,very often,not at all,normal,0.0,0,not much,0
+50-59,Male,no,no,one hr or more,27.0,no,no,7.0,7.0,no,very often,not at all,normal,0.0,0,not much,0
+40-49,Male,yes,no,none,29.0,no,no,6.0,6.0,no,occasionally,not at all,normal,0.0,0,not much,0
+60 or older,Female,no,no,none,18.0,no,no,6.0,6.0,yes,occasionally,sometimes,normal,3.0,0,quite often,1
+less than 40,Female,no,no,one hr or more,32.0,no,no,8.0,8.0,yes,occasionally,sometimes,normal,3.0,0,not much,0
+40-49,Female,no,no,one hr or more,21.0,no,no,7.0,7.0,no,occasionally,sometimes,normal,3.0,0,quite often,0
+60 or older,Female,yes,no,more than half an hr,31.0,no,no,8.0,7.0,yes,occasionally,not at all,normal,3.0,0,not much,1
+60 or older,Female,yes,no,none,26.0,no,no,7.0,7.0,no,occasionally,sometimes,normal,3.0,0,not much,0
+40-49,Female,yes,no,more than half an hr,28.0,no,no,8.0,6.0,yes,occasionally,always,normal,2.0,0,not much,1
+50-59,Male,no,yes,one hr or more,24.0,no,no,8.0,8.0,yes,occasionally,sometimes,high,0.0,0,not much,1
+40-49,Male,no,yes,more than half an hr,27.0,no,no,8.0,8.0,yes,occasionally,not at all,high,0.0,0,not much,1
+40-49,Male,no,no,more than half an hr,21.0,no,no,6.0,6.0,yes,occasionally,sometimes,normal,0.0,0,not much,1
+60 or older,Male,no,no,none,27.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+60 or older,Male,no,no,none,24.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,0.0,0,not much,1
+less than 40,Male,yes,no,more than half an hr,36.0,no,no,6.0,4.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,yes,no,less than half an hr,21.0,no,no,6.0,6.0,no,occasionally,not at all,normal,0.0,0,not much,0
+40-49,Male,yes,no,less than half an hr,22.0,no,no,6.0,6.0,yes,occasionally,sometimes,normal,0.0,0,not much,0
+40-49,Male,yes,no,less than half an hr,21.0,no,no,6.0,6.0,no,occasionally,sometimes,low,0.0,0,not much,0
+50-59,Male,yes,no,one hr or more,38.0,no,yes,8.0,6.0,yes,occasionally,very often,normal,0.0,0,not much,1
+60 or older,Male,yes,no,none,35.0,no,no,5.0,5.0,no,occasionally,sometimes,high,0.0,0,quite often,1
+60 or older,Female,yes,yes,none,24.0,no,no,4.0,4.0,yes,occasionally,always,high,3.0,0,quite often,1
+60 or older,Male,no,no,none,18.0,no,no,5.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+40-49,Male,no,no,more than half an hr,23.0,no,no,7.0,4.0,no,often,sometimes,normal,2.0,0,not much,0
+60 or older,Male,no,yes,less than half an hr,19.0,no,yes,6.0,6.0,yes,often,sometimes,high,1.0,0,not much,0
+less than 40,Male,no,no,more than half an hr,30.0,yes,yes,5.0,5.0,yes,often,not at all,normal,1.0,0,not much,0
+60 or older,Female,no,yes,less than half an hr,27.0,no,no,6.0,6.0,yes,occasionally,always,high,0.0,0,quite often,1
+less than 40,Male,no,no,none,18.0,yes,yes,7.0,6.0,no,occasionally,very often,normal,0.0,0,not much,0
+less than 40,Male,no,no,less than half an hr,29.0,yes,yes,6.0,5.0,yes,often,very often,normal,0.0,0,not much,0
+50-59,Male,no,yes,less than half an hr,19.0,no,yes,6.0,6.0,yes,occasionally,very often,high,0.0,0,not much,0
+less than 40,Male,no,no,none,24.0,no,no,10.0,10.0,no,occasionally,not at all,normal,0.0,0,not much,0
+50-59,Male,no,no,one hr or more,27.0,no,no,6.0,4.0,no,occasionally,very often,normal,0.0,0,not much,0
+40-49,Male,yes,yes,less than half an hr,26.0,no,no,10.0,6.0,yes,occasionally,very often,high,0.0,0,quite often,1
+50-59,Female,yes,no,none,21.0,no,no,8.0,5.0,yes,occasionally,sometimes,normal,0.0,0,not much,1
+60 or older,Male,yes,no,one hr or more,26.0,no,no,6.0,5.0,yes,occasionally,not at all,normal,0.0,0,not much,1
+50-59,Male,yes,no,one hr or more,23.0,yes,yes,5.0,4.0,yes,occasionally,very often,normal,0.0,0,not much,1
+less than 40,Male,yes,yes,one hr or more,26.0,yes,yes,5.0,4.0,yes,often,not at all,high,0.0,0,not much,1
+60 or older,Female,yes,yes,less than half an hr,19.0,no,no,9.0,9.0,yes,occasionally,always,high,4.0,0,quite often,1
+50-59,Male,yes,no,none,24.0,no,yes,7.0,7.0,no,occasionally,always,normal,0.0,0,not much,0
+60 or older,Female,yes,yes,less than half an hr,33.0,no,no,6.0,5.0,yes,occasionally,sometimes,high,2.0,0,not much,1
+40-49,Female,no,no,none,23.0,no,no,7.0,7.0,no,often,very often,normal,1.0,0,not much,0
+50-59,Male,yes,no,less than half an hr,23.0,no,no,7.0,7.0,yes,occasionally,sometimes,normal,0.0,0,not much,1
+50-59,Female,no,yes,none,20.0,no,no,7.0,4.0,yes,occasionally,sometimes,high,1.0,0,not much,1
+50-59,Male,no,no,more than half an hr,28.0,no,yes,7.0,4.0,no,occasionally,sometimes,high,0.0,0,not much,0
+60 or older,Male,yes,yes,less than half an hr,26.0,no,yes,6.0,6.0,yes,occasionally,not at all,high,0.0,0,not much,0
+less than 40,Male,no,no,one hr or more,24.0,no,no,7.0,7.0,no,often,sometimes,normal,0.0,0,not much,0
+less than 40,Female,no,no,less than half an hr,17.0,no,no,4.0,4.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,less than half an hr,28.0,yes,yes,4.0,4.0,no,occasionally,very often,normal,0.0,0,not much,0
+less than 40,Male,no,no,less than half an hr,24.0,no,no,6.0,6.0,no,occasionally,not at all,normal,0.0,0,not much,0
+60 or older,Male,no,yes,less than half an hr,15.0,no,no,4.0,4.0,yes,occasionally,very often,high,0.0,0,quite often,0
+less than 40,Male,no,no,one hr or more,18.0,no,no,8.0,4.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,more than half an hr,21.0,no,no,5.0,5.0,no,very often,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,one hr or more,21.0,no,no,7.0,6.0,yes,often,very often,normal,0.0,0,not much,0
+less than 40,Male,yes,no,one hr or more,21.0,no,no,9.0,6.0,no,very often,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,one hr or more,25.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+50-59,Male,no,yes,less than half an hr,20.0,yes,yes,6.0,6.0,no,occasionally,very often,high,0.0,0,quite often,0
+less than 40,Male,no,no,more than half an hr,24.0,no,no,8.0,5.0,no,often,not at all,normal,0.0,0,not much,0
+50-59,Female,no,no,less than half an hr,27.0,no,no,8.0,6.0,no,occasionally,sometimes,low,1.0,0,not much,0
+less than 40,Female,no,no,one hr or more,26.0,no,no,8.0,6.0,no,occasionally,sometimes,low,0.0,0,not much,0
+less than 40,Male,no,yes,less than half an hr,24.0,no,no,8.0,8.0,no,occasionally,very often,normal,0.0,0,not much,0
+less than 40,Female,no,no,less than half an hr,21.0,no,no,8.0,8.0,no,occasionally,not at all,normal,3.0,0,not much,1
+40-49,Female,no,no,less than half an hr,22.0,no,no,8.0,8.0,no,occasionally,not at all,normal,3.0,0,not much,0
+60 or older,Male,no,no,more than half an hr,23.0,no,yes,7.0,6.0,yes,occasionally,very often,high,0.0,0,quite often,1
+60 or older,Male,no,no,less than half an hr,28.0,no,no,8.0,8.0,yes,occasionally,not at all,normal,0.0,0,quite often,1
+60 or older,Male,yes,yes,less than half an hr,32.0,no,no,8.0,8.0,no,often,very often,high,0.0,0,not much,1
+40-49,Female,yes,no,less than half an hr,33.0,no,no,6.0,6.0,no,very often,very often,normal,2.0,yes,not much,1
+less than 40,Female,yes,no,one hr or more,24.0,no,no,8.0,8.0,no,often,sometimes,normal,0.0,0,not much,0
+50-59,Female,yes,no,less than half an hr,28.0,no,no,7.0,4.0,yes,occasionally,very often,high,0.0,0,quite often,1
+50-59,Male,no,no,less than half an hr,30.0,no,no,7.0,2.0,no,often,always,normal,0.0,0,not much,0
+50-59,Male,yes,yes,one hr or more,30.0,yes,yes,7.0,7.0,yes,often,always,high,0.0,0,quite often,1
+less than 40,Female,yes,no,more than half an hr,27.0,no,no,7.0,6.0,no,occasionally,not at all,normal,0.0,0,not much,0
+less than 40,Female,no,no,more than half an hr,27.0,no,no,9.0,6.0,no,always,very often,high,0.0,0,not much,0
+less than 40,Male,no,no,one hr or more,22.0,yes,no,9.0,2.0,no,always,always,high,0.0,0,quite often,0
+less than 40,Female,no,no,more than half an hr,23.0,no,no,5.0,4.0,no,often,very often,normal,0.0,0,not much,0
+less than 40,Female,yes,no,more than half an hr,18.0,no,no,7.0,3.0,yes,often,very often,normal,0.0,0,not much,0
+less than 40,Male,yes,no,more than half an hr,22.0,no,no,7.0,5.0,no,often,very often,normal,0.0,0,not much,0
+60 or older,Male,yes,yes,more than half an hr,21.0,no,yes,8.0,4.0,yes,occasionally,sometimes,normal,0.0,0,quite often,1
+60 or older,Female,no,yes,one hr or more,26.0,no,no,8.0,6.0,yes,occasionally,sometimes,normal,0.0,0,not much,1
+less than 40,Male,no,yes,more than half an hr,26.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+50-59,Female,no,yes,less than half an hr,31.0,no,no,7.0,4.0,yes,occasionally,very often,high,0.0,0,quite often,0
+less than 40,Female,no,yes,one hr or more,30.0,no,no,7.0,3.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,yes,no,more than half an hr,23.0,no,yes,6.0,6.0,no,often,very often,normal,0.0,0,not much,0
+less than 40,Female,yes,no,one hr or more,29.0,no,no,6.0,6.0,no,often,sometimes,normal,2.0,0,quite often,0
+40-49,Female,yes,no,more than half an hr,17.0,no,no,7.0,7.0,no,very often,sometimes,normal,3.0,0,not much,0
+50-59,Female,yes,no,less than half an hr,24.0,no,no,8.0,5.0,yes,occasionally,sometimes,normal,2.0,0,not much,0
+60 or older,Male,yes,no,more than half an hr,26.0,no,yes,8.0,3.0,yes,occasionally,sometimes,normal,0.0,0,quite often,1
+less than 40,Female,yes,no,one hr or more,27.0,no,yes,8.0,6.0,no,very often,very often,normal,0.0,0,not much,0
+40-49,Male,yes,yes,more than half an hr,21.0,no,no,6.0,4.0,yes,occasionally,sometimes,normal,0.0,0,not much,1
+less than 40,Male,yes,no,one hr or more,20.0,no,no,7.0,6.0,no,occasionally,not at all,normal,0.0,0,not much,0
+less than 40,Male,no,no,more than half an hr,22.0,no,no,6.0,6.0,no,occasionally,sometimes,low,0.0,0,not much,0
+less than 40,Male,yes,no,more than half an hr,21.0,yes,no,8.0,8.0,no,occasionally,very often,normal,0.0,0,not much,0
+less than 40,Female,yes,no,one hr or more,26.0,no,no,7.0,5.0,no,often,sometimes,low,0.0,0,not much,0
+less than 40,Female,yes,no,none,21.0,no,yes,9.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,yes,no,none,21.0,no,yes,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,yes,no,more than half an hr,24.0,no,no,8.0,8.0,yes,often,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,more than half an hr,24.0,yes,yes,7.0,6.0,no,often,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,less than half an hr,26.0,no,yes,6.0,4.0,no,occasionally,very often,normal,0.0,0,not much,0
+50-59,Male,yes,no,less than half an hr,32.0,no,no,8.0,4.0,yes,occasionally,sometimes,normal,0.0,0,not much,0
+40-49,Male,yes,no,more than half an hr,34.0,no,no,7.0,5.0,no,often,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,more than half an hr,30.0,no,no,7.0,4.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+50-59,Female,no,yes,more than half an hr,42.0,no,no,7.0,3.0,yes,occasionally,always,high,0.0,0,not much,0
+less than 40,Male,no,no,one hr or more,23.0,no,no,7.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+50-59,Male,yes,yes,more than half an hr,27.0,no,yes,7.0,5.0,no,occasionally,sometimes,high,0.0,0,not much,0
+40-49,Female,no,no,one hr or more,25.0,no,no,5.0,4.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,no,no,more than half an hr,28.0,no,no,6.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+40-49,Female,no,no,less than half an hr,28.0,no,no,6.0,4.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+40-49,Female,no,no,less than half an hr,33.0,no,no,7.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,no,no,less than half an hr,28.0,no,no,6.0,3.0,no,occasionally,not at all,normal,0.0,0,quite often,0
+40-49,Female,yes,yes,more than half an hr,36.0,no,no,7.0,6.0,yes,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Female,no,no,more than half an hr,33.0,no,no,8.0,4.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Female,no,no,less than half an hr,28.0,no,no,6.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+40-49,Male,yes,no,more than half an hr,28.0,no,no,7.0,5.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+50-59,Female,no,yes,more than half an hr,33.0,no,no,6.0,4.0,yes,occasionally,sometimes,high,0.0,0,quite often,0
+40-49,Male,no,no,less than half an hr,38.0,no,no,5.0,4.0,yes,occasionally,sometimes,normal,0.0,0,quite often,0
+40-49,Female,yes,no,less than half an hr,36.0,no,no,7.0,5.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Female,yes,no,less than half an hr,33.0,no,no,6.0,4.0,no,occasionally,very often,normal,0.0,0,quite often,0
+40-49,Female,yes,no,more than half an hr,36.0,no,no,7.0,3.0,yes,occasionally,sometimes,normal,0.0,0,quite often,0
+50-59,Male,no,no,less than half an hr,38.0,no,no,6.0,3.0,yes,occasionally,sometimes,normal,0.0,0,quite often,0
+60 or older,Male,no,yes,less than half an hr,33.0,no,no,6.0,2.0,yes,occasionally,very often,high,0.0,0,quite often,1
+less than 40,Female,no,no,less than half an hr,33.0,no,no,8.0,3.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Female,yes,yes,more than half an hr,38.0,no,no,8.0,4.0,yes,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,yes,no,less than half an hr,32.0,no,no,6.0,4.0,no,often,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,more than half an hr,33.0,no,no,8.0,3.0,no,often,sometimes,normal,0.0,0,quite often,0
+40-49,Female,yes,no,none,22.0,no,no,10.0,10.0,yes,occasionally,always,normal,2.0,0,not much,0
+40-49,Male,yes,no,none,24.0,no,no,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,1
+60 or older,Female,yes,yes,more than half an hr,23.0,no,no,9.0,9.0,yes,occasionally,always,high,3.0,0,quite often,1
+60 or older,Female,yes,yes,less than half an hr,27.0,no,no,7.0,7.0,yes,occasionally,sometimes,high,3.0,0,quite often,1
+less than 40,Female,yes,no,none,18.0,no,no,8.0,8.0,yes,often,sometimes,normal,0.0,0,not much,0
+less than 40,Female,yes,no,none,20.0,no,no,9.0,9.0,no,often,sometimes,normal,0.0,0,not much,0
+less than 40,Male,yes,no,one hr or more,28.0,yes,yes,7.0,7.0,no,often,not at all,normal,0.0,0,not much,1
+less than 40,Female,no,no,less than half an hr,19.0,no,no,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,more than half an hr,25.0,yes,yes,7.0,5.0,no,often,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,less than half an hr,24.0,yes,yes,10.0,7.0,no,always,always,normal,0.0,0,not much,0
+less than 40,Male,yes,yes,more than half an hr,27.0,no,no,7.0,5.0,no,occasionally,sometimes,high,0.0,0,not much,0
+less than 40,Male,no,no,none,25.0,yes,yes,10.0,10.0,no,often,very often,normal,0.0,0,quite often,0
+less than 40,Male,no,no,less than half an hr,28.0,no,no,8.0,8.0,yes,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,yes,no,one hr or more,25.0,no,no,5.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,yes,no,more than half an hr,24.0,no,no,6.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,yes,less than half an hr,28.0,yes,yes,8.0,4.0,no,always,always,normal,0.0,0,not much,0
+less than 40,Male,no,no,less than half an hr,20.0,no,no,7.0,4.0,no,often,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,more than half an hr,18.0,no,no,6.0,1.0,no,always,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,one hr or more,25.0,no,no,6.0,6.0,no,always,always,normal,0.0,0,not much,0
+less than 40,Male,yes,yes,less than half an hr,28.0,no,no,6.0,2.0,no,occasionally,not at all,high,0.0,0,quite often,0
+less than 40,Male,yes,no,less than half an hr,27.0,yes,yes,6.0,6.0,no,always,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,less than half an hr,20.0,no,no,8.0,6.0,no,always,not at all,normal,0.0,0,not much,0
+less than 40,Male,yes,no,less than half an hr,20.0,no,no,7.0,4.0,no,often,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,yes,one hr or more,17.0,no,no,8.0,0.0,no,occasionally,not at all,normal,0.0,0,not much,0
+less than 40,Male,no,yes,less than half an hr,26.0,no,no,6.0,4.0,no,very often,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,more than half an hr,21.0,no,no,7.0,4.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,yes,yes,more than half an hr,29.0,no,yes,6.0,4.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,yes,no,more than half an hr,24.0,yes,yes,8.0,8.0,no,occasionally,sometimes,high,0.0,0,not much,0
+less than 40,Male,yes,no,less than half an hr,23.0,no,no,5.0,5.0,no,occasionally,not at all,normal,0.0,0,not much,0
+less than 40,Female,yes,no,more than half an hr,29.0,no,no,6.0,3.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,less than half an hr,23.0,yes,yes,8.0,6.0,no,very often,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,one hr or more,17.0,no,no,6.0,6.0,no,often,sometimes,normal,0.0,0,not much,0
+50-59,Female,yes,no,one hr or more,23.0,no,no,6.0,5.0,no,occasionally,sometimes,high,2.0,0,not much,0
+40-49,Male,yes,no,less than half an hr,24.0,no,no,7.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+50-59,Female,yes,no,less than half an hr,35.0,no,no,8.0,5.0,yes,often,very often,normal,2.0,0,quite often,1
+50-59,Male,yes,yes,more than half an hr,36.0,yes,no,6.0,4.0,yes,often,very often,high,0.0,0,not much,1
+60 or older,Male,no,no,less than half an hr,30.0,no,yes,6.0,2.0,yes,often,always,high,0.0,0,not much,1
+less than 40,Male,yes,no,one hr or more,28.0,yes,yes,5.0,3.0,yes,always,always,normal,0.0,0,quite often,1
+40-49,Male,yes,yes,less than half an hr,35.0,yes,yes,5.0,2.0,yes,very often,sometimes,high,0.0,0,not much,1
+40-49,Male,no,no,one hr or more,24.0,no,yes,6.0,5.0,no,occasionally,not at all,normal,0.0,0,not much,0
+50-59,Female,no,yes,one hr or more,22.0,no,no,8.0,5.0,yes,occasionally,always,normal,3.0,0,not much,1
+less than 40,Male,no,no,less than half an hr,30.0,no,yes,8.0,8.0,yes,occasionally,sometimes,normal,0.0,0,not much,1
+40-49,Male,yes,yes,one hr or more,22.0,no,no,7.0,6.0,yes,occasionally,sometimes,high,0.0,0,not much,1
+less than 40,Male,yes,no,more than half an hr,22.0,no,no,8.0,6.0,no,often,sometimes,normal,0.0,0,not much,1
+60 or older,Male,yes,yes,more than half an hr,27.0,no,no,6.0,5.0,yes,occasionally,sometimes,high,0.0,0,quite often,1
+60 or older,Female,yes,yes,one hr or more,29.0,no,no,7.0,4.0,yes,occasionally,sometimes,high,2.0,0,quite often,1
+50-59,Male,no,yes,one hr or more,39.0,no,no,8.0,6.0,no,occasionally,sometimes,high,0.0,0,not much,0
+40-49,Male,no,no,one hr or more,24.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+50-59,Male,no,no,one hr or more,23.0,no,no,8.0,6.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+40-49,Male,no,no,less than half an hr,27.0,no,no,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+40-49,Male,no,yes,none,21.0,no,yes,10.0,10.0,no,occasionally,sometimes,high,0.0,0,not much,1
+less than 40,Male,no,no,one hr or more,24.0,no,no,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,less than half an hr,20.0,no,no,7.0,7.0,yes,occasionally,sometimes,low,0.0,0,not much,0
+less than 40,Male,no,no,more than half an hr,20.0,no,no,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,none,20.0,no,no,7.0,7.0,no,occasionally,not at all,normal,0.0,0,not much,0
+40-49,Male,no,no,less than half an hr,26.0,yes,no,8.0,7.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,no,no,one hr or more,22.0,no,no,8.0,7.0,no,occasionally,very often,normal,2.0,0,not much,0
+less than 40,Male,no,no,one hr or more,15.0,no,no,7.0,7.0,no,occasionally,very often,normal,0.0,0,not much,0
+40-49,Female,yes,no,none,34.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,3.0,0,not much,0
+50-59,Male,yes,no,more than half an hr,22.0,no,no,7.0,6.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,no,no,more than half an hr,24.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,2.0,0,quite often,0
+40-49,Male,yes,no,one hr or more,24.0,no,no,11.0,11.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,yes,no,one hr or more,22.0,no,no,8.0,6.0,no,often,not at all,normal,0.0,0,not much,0
+less than 40,Male,yes,no,one hr or more,30.0,no,yes,9.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,yes,no,one hr or more,24.0,no,no,4.0,4.0,yes,often,always,normal,3.0,0,quite often,1
+less than 40,Female,yes,no,one hr or more,24.0,no,no,4.0,4.0,yes,often,always,normal,3.0,0,not much,1
+less than 40,Male,yes,no,more than half an hr,24.0,yes,no,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,no,no,more than half an hr,21.0,no,no,7.0,7.0,no,often,not at all,normal,0.0,0,not much,0
+less than 40,Female,no,no,one hr or more,20.0,no,no,6.0,6.0,no,very often,not at all,normal,0.0,0,not much,0
+50-59,Male,yes,no,one hr or more,27.0,no,no,7.0,7.0,no,very often,not at all,normal,0.0,0,not much,1
+40-49,Male,yes,no,none,29.0,no,no,6.0,6.0,no,occasionally,not at all,normal,0.0,0,not much,0
+60 or older,Female,no,no,none,18.0,no,no,6.0,6.0,yes,occasionally,sometimes,normal,3.0,0,quite often,1
+less than 40,Female,no,no,one hr or more,32.0,no,no,8.0,8.0,yes,occasionally,sometimes,normal,3.0,0,not much,0
+40-49,Female,no,no,one hr or more,21.0,no,no,7.0,7.0,no,occasionally,sometimes,normal,3.0,0,quite often,0
+60 or older,Female,yes,no,more than half an hr,31.0,no,no,8.0,7.0,yes,occasionally,not at all,normal,3.0,0,not much,1
+60 or older,Female,yes,no,none,26.0,no,no,7.0,7.0,no,occasionally,sometimes,normal,3.0,0,not much,1
+40-49,Female,yes,no,more than half an hr,28.0,no,no,8.0,6.0,yes,occasionally,always,normal,2.0,0,not much,1
+50-59,Male,no,yes,one hr or more,24.0,no,no,8.0,8.0,yes,occasionally,sometimes,high,0.0,0,not much,1
+40-49,Male,no,yes,more than half an hr,27.0,no,no,8.0,8.0,yes,occasionally,not at all,high,0.0,0,not much,1
+40-49,Male,no,no,more than half an hr,21.0,no,no,6.0,6.0,yes,occasionally,sometimes,normal,0.0,0,not much,1
+60 or older,Male,no,no,none,27.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+60 or older,Male,no,no,none,24.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,0.0,0,not much,1
+less than 40,Male,yes,no,more than half an hr,36.0,no,no,6.0,4.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,yes,no,less than half an hr,21.0,no,no,6.0,6.0,no,occasionally,not at all,normal,0.0,0,not much,0
+40-49,Male,yes,no,less than half an hr,22.0,no,no,6.0,6.0,yes,occasionally,sometimes,normal,0.0,0,not much,0
+40-49,Male,yes,no,less than half an hr,21.0,no,no,6.0,6.0,no,occasionally,sometimes,low,0.0,0,not much,0
+50-59,Male,yes,no,one hr or more,38.0,no,yes,8.0,6.0,yes,occasionally,very often,normal,0.0,0,not much,1
+60 or older,Male,yes,no,none,35.0,no,no,5.0,5.0,no,occasionally,sometimes,high,0.0,0,quite often,1
+60 or older,Female,yes,yes,none,24.0,no,no,4.0,4.0,yes,occasionally,always,high,3.0,0,quite often,1
+60 or older,Male,no,no,none,18.0,no,no,5.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+40-49,Male,no,no,more than half an hr,23.0,no,no,7.0,4.0,no,often,sometimes,normal,2.0,0,not much,0
+60 or older,Male,no,yes,less than half an hr,19.0,no,yes,6.0,6.0,yes,often,sometimes,high,1.0,0,not much,1
+less than 40,Male,no,no,more than half an hr,30.0,yes,yes,5.0,5.0,yes,often,not at all,normal,1.0,0,not much,0
+60 or older,Female,no,yes,less than half an hr,27.0,no,no,6.0,6.0,yes,occasionally,always,high,0.0,0,quite often,1
+less than 40,Male,no,no,none,18.0,yes,yes,7.0,6.0,no,occasionally,very often,normal,0.0,0,not much,0
+less than 40,Male,no,no,less than half an hr,29.0,yes,yes,6.0,5.0,yes,often,very often,normal,0.0,0,not much,0
+50-59,Male,no,yes,less than half an hr,19.0,no,yes,6.0,6.0,yes,occasionally,very often,high,0.0,0,not much,0
+less than 40,Male,no,no,none,24.0,no,no,10.0,10.0,no,occasionally,not at all,normal,0.0,0,not much,0
+50-59,Male,no,no,one hr or more,27.0,no,no,6.0,4.0,no,occasionally,very often,normal,0.0,0,not much,0
+40-49,Male,yes,yes,less than half an hr,26.0,no,no,10.0,6.0,yes,occasionally,very often,high,0.0,0,quite often,1
+50-59,Female,yes,no,none,21.0,no,no,8.0,5.0,yes,occasionally,sometimes,normal,0.0,0,not much,1
+60 or older,Male,yes,no,one hr or more,26.0,no,no,6.0,5.0,yes,occasionally,not at all,normal,0.0,0,not much,1
+50-59,Male,yes,no,one hr or more,23.0,yes,yes,5.0,4.0,yes,occasionally,very often,normal,0.0,0,not much,1
+less than 40,Male,yes,yes,one hr or more,26.0,yes,yes,5.0,4.0,yes,often,not at all,high,0.0,0,not much,1
+60 or older,Female,yes,yes,less than half an hr,19.0,no,no,9.0,9.0,yes,occasionally,always,high,4.0,0,quite often,1
+50-59,Male,yes,no,none,24.0,no,yes,7.0,7.0,no,occasionally,always,normal,0.0,0,not much,0
+60 or older,Female,yes,yes,less than half an hr,33.0,no,no,6.0,5.0,yes,occasionally,sometimes,high,2.0,0,not much,1
+40-49,Female,no,no,none,23.0,no,no,7.0,7.0,no,often,very often,normal,1.0,0,not much,0
+50-59,Male,yes,no,less than half an hr,23.0,no,no,7.0,7.0,yes,occasionally,sometimes,normal,0.0,0,not much,1
+50-59,Female,no,yes,none,20.0,no,no,7.0,4.0,yes,occasionally,sometimes,high,1.0,0,not much,1
+50-59,Male,no,no,more than half an hr,28.0,no,yes,7.0,4.0,no,occasionally,sometimes,high,0.0,0,not much,0
+60 or older,Male,yes,yes,less than half an hr,26.0,no,yes,6.0,6.0,yes,occasionally,not at all,high,0.0,0,not much,0
+less than 40,Male,no,no,one hr or more,24.0,no,no,7.0,7.0,no,often,sometimes,normal,0.0,0,not much,0
+less than 40,Female,no,no,less than half an hr,17.0,no,no,4.0,4.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,less than half an hr,28.0,yes,yes,4.0,4.0,no,occasionally,very often,normal,0.0,0,not much,0
+less than 40,Male,no,no,less than half an hr,24.0,no,no,6.0,6.0,no,occasionally,not at all,normal,0.0,0,not much,0
+60 or older,Male,no,yes,less than half an hr,15.0,no,no,4.0,4.0,yes,occasionally,very often,high,0.0,0,quite often,0
+less than 40,Male,no,no,one hr or more,18.0,no,no,8.0,4.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,more than half an hr,21.0,no,no,5.0,5.0,no,very often,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,one hr or more,21.0,no,no,7.0,6.0,yes,often,very often,normal,0.0,0,not much,0
+less than 40,Male,yes,no,one hr or more,21.0,no,no,9.0,6.0,no,very often,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,one hr or more,25.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+50-59,Male,no,yes,less than half an hr,20.0,yes,yes,6.0,6.0,no,occasionally,very often,high,0.0,0,quite often,0
+less than 40,Male,no,no,more than half an hr,24.0,no,no,8.0,5.0,no,often,not at all,normal,0.0,0,not much,0
+50-59,Female,no,no,less than half an hr,27.0,no,no,8.0,6.0,no,occasionally,sometimes,low,1.0,0,not much,0
+less than 40,Female,no,no,one hr or more,26.0,no,no,8.0,6.0,no,occasionally,sometimes,low,0.0,0,not much,0
+less than 40,Male,no,yes,less than half an hr,24.0,no,no,8.0,8.0,no,occasionally,very often,normal,0.0,0,not much,0
+less than 40,Female,no,no,less than half an hr,21.0,no,no,8.0,8.0,no,occasionally,not at all,normal,3.0,yes,not much,1
+40-49,Female,no,no,less than half an hr,22.0,no,no,8.0,8.0,no,occasionally,not at all,normal,3.0,0,not much,0
+60 or older,Male,no,no,more than half an hr,23.0,no,yes,7.0,6.0,yes,occasionally,very often,high,0.0,0,quite often,1
+60 or older,Male,no,no,less than half an hr,28.0,no,no,8.0,8.0,yes,occasionally,not at all,normal,0.0,0,quite often,1
+60 or older,Male,yes,yes,less than half an hr,32.0,no,no,8.0,8.0,no,often,very often,high,0.0,0,not much,1
+40-49,Female,yes,no,less than half an hr,33.0,no,no,6.0,6.0,no,very often,very often,normal,2.0,yes,not much,1
+less than 40,Female,yes,no,one hr or more,24.0,no,no,8.0,8.0,no,often,sometimes,normal,0.0,0,not much,0
+50-59,Female,yes,no,less than half an hr,28.0,no,no,7.0,4.0,yes,occasionally,very often,high,0.0,0,quite often,1
+50-59,Male,no,no,less than half an hr,30.0,no,no,7.0,2.0,no,often,always,normal,0.0,0,not much,0
+50-59,Male,yes,yes,one hr or more,30.0,yes,yes,7.0,7.0,yes,often,always,high,0.0,0,quite often,1
+less than 40,Female,yes,no,more than half an hr,27.0,no,no,7.0,6.0,no,occasionally,not at all,normal,0.0,0,not much,0
+less than 40,Female,no,no,more than half an hr,27.0,no,no,9.0,6.0,no,always,very often,high,0.0,0,not much,0
+less than 40,Male,no,no,one hr or more,22.0,yes,no,9.0,2.0,no,always,always,high,0.0,0,quite often,0
+less than 40,Female,no,no,more than half an hr,23.0,no,no,5.0,4.0,no,often,very often,normal,0.0,0,not much,0
+less than 40,Female,yes,no,more than half an hr,18.0,no,no,7.0,3.0,yes,often,very often,normal,0.0,0,not much,0
+less than 40,Male,yes,no,more than half an hr,22.0,no,no,7.0,5.0,no,often,very often,normal,0.0,0,not much,0
+60 or older,Male,yes,yes,more than half an hr,21.0,no,yes,8.0,4.0,yes,occasionally,sometimes,normal,0.0,0,quite often,0
+60 or older,Female,no,yes,one hr or more,26.0,no,no,8.0,6.0,yes,occasionally,sometimes,normal,0.0,0,not much,1
+less than 40,Male,no,yes,more than half an hr,26.0,no,no,6.0,6.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+50-59,Female,no,yes,less than half an hr,31.0,no,no,7.0,4.0,yes,occasionally,very often,high,0.0,0,quite often,0
+less than 40,Female,no,yes,one hr or more,30.0,no,no,7.0,3.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,yes,no,more than half an hr,23.0,no,yes,6.0,6.0,no,often,very often,normal,0.0,0,not much,0
+less than 40,Female,yes,no,one hr or more,29.0,no,no,6.0,6.0,no,often,sometimes,normal,2.0,0,quite often,0
+40-49,Female,yes,no,more than half an hr,17.0,no,no,7.0,7.0,no,very often,sometimes,normal,3.0,0,not much,0
+50-59,Female,yes,no,less than half an hr,24.0,no,no,8.0,5.0,yes,occasionally,sometimes,normal,2.0,0,not much,0
+60 or older,Male,yes,no,more than half an hr,26.0,no,yes,8.0,3.0,yes,occasionally,sometimes,normal,0.0,0,quite often,1
+less than 40,Female,yes,no,one hr or more,27.0,no,yes,8.0,6.0,no,very often,very often,normal,0.0,0,not much,0
+40-49,Male,yes,yes,more than half an hr,21.0,no,no,6.0,4.0,yes,occasionally,sometimes,normal,0.0,0,not much,1
+less than 40,Male,yes,no,one hr or more,20.0,no,no,7.0,6.0,no,occasionally,not at all,normal,0.0,0,not much,0
+less than 40,Male,no,no,more than half an hr,23.0,no,no,6.0,6.0,no,occasionally,sometimes,low,0.0,0,not much,0
+less than 40,Male,yes,no,more than half an hr,21.0,yes,no,8.0,8.0,no,occasionally,very often,normal,0.0,0,not much,0
+less than 40,Female,yes,no,one hr or more,26.0,no,no,7.0,5.0,no,often,sometimes,low,0.0,0,not much,0
+less than 40,Female,yes,no,none,21.0,no,yes,9.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,yes,no,none,21.0,no,yes,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,yes,no,more than half an hr,24.0,no,no,8.0,8.0,yes,often,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,more than half an hr,24.0,yes,yes,7.0,6.0,no,often,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,less than half an hr,26.0,no,yes,6.0,4.0,no,occasionally,very often,normal,0.0,0,not much,0
+50-59,Male,yes,no,less than half an hr,32.0,no,no,8.0,4.0,yes,occasionally,sometimes,normal,0.0,0,not much,0
+40-49,Male,yes,no,more than half an hr,34.0,no,no,7.0,5.0,no,often,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,more than half an hr,30.0,no,no,7.0,4.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,one hr or more,23.0,no,no,7.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+50-59,Male,yes,yes,more than half an hr,27.0,no,yes,7.0,5.0,no,occasionally,sometimes,high,0.0,0,not much,0
+40-49,Female,no,no,one hr or more,25.0,no,no,5.0,4.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,no,no,more than half an hr,28.0,no,no,6.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+40-49,Female,no,no,less than half an hr,28.0,no,no,6.0,4.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+40-49,Female,no,no,less than half an hr,33.0,no,no,7.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Female,no,no,less than half an hr,28.0,no,no,6.0,3.0,no,occasionally,not at all,normal,0.0,0,quite often,0
+40-49,Female,yes,yes,more than half an hr,36.0,no,no,7.0,6.0,yes,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Female,no,no,more than half an hr,33.0,no,no,8.0,4.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Female,no,no,less than half an hr,28.0,no,no,6.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+40-49,Male,yes,no,more than half an hr,28.0,no,no,7.0,5.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+50-59,Female,no,yes,more than half an hr,33.0,no,no,6.0,4.0,yes,occasionally,sometimes,high,0.0,0,quite often,0
+40-49,Male,no,no,less than half an hr,38.0,no,no,5.0,4.0,yes,occasionally,sometimes,normal,0.0,0,quite often,0
+40-49,Female,yes,no,less than half an hr,36.0,no,no,7.0,5.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Female,yes,no,less than half an hr,33.0,no,no,6.0,4.0,no,occasionally,very often,normal,0.0,0,quite often,0
+40-49,Female,yes,no,more than half an hr,36.0,no,no,7.0,3.0,yes,occasionally,sometimes,normal,0.0,0,quite often,0
+50-59,Male,no,no,less than half an hr,38.0,no,no,6.0,3.0,yes,occasionally,sometimes,normal,0.0,0,quite often,0
+60 or older,Male,no,yes,less than half an hr,33.0,no,no,6.0,2.0,yes,occasionally,very often,high,0.0,0,quite often,1
+less than 40,Female,no,no,less than half an hr,33.0,no,no,8.0,3.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Female,yes,yes,more than half an hr,38.0,no,no,8.0,4.0,yes,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,yes,no,less than half an hr,32.0,no,no,6.0,4.0,no,often,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,more than half an hr,33.0,no,no,8.0,3.0,no,often,sometimes,normal,0.0,0,quite often,0
+40-49,Female,yes,no,none,22.0,no,no,10.0,10.0,yes,occasionally,always,normal,2.0,0,not much,0
+40-49,Male,yes,no,none,25.0,no,no,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,1
+60 or older,Female,yes,yes,more than half an hr,23.0,no,no,9.0,9.0,yes,occasionally,always,high,3.0,0,quite often,1
+60 or older,Female,yes,yes,less than half an hr,27.0,no,no,7.0,7.0,yes,occasionally,sometimes,high,3.0,0,quite often,1
+less than 40,Female,yes,no,none,18.0,no,no,8.0,8.0,yes,often,sometimes,normal,0.0,0,not much,0
+less than 40,Female,yes,no,none,20.0,no,no,9.0,9.0,no,often,sometimes,normal,0.0,0,not much,0
+less than 40,Male,yes,no,one hr or more,28.0,yes,yes,7.0,7.0,no,often,not at all,normal,0.0,0,not much,1
+less than 40,Female,no,no,less than half an hr,19.0,no,no,8.0,8.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,more than half an hr,25.0,yes,yes,7.0,5.0,no,often,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,less than half an hr,24.0,yes,yes,10.0,7.0,no,always,always,normal,0.0,0,not much,0
+less than 40,Male,yes,yes,more than half an hr,27.0,no,no,7.0,5.0,no,occasionally,sometimes,high,0.0,0,not much,0
+less than 40,Male,no,no,none,25.0,yes,yes,10.0,10.0,no,often,very often,normal,0.0,0,quite often,0
+less than 40,Male,no,no,less than half an hr,28.0,no,no,8.0,8.0,yes,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,yes,no,one hr or more,25.0,no,no,5.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,yes,no,more than half an hr,24.0,no,no,6.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,yes,less than half an hr,28.0,yes,yes,8.0,4.0,no,always,always,normal,0.0,0,not much,0
+less than 40,Male,no,no,less than half an hr,20.0,no,no,7.0,4.0,no,often,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,more than half an hr,18.0,no,no,6.0,1.0,no,always,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,one hr or more,25.0,no,no,6.0,6.0,no,always,always,normal,0.0,0,not much,0
+less than 40,Male,yes,yes,less than half an hr,28.0,no,no,6.0,2.0,no,occasionally,not at all,high,0.0,0,quite often,0
+less than 40,Male,yes,no,less than half an hr,27.0,yes,yes,6.0,6.0,no,always,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,less than half an hr,20.0,no,no,8.0,6.0,no,always,not at all,normal,0.0,0,not much,0
+less than 40,Male,yes,no,less than half an hr,20.0,no,no,7.0,4.0,no,often,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,yes,one hr or more,17.0,no,no,8.0,0.0,no,occasionally,not at all,normal,0.0,0,not much,0
+less than 40,Male,no,yes,less than half an hr,29.0,no,no,6.0,4.0,no,very often,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,more than half an hr,21.0,no,no,7.0,4.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,yes,yes,more than half an hr,29.0,no,yes,6.0,4.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,yes,no,more than half an hr,24.0,yes,yes,8.0,8.0,no,occasionally,sometimes,high,0.0,0,not much,0
+less than 40,Male,yes,no,less than half an hr,23.0,no,no,5.0,5.0,no,occasionally,not at all,normal,0.0,0,not much,0
+less than 40,Female,yes,no,more than half an hr,29.0,no,no,6.0,3.0,no,occasionally,sometimes,normal,0.0,0,quite often,0
+less than 40,Male,no,no,less than half an hr,23.0,yes,yes,8.0,6.0,no,very often,sometimes,normal,0.0,0,not much,0
+less than 40,Male,no,no,one hr or more,17.0,no,no,6.0,6.0,no,often,sometimes,normal,0.0,0,not much,0
+50-59,Female,yes,no,one hr or more,23.0,no,no,6.0,5.0,no,occasionally,sometimes,high,2.0,0,not much,0
+40-49,Male,yes,no,less than half an hr,24.0,no,no,7.0,5.0,no,occasionally,sometimes,normal,0.0,0,not much,0
+50-59,Female,yes,no,less than half an hr,35.0,no,no,8.0,5.0,yes,often,very often,normal,2.0,0,quite often,1
+50-59,Male,yes,yes,more than half an hr,36.0,yes,no,6.0,4.0,yes,often,very often,high,0.0,0,not much,1
+60 or older,Male,no,no,less than half an hr,30.0,no,yes,6.0,2.0,yes,often,always,high,0.0,0,not much,1
+less than 40,Male,yes,no,one hr or more,28.0,yes,yes,5.0,3.0,yes,always,always,normal,0.0,0,quite often,1
+40-49,Male,yes,yes,less than half an hr,35.0,yes,yes,5.0,2.0,yes,very often,sometimes,high,0.0,0,not much,1
+40-49,Male,no,no,one hr or more,24.0,no,yes,6.0,5.0,no,occasionally,not at all,normal,0.0,0,not much,0
+50-59,Female,no,yes,one hr or more,22.0,no,no,8.0,5.0,yes,occasionally,always,normal,3.0,0,not much,1
+less than 40,Male,no,no,less than half an hr,30.0,no,yes,8.0,8.0,yes,occasionally,sometimes,normal,0.0,0,not much,1
+40-49,Male,yes,yes,one hr or more,22.0,no,no,7.0,6.0,yes,occasionally,sometimes,high,0.0,0,not much,1
+less than 40,Male,yes,no,more than half an hr,25.0,no,no,8.0,6.0,no,often,sometimes,normal,0.0,0,not much,1
+60 or older,Male,yes,yes,more than half an hr,27.0,no,no,6.0,5.0,yes,occasionally,sometimes,high,0.0,0,quite often,1
+60 or older,Female,yes,yes,one hr or more,30.0,no,no,7.0,4.0,yes,occasionally,sometimes,high,2.0,0,quite often,1

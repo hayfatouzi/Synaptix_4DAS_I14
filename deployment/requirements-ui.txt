@@ -1,0 +1,4 @@
+# Docker image of the Streamlit interface: it only talks to the API.
+streamlit==1.69.0
+requests==2.34.2
+pandas==2.2.3

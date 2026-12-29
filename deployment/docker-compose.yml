@@ -1,0 +1,36 @@
+# Three services: the API (models), the interface (Streamlit), the tracking server (MLflow).
+#   docker compose up -d --build     then   http://localhost:8000/docs · http://localhost:8501 · http://localhost:5000
+services:
+  api:
+    build: {context: ., dockerfile: docker/api.Dockerfile}
+    image: synaptix/api:1.0
+    ports: ["8000:8000"]
+    environment:
+      MODEL_SOURCE: file                       # "mlflow" = load models:/synaptix_<key>@champion from the mlflow service
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+      SYNAPTIX_LOG_DIR: /app/logs
+    volumes:
+      - prediction-logs:/app/logs              # the prediction log survives a restart (read by monitoring / ELK)
+    restart: unless-stopped
+
+  ui:
+    build: {context: ., dockerfile: docker/ui.Dockerfile}
+    image: synaptix/ui:1.0
+    ports: ["8501:8501"]
+    environment:
+      API_URL: http://api:8000                 # service name of the API on the compose network
+    depends_on:
+      api: {condition: service_healthy}        # wait for /health before starting the interface
+    restart: unless-stopped
+
+  mlflow:
+    build: {context: ., dockerfile: docker/mlflow.Dockerfile}
+    image: synaptix/mlflow:1.0
+    ports: ["5000:5000"]
+    volumes:
+      - mlflow-data:/mlflow
+    restart: unless-stopped
+
+volumes:
+  prediction-logs:
+  mlflow-data:
