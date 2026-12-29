@@ -1,92 +1,132 @@
-# Synaptix_4DAS_I14
-Data Science Project – Synaptix Team | 4DAS_I14 | Ensemble Machine Learning for Disease Prediction
-# Chronic Disease Prediction Using Ensemble Learning
+# Chronic disease prediction with ensemble learning
 
-**Reproduction, improvement and generalisation of Mahajan et al. (2024) with the TDSP method**
-ESPRIT · Advanced Machine Learning · Project 2
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hayfatouzi/Synaptix_4DAS_I14/blob/main/finale.ipynb)
 
-> Mahajan, P., Uddin, S., Hajati, F., Moni, M. A., & Gide, E. (2024). *A comparative evaluation of machine learning ensemble approaches for disease prediction using multiple datasets.* Health and Technology, 14, 597–613.
+ESPRIT · Advanced Machine Learning · Project 2 (Ensemble Learning) · Team Synaptix, class 4DAS I14
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<owner>/<repo>/blob/main/finale.ipynb)
+This project reproduces, improves and extends the study of Mahajan et al. (2024), *A comparative evaluation of machine learning ensemble approaches for disease prediction using multiple datasets*, Health and Technology, 14, 597–613. DOI: [10.1007/s12553-024-00835-w](https://doi.org/10.1007/s12553-024-00835-w)
 
----
-
-## 1. What the project does
-
-The notebook follows the **Team Data Science Process (TDSP)**:
-
-| Phase | Content |
+| Objective | Question |
 |---|---|
-| **I. Business Understanding** | Context, business objectives (BO1–BO3), data science objectives (DSO1–DSO3), success criteria |
-| **II. Data Acquisition & Understanding** | Part 1 (DSO1 & DSO2, datasets D1–D16): the article's protocol. Part 2 (DSO3, D1–D18): the same pipeline with every protection (impossible values, leakage fields, duplicate-aware split, train-only imputation) |
-| **III. Modeling** | **DSO1**: the 15 ensembles of the article (6 bagging, 6 boosting, 3 stacking) tuned by GridSearchCV (5-fold, accuracy), the 6 measures (Accuracy, Precision, Recall, F1, AUC, AUPRC) and Tables 3–16 of the article reproduced and compared. **DSO2**: segmentation of D5 (K-means K = 2 and hierarchical clustering) that builds a new `anomaly_label` column, with its evaluation |
+| DSO1 Reproduction | Do the 15 ensembles of the article give the same results on its 16 datasets? |
+| DSO2 Anomaly detection | Can clustering find a risk profile in liver tests? |
+| DSO3 Improvement and generalisation | Can we do better on protected data, and on two new diseases? |
 
-There is no separate Data Preparation phase: the train/test split and the linear-regression imputation are done in phase II (step 1.12 / 2.12).
+## Files
 
-## 2. Datasets
+| Path | Content |
+|---|---|
+| `finale.ipynb` | Complete source code with its results: data, models, evaluation, deployment |
+| `requirements.txt` | Python libraries for the notebook |
+| `reports/Synaptix_Final_Report.pdf` (References) | Links to the 18 datasets, bibliography, technical documentation |
+| `reports/Synaptix_Final_Report.pdf` | Final project report, including the explanation of the 18 models |
+| `presentation/Synaptix_Presentation.pptx` | Final presentation |
+| `deployment/` | Application: API, web page, tests, Docker |
+| `pd_speech_features.csv`, `wdbc.data`, `wdbc.names` | The two datasets we added (D17, D18) |
+| `tdsp_models_cache.zip` | Trained models, to avoid several hours of training. GitHub repository only |
 
-| Key | Dataset | Source | How the notebook gets it |
-|---|---|---|---|
-| D1–D16 | The 16 datasets of the article (heart, liver, diabetes, kidney, skin) | Kaggle and UCI | **Downloaded automatically** at step 1.1 (no account needed) |
-| **D17** | Parkinson's Disease Classification (speech features), 756 recordings of 252 participants | [UCI #470](https://archive.ics.uci.edu/dataset/470/parkinson+s+disease+classification) | **Stored in this repository**: `tdsp_understanding/raw/D17/pd_speech_features.csv` |
-| **D18** | Breast Cancer Wisconsin (Diagnostic), 569 patients | [UCI #17](https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic) | **Stored in this repository**: `tdsp_understanding/raw/D18/wdbc.data` |
+## 1. Run the notebook
 
-D17 and D18 are the two datasets we added for DSO3 (generalisation). They are kept in the repository so that the notebook runs without any manual upload. Both are published by UCI under the CC BY 4.0 licence; the original citations are:
+### Option A: Google Colab (recommended)
 
-- Sakar, C. O. et al. (2019). A comparative analysis of speech signal processing algorithms for Parkinson's disease classification and the use of the tunable Q-factor wavelet transform. *Applied Soft Computing*, 74, 255–263.
-- Wolberg, W., Mangasarian, O., Street, N., & Street, W. (1995). Breast Cancer Wisconsin (Diagnostic). UCI Machine Learning Repository.
+1. Click **Open in Colab** at the top of this page.
+2. To avoid the long training, download `tdsp_models_cache.zip` from this repository and put it at the root of your Google Drive (*My Drive*). This step is optional.
+3. Choose *Runtime > Run all* and accept the access to Google Drive.
 
-## 3. How to run it
+The notebook downloads D1 to D16 from Kaggle and UCI, and D17 and D18 from this repository.
 
-### Option A · Google Colab (recommended)
-
-1. Click **Open in Colab** above (or *File → Open notebook → GitHub* and paste the repository URL).
-2. In the cell **"0 · Get the project files"**, check that `REPO_URL` is the URL of this repository, then run it. It copies D17 and D18 to `/content/tdsp_understanding/raw/`.
-3. *Runtime → Run all.* D1–D16 are downloaded from Kaggle and UCI on the first run, then reused from the local copy.
-
-### Option B · Local Jupyter
+### Option B: on your computer (Linux, macOS or WSL, Python 3.11 or later)
 
 ```bash
-git clone https://github.com/<owner>/<repo>.git
-cd <repo>
-python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
+git clone https://github.com/hayfatouzi/Synaptix_4DAS_I14.git
+cd Synaptix_4DAS_I14
+python3 -m venv venv
+source venv/bin/activate
 pip install -r requirements.txt
+
+# the two datasets we added
+mkdir -p tdsp_understanding/raw/D17 tdsp_understanding/raw/D18
+cp pd_speech_features.csv tdsp_understanding/raw/D17/
+cp wdbc.data wdbc.names tdsp_understanding/raw/D18/
+
+# trained models (optional, avoids several hours of training)
+unzip -q tdsp_models_cache.zip
+cp -r tdsp_cache/modeling tdsp_understanding/
+
 jupyter notebook finale.ipynb
 ```
 
-Start Jupyter **from the root of the repository**: the notebook reads and writes `tdsp_understanding/` relative to it.
+The cell that starts with `REPO_URL` is written for Colab. The commands above replace it, so it can be skipped.
 
 ### Running time
 
-| Part | Approximate time (Colab, CPU) |
-|---|---|
-| Phase II (parts 1 and 2) | a few minutes |
-| Modeling DSO1, full grids (15 variants × 16 datasets) | 2–4 hours |
-| Modeling DSO1, stacking search | 30–60 minutes |
-| DSO2 (segmentation of D5) | about 1 minute |
+With the trained models, the whole notebook runs in a few minutes. Without them, it takes several hours on a CPU. For a quick check, set `FAST = True` in the set-up cell of section III.1.0.
 
-For a quick check, set `FAST = True` in cell **III.1.0 · Setup** (4 grid points per variant instead of the full grid). Every trained model is cached in `tdsp_understanding/modeling/DSO1/cache_article/`, so after a disconnection the same cells can be rerun and the finished fits are reloaded.
+## 2. Run the application (Linux, macOS or WSL)
 
-## 4. Repository layout
-
-```
-├── finale.ipynb                      # the whole project (phases I–III), with the outputs of our run
-├── requirements.txt
-├── README.md
-└── tdsp_understanding/
-    └── raw/
-        ├── D17/pd_speech_features.csv  # added dataset (DSO3)
-        └── D18/wdbc.data               # added dataset (DSO3) + wdbc.names (column description)
+```bash
+cd deployment
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+make train        # rebuilds the 18 models
+make api          # API: http://localhost:8000/docs
 ```
 
-Everything else under `tdsp_understanding/` (downloaded D1–D16, prepared train/test sets, reports, figures, model cache) is created by the notebook and is not versioned (see `.gitignore`).
+In a second terminal, in the same folder with the environment activated:
 
-## 5. Main results (DSO1, article protocol)
+```bash
+make ui           # web page: http://localhost:8501
+```
 
-- **12 of 16 datasets** are reproduced within ±5 accuracy points.
-- **Classical stacking is the best model on accuracy (10 wins, 9 in the article)**, and it is also first on the six measures together (Table 16, tied with Extra Tree).
-- The remaining gaps (D4, D6, D10, D15) and their causes (small test sets, unpublished split, grids and stacking bases, values of the article that no protocol reproduces) are explained in section **III.1.10** of the notebook.
+Automatic tests (122):
 
-## 6. Team
+```bash
+python -m pytest
+```
 
-Hayfa Touzi · Emna Bani · Mohamed Rami Zairi · Isra Ben Brahim · Sourour Sethom · Aziz Trabelsi
+API, web page and MLflow with Docker:
+
+```bash
+docker compose up --build
+```
+
+`deployment/GUIDE_TEST.md` gives the detailed steps, in French.
+
+## 3. Method
+
+- **Algorithms:** 6 bagging variants (including Random Forest), 6 boosting variants (including AdaBoost, XGBoost, LightGBM and CatBoost), 3 stacking variants, and a neural network for comparison.
+- **Tuning:** 5-fold cross-validation on the training set only. The test set (about 20 %) is used once.
+- **Measures:** accuracy, precision, recall, F1, balanced accuracy, AUC, AUPRC and confusion matrices. The approaches are compared with the Friedman test.
+- **Reproducibility:** fixed seed (42), stored test rows, saved models.
+
+## 4. Main results
+
+With the protocol of the article, 12 of its 16 datasets are reproduced within 5 accuracy points, and Classical Stacking is again the model that wins most often.
+
+| Mean over 16 datasets, article protocol | Accuracy | Precision | Recall | F1 |
+|---|---|---|---|---|
+| Classical Bagging | 86.7 % | 82.8 % | 80.2 % | 81.0 % |
+| Random Forest | 87.5 % | 83.4 % | 80.8 % | 81.7 % |
+| Classical Boosting | 86.8 % | 83.4 % | 80.0 % | 81.2 % |
+| AdaBoost | 85.0 % | 79.2 % | 76.6 % | 77.1 % |
+| XGBoost | 87.2 % | 83.8 % | 79.7 % | 81.1 % |
+| **Classical Stacking** | **89.5 %** | **88.1 %** | **82.3 %** | **84.4 %** |
+
+Once duplicated patients and fields that reveal the answer are controlled, accuracy falls by 6.0 points on average. On these protected data, our improved models find 84.1 % of the sick patients on average, against 80.6 % for the baseline. The table uses the class coding of the article, where the positive class is the healthy one in D2, D3, D6 and D12 (see sections 3.1 and 7.3 of the report):
+
+| Mean over 18 datasets, protected data | Accuracy | Precision | Recall | F1 |
+|---|---|---|---|---|
+| Baseline (Classical Stacking) | 86.0 % | 79.8 % | 77.3 % | 78.0 % |
+| Improved models | 82.9 % | 78.6 % | 87.1 % | 81.2 % |
+| Neural network | 82.6 % | 79.4 % | 84.7 % | 80.6 % |
+
+The difference in balanced accuracy between the three approaches is not statistically significant (Friedman, p = 0.65).
+
+**Class coding of D2 and D3:** these two public files code heart disease as 0, although they present it as 1. We checked this against D1, which contains the same patients (step 1.11 of the notebook), and corrected the class names in the notebook and in the application.
+
+This is a student project. The tools are not validated for clinical use.
+
+## Team
+
+Mohamed Rami Zairi · Hayfa Touzi · Emna Bani · Sourour Sethom · Isra Ben Brahim · Aziz Trabelsi. Supervised by Wiem Trabelsi.

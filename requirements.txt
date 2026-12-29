@@ -1,0 +1,11 @@
+numpy
+pandas>=2.2
+matplotlib
+scipy
+scikit-learn>=1.6
+xgboost
+lightgbm
+catboost
+joblib
+kagglehub      # optional: without it the notebook uses Kaggle's public download URL
+jupyter
